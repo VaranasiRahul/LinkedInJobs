@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T23:25:48.361409+00:00",
+  "last_updated": "2026-11-29T04:05:17.813818+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,34 +13,8 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 111,
+  "total_jobs": 97,
   "jobs": [
-    {
-      "id": "4495521013",
-      "title": "Site Reliability Engineer II",
-      "company": "Microsoft",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-11-26",
-      "url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-ii-at-microsoft-4495521013",
-      "yoe_found": 1,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-11-27T00:21:26.656659+00:00"
-    },
-    {
-      "id": "4495517384",
-      "title": "Senior Site Reliability Engineer",
-      "company": "Microsoft",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-11-26",
-      "url": "https://in.linkedin.com/jobs/view/senior-site-reliability-engineer-at-microsoft-4495517384",
-      "yoe_found": 1,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": true,
-      "found_at": "2026-11-27T00:21:26.656659+00:00"
-    },
     {
       "id": "4486709159",
       "title": "Applied AI Platforms Engineer III - SAP Datasphere/BDC",
@@ -146,19 +120,6 @@
       "found_at": "2026-11-28T18:01:12.475627+00:00"
     },
     {
-      "id": "4487736872",
-      "title": "Site Reliability Engineer - Any Database Stack (ElastiCache/Redis) | AWS | Terraform | Ansible | Jenkins (4-7 Years)",
-      "company": "Cisco",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-11-26",
-      "url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-any-database-stack-elasticache-redis-aws-terraform-ansible-jenkins-4-7-years-at-cisco-4487736872",
-      "yoe_found": 4,
-      "yoe_max": 7,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-11-27T00:21:26.656659+00:00"
-    },
-    {
       "id": "4495306174",
       "title": "AWS DevOps Admin",
       "company": "Tata Consultancy Services",
@@ -170,19 +131,6 @@
       "is_priority": true,
       "is_duplicate": false,
       "found_at": "2026-11-27T18:47:03.446516+00:00"
-    },
-    {
-      "id": "4493844234",
-      "title": "Cloud & DevOps Infrastructure Engineer",
-      "company": "Barclays",
-      "location": "Pune Division, Maharashtra, India",
-      "posted_time": "2026-11-26",
-      "url": "https://in.linkedin.com/jobs/view/cloud-devops-infrastructure-engineer-at-barclays-4493844234",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-11-27T00:21:26.656659+00:00"
     },
     {
       "id": "4493881268",
@@ -367,19 +315,6 @@
       "found_at": "2026-11-28T23:25:48.359205+00:00"
     },
     {
-      "id": "4495524088",
-      "title": "Associate Software Engineer",
-      "company": "Franklin Templeton",
-      "location": "Greater Hyderabad Area",
-      "posted_time": "2026-11-26",
-      "url": "https://in.linkedin.com/jobs/view/associate-software-engineer-at-franklin-templeton-4495524088",
-      "yoe_found": 1,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-11-27T00:21:26.656659+00:00"
-    },
-    {
       "id": "4460970717",
       "title": "Cloud Operations Infrastructure Administrator",
       "company": "Insurity",
@@ -391,19 +326,6 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-11-27T18:47:03.446516+00:00"
-    },
-    {
-      "id": "4478805851",
-      "title": "GCP Cloud Senior Engineer",
-      "company": "Ingram Micro",
-      "location": "Greater Delhi Area",
-      "posted_time": "2026-11-26",
-      "url": "https://in.linkedin.com/jobs/view/gcp-cloud-senior-engineer-at-ingram-micro-4478805851",
-      "yoe_found": 2,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-11-27T00:21:26.656659+00:00"
     },
     {
       "id": "4494200144",
@@ -536,32 +458,6 @@
       "found_at": "2026-11-28T18:01:12.475627+00:00"
     },
     {
-      "id": "4495528112",
-      "title": "Cloud Engineer- Telecommunication",
-      "company": "IBU",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-11-26",
-      "url": "https://in.linkedin.com/jobs/view/cloud-engineer-telecommunication-at-ibu-4495528112",
-      "yoe_found": 3,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-11-27T00:21:26.656659+00:00"
-    },
-    {
-      "id": "4495033707",
-      "title": "Advisor, Systems Engineering",
-      "company": "Fiserv",
-      "location": "Chennai, Tamil Nadu, India",
-      "posted_time": "2026-11-26",
-      "url": "https://in.linkedin.com/jobs/view/advisor-systems-engineering-at-fiserv-4495033707",
-      "yoe_found": 3,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-11-27T00:21:26.656659+00:00"
-    },
-    {
       "id": "4495577456",
       "title": "Lead DevOps Engineer",
       "company": "Optum India",
@@ -679,19 +575,6 @@
       "found_at": "2026-11-28T18:01:12.475627+00:00"
     },
     {
-      "id": "4495535034",
-      "title": "DevOps Engineer",
-      "company": "mea",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-11-26",
-      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-mea-4495535034",
-      "yoe_found": 4,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-11-27T00:21:26.656659+00:00"
-    },
-    {
       "id": "4493862661",
       "title": "Senior Software Engineer \u2013 Tooling & Platform (Terraform)",
       "company": "Okta",
@@ -807,110 +690,6 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-11-28T18:01:12.475627+00:00"
-    },
-    {
-      "id": "4488532513",
-      "title": "DevOps Engineer - VOIS",
-      "company": "VOIS",
-      "location": "Pune Division, Maharashtra, India",
-      "posted_time": "2026-11-26",
-      "url": "https://in.linkedin.com/jobs/view/devops-engineer-vois-at-vois-4488532513",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-11-27T00:21:26.656659+00:00"
-    },
-    {
-      "id": "4419408148",
-      "title": "Site Reliability Egineer",
-      "company": "Valtech",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-11-26",
-      "url": "https://in.linkedin.com/jobs/view/site-reliability-egineer-at-valtech-4419408148",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-11-27T00:21:26.656659+00:00"
-    },
-    {
-      "id": "4486774654",
-      "title": "Site Reliability Engineer (SRE) IRC305372",
-      "company": "GlobalLogic",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-11-26",
-      "url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-sre-irc305372-at-globallogic-4486774654",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-11-27T00:21:26.656659+00:00"
-    },
-    {
-      "id": "4493839670",
-      "title": "Site Reliability Engineer",
-      "company": "HCLTech",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-11-26",
-      "url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-at-hcltech-4493839670",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-11-27T00:21:26.656659+00:00"
-    },
-    {
-      "id": "4469735592",
-      "title": "Platform Engineer",
-      "company": "Arm",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-11-26",
-      "url": "https://in.linkedin.com/jobs/view/platform-engineer-at-arm-4469735592",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-11-27T00:21:26.656659+00:00"
-    },
-    {
-      "id": "4474685069",
-      "title": "Specialist - Software Engineer (API Developer / Platform Engineering)",
-      "company": "Nationwide",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-11-26",
-      "url": "https://in.linkedin.com/jobs/view/specialist-software-engineer-api-developer-platform-engineering-at-nationwide-4474685069",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-11-27T00:21:26.656659+00:00"
-    },
-    {
-      "id": "4442049871",
-      "title": "FTSE Software Engineering & Data Engineering Opportunities",
-      "company": "LSEG",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-11-26",
-      "url": "https://in.linkedin.com/jobs/view/ftse-software-engineering-data-engineering-opportunities-at-lseg-4442049871",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-11-27T00:21:26.656659+00:00"
-    },
-    {
-      "id": "4487727888",
-      "title": "Cloud Engineer",
-      "company": "SAS",
-      "location": "Pune Division, Maharashtra, India",
-      "posted_time": "2026-11-26",
-      "url": "https://in.linkedin.com/jobs/view/cloud-engineer-at-sas-4487727888",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-11-27T00:21:26.656659+00:00"
     },
     {
       "id": "4495076430",
@@ -1457,6 +1236,45 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-11-28T23:25:48.359205+00:00"
+    },
+    {
+      "id": "4469370898",
+      "title": "Cyber Security Automation Developer",
+      "company": "LSEG",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-11-28",
+      "url": "https://in.linkedin.com/jobs/view/cyber-security-automation-developer-at-lseg-4469370898",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-11-29T04:05:17.809877+00:00"
+    },
+    {
+      "id": "4485371838",
+      "title": "Software Engineer III - DBA, AWS, Aurora PostgreSQL",
+      "company": "JPMorganChase",
+      "location": "Mumbai, Maharashtra, India",
+      "posted_time": "2026-11-28",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-iii-dba-aws-aurora-postgresql-at-jpmorganchase-4485371838",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-11-29T04:05:17.809877+00:00"
+    },
+    {
+      "id": "4477372497",
+      "title": "IT Infra Administrator - Network Ops",
+      "company": "Tata Electronics",
+      "location": "Mayang, Assam, India",
+      "posted_time": "2026-11-28",
+      "url": "https://in.linkedin.com/jobs/view/it-infra-administrator-network-ops-at-tata-electronics-4477372497",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-11-29T04:05:17.809877+00:00"
     }
   ]
 }
