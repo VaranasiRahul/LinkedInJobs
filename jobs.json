@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T01:34:29.549385+00:00",
+  "last_updated": "2026-12-05T09:45:41.943127+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,7 +13,7 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 135,
+  "total_jobs": 147,
   "jobs": [
     {
       "id": "4478971891",
@@ -40,6 +40,19 @@
       "is_priority": true,
       "is_duplicate": false,
       "found_at": "2026-12-03T19:10:04.030257+00:00"
+    },
+    {
+      "id": "4463501358",
+      "title": "Senior Engineer- Python, CI/CD/Devops",
+      "company": "Qualcomm",
+      "location": "Greater Hyderabad Area",
+      "posted_time": "2026-12-04",
+      "url": "https://in.linkedin.com/jobs/view/senior-engineer-python-ci-cd-devops-at-qualcomm-4463501358",
+      "yoe_found": 1,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-05T09:45:41.943043+00:00"
     },
     {
       "id": "4498185392",
@@ -484,6 +497,19 @@
       "found_at": "2026-12-05T01:34:29.549295+00:00"
     },
     {
+      "id": "4496125650",
+      "title": "MLOps Engineer",
+      "company": "Barclays",
+      "location": "Noida, Uttar Pradesh, India",
+      "posted_time": "2026-12-04",
+      "url": "https://in.linkedin.com/jobs/view/mlops-engineer-at-barclays-4496125650",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-05T09:45:41.943043+00:00"
+    },
+    {
       "id": "4497119921",
       "title": "DevOps Engineer",
       "company": "TeamLease Edtech",
@@ -651,6 +677,19 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-05T01:34:29.549295+00:00"
+    },
+    {
+      "id": "4498523882",
+      "title": "DevOps Engineer",
+      "company": "Harshwal Consulting Services Pvt. Ltd.",
+      "location": "Jaipur, Rajasthan, India",
+      "posted_time": "2026-12-04",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-harshwal-consulting-services-pvt-ltd-4498523882",
+      "yoe_found": 2,
+      "yoe_max": 4,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-05T09:45:41.943043+00:00"
     },
     {
       "id": "4490326646",
@@ -833,6 +872,32 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-05T01:34:29.549295+00:00"
+    },
+    {
+      "id": "4498869782",
+      "title": "Site Reliability Engineer",
+      "company": "r3 Consultant",
+      "location": "Mumbai, Maharashtra, India",
+      "posted_time": "2026-12-05",
+      "url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-at-r3-consultant-4498869782",
+      "yoe_found": 3,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-05T09:45:41.943043+00:00"
+    },
+    {
+      "id": "4472834041",
+      "title": "System Administrator",
+      "company": "Qualys",
+      "location": "Pune Division, Maharashtra, India",
+      "posted_time": "2026-12-05",
+      "url": "https://in.linkedin.com/jobs/view/system-administrator-at-qualys-4472834041",
+      "yoe_found": 3,
+      "yoe_max": 6,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-05T09:45:41.943043+00:00"
     },
     {
       "id": "4429226748",
@@ -1769,6 +1834,97 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-05T01:34:29.549295+00:00"
+    },
+    {
+      "id": "4497708550",
+      "title": "Ops Engineer",
+      "company": "Vertex Elite LLC",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-05",
+      "url": "https://in.linkedin.com/jobs/view/ops-engineer-at-vertex-elite-llc-4497708550",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-05T09:45:41.943043+00:00"
+    },
+    {
+      "id": "4498863277",
+      "title": "AWS Cloud Infrastructure Engineer",
+      "company": "Relevance Lab",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-05",
+      "url": "https://in.linkedin.com/jobs/view/aws-cloud-infrastructure-engineer-at-relevance-lab-4498863277",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-05T09:45:41.943043+00:00"
+    },
+    {
+      "id": "4498870380",
+      "title": "AWS Engineer",
+      "company": "dotSolved Systems Inc.",
+      "location": "Chennai, Tamil Nadu, India",
+      "posted_time": "2026-12-05",
+      "url": "https://in.linkedin.com/jobs/view/aws-engineer-at-dotsolved-systems-inc-4498870380",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-05T09:45:41.943043+00:00"
+    },
+    {
+      "id": "4465384926",
+      "title": "Cloud Infra Engineer",
+      "company": "Aditya Birla Capital",
+      "location": "Maharashtra, India",
+      "posted_time": "2026-12-04",
+      "url": "https://in.linkedin.com/jobs/view/cloud-infra-engineer-at-aditya-birla-capital-4465384926",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-05T09:45:41.943043+00:00"
+    },
+    {
+      "id": "4464996040",
+      "title": "DevOps Engineer - Azure Integration Services",
+      "company": "Wilhelmsen Port Services",
+      "location": "Chennai, Tamil Nadu, India",
+      "posted_time": "2026-12-04",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-azure-integration-services-at-wilhelmsen-port-services-4464996040",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-05T09:45:41.943043+00:00"
+    },
+    {
+      "id": "4498874457",
+      "title": "Network/NOC/Cloud Engineer",
+      "company": "MOD Mission Critical",
+      "location": "India",
+      "posted_time": "2026-12-05",
+      "url": "https://in.linkedin.com/jobs/view/network-noc-cloud-engineer-at-mod-mission-critical-4498874457",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-05T09:45:41.943043+00:00"
+    },
+    {
+      "id": "4497507783",
+      "title": "Network Infrastructure Engineer",
+      "company": "The AES Group",
+      "location": "Chennai, Tamil Nadu, India",
+      "posted_time": "2026-12-04",
+      "url": "https://in.linkedin.com/jobs/view/network-infrastructure-engineer-at-the-aes-group-4497507783",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-05T09:45:41.943043+00:00"
     }
   ]
 }
