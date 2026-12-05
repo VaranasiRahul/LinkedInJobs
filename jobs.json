@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T18:50:35.239576+00:00",
+  "last_updated": "2026-12-05T01:34:29.549385+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,7 +13,7 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 128,
+  "total_jobs": 135,
   "jobs": [
     {
       "id": "4478971891",
@@ -183,6 +183,19 @@
       "is_priority": true,
       "is_duplicate": false,
       "found_at": "2026-12-04T18:50:35.236937+00:00"
+    },
+    {
+      "id": "4497579093",
+      "title": "SRE-( Python Automation,Linux)",
+      "company": "Oracle",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-04",
+      "url": "https://in.linkedin.com/jobs/view/sre-python-automation-linux-at-oracle-4497579093",
+      "yoe_found": 4,
+      "yoe_max": 8,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-05T01:34:29.549295+00:00"
     },
     {
       "id": "4489060888",
@@ -458,6 +471,19 @@
       "found_at": "2026-12-04T18:50:35.236937+00:00"
     },
     {
+      "id": "4497564957",
+      "title": "AWS SRE",
+      "company": "Infosys",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-04",
+      "url": "https://in.linkedin.com/jobs/view/aws-sre-at-infosys-4497564957",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-05T01:34:29.549295+00:00"
+    },
+    {
       "id": "4497119921",
       "title": "DevOps Engineer",
       "company": "TeamLease Edtech",
@@ -614,6 +640,19 @@
       "found_at": "2026-12-04T09:59:09.724666+00:00"
     },
     {
+      "id": "4497582604",
+      "title": "Systems Engineering - Sr Professional II",
+      "company": "Fiserv",
+      "location": "Chennai, Tamil Nadu, India",
+      "posted_time": "2026-12-04",
+      "url": "https://in.linkedin.com/jobs/view/systems-engineering-sr-professional-ii-at-fiserv-4497582604",
+      "yoe_found": 2,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-05T01:34:29.549295+00:00"
+    },
+    {
       "id": "4490326646",
       "title": "Associate - SRE - Platform Engineering",
       "company": "Jefferies",
@@ -768,6 +807,32 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-04T09:59:09.724666+00:00"
+    },
+    {
+      "id": "4456344383",
+      "title": "Cloud Operations Engineer - Technology R&D",
+      "company": "Signant Health",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-04",
+      "url": "https://in.linkedin.com/jobs/view/cloud-operations-engineer-technology-r-d-at-signant-health-4456344383",
+      "yoe_found": 3,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-05T01:34:29.549295+00:00"
+    },
+    {
+      "id": "4497573207",
+      "title": "L2 Server/ Network Administrator",
+      "company": "Makerspace Masters",
+      "location": "Noida, Uttar Pradesh, India",
+      "posted_time": "2026-12-04",
+      "url": "https://in.linkedin.com/jobs/view/l2-server-network-administrator-at-makerspace-masters-4497573207",
+      "yoe_found": 3,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-05T01:34:29.549295+00:00"
     },
     {
       "id": "4429226748",
@@ -1678,6 +1743,32 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-04T18:50:35.236937+00:00"
+    },
+    {
+      "id": "4497595531",
+      "title": "Site Reliability Engineer",
+      "company": "Simplismart",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-05",
+      "url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-at-simplismart-4497595531",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-05T01:34:29.549295+00:00"
+    },
+    {
+      "id": "4497560854",
+      "title": "DevOps & IT Infrastructure Engineer",
+      "company": "The Adlakha Group",
+      "location": "Pune/Pimpri-Chinchwad Area",
+      "posted_time": "2026-12-04",
+      "url": "https://in.linkedin.com/jobs/view/devops-it-infrastructure-engineer-at-the-adlakha-group-4497560854",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-05T01:34:29.549295+00:00"
     }
   ]
 }
