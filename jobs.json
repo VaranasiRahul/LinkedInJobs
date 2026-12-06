@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T00:51:49.008048+00:00",
+  "last_updated": "2026-12-06T08:33:49.543115+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,7 +13,7 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 117,
+  "total_jobs": 124,
   "jobs": [
     {
       "id": "4463501358",
@@ -55,6 +55,32 @@
       "found_at": "2026-12-05T18:41:44.810224+00:00"
     },
     {
+      "id": "4498961044",
+      "title": "Software Engineer",
+      "company": "Cisco",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-06",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-at-cisco-4498961044",
+      "yoe_found": 2,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-06T08:33:49.542979+00:00"
+    },
+    {
+      "id": "4498942933",
+      "title": "Software Engineer",
+      "company": "Cisco",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-06",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-at-cisco-4498942933",
+      "yoe_found": 2,
+      "yoe_max": 3,
+      "is_priority": true,
+      "is_duplicate": true,
+      "found_at": "2026-12-06T08:33:49.542979+00:00"
+    },
+    {
       "id": "4481346653",
       "title": "Staff Software Engineer, Infrastructure, Google Cloud",
       "company": "Google",
@@ -66,6 +92,19 @@
       "is_priority": true,
       "is_duplicate": false,
       "found_at": "2026-12-05T18:41:44.810224+00:00"
+    },
+    {
+      "id": "4455699502",
+      "title": "Wiz.io (AWS/GCP) - Consultant",
+      "company": "Deloitte",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-05",
+      "url": "https://in.linkedin.com/jobs/view/wiz-io-aws-gcp-consultant-at-deloitte-4455699502",
+      "yoe_found": 3,
+      "yoe_max": 6,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-06T08:33:49.542979+00:00"
     },
     {
       "id": "4497518030",
@@ -118,6 +157,19 @@
       "is_priority": true,
       "is_duplicate": false,
       "found_at": "2026-12-05T01:34:29.549295+00:00"
+    },
+    {
+      "id": "4498945679",
+      "title": "Software Engineer - Golang/Python, Kubernetes, Kubernetes Operators, CRDs, Kafka, cloud infrastructure - 4 to 8 years",
+      "company": "Cisco",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-06",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-golang-python-kubernetes-kubernetes-operators-crds-kafka-cloud-infrastructure-4-to-8-years-at-cisco-4498945679",
+      "yoe_found": 4,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-06T08:33:49.542979+00:00"
     },
     {
       "id": "4498548125",
@@ -315,6 +367,19 @@
       "found_at": "2026-12-05T18:41:44.810224+00:00"
     },
     {
+      "id": "4455932065",
+      "title": "Network Development Engineer, Capacity Restoration Team",
+      "company": "Amazon Web Services (AWS)",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-05",
+      "url": "https://in.linkedin.com/jobs/view/network-development-engineer-capacity-restoration-team-at-amazon-web-services-aws-4455932065",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-06T08:33:49.542979+00:00"
+    },
+    {
       "id": "4495777626",
       "title": "Cloud Engineer \u2013 CI/CD Platform Engineering+GenAI tools use",
       "company": "Spectral Consultants",
@@ -391,6 +456,19 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-05T18:41:44.810224+00:00"
+    },
+    {
+      "id": "4466517077",
+      "title": "Application Developer - Production Engineering, Java",
+      "company": "UPS",
+      "location": "Chennai, Tamil Nadu, India",
+      "posted_time": "2026-12-05",
+      "url": "https://in.linkedin.com/jobs/view/application-developer-production-engineering-java-at-ups-4466517077",
+      "yoe_found": 2,
+      "yoe_max": 4,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-06T08:33:49.542979+00:00"
     },
     {
       "id": "4495794396",
@@ -1535,6 +1613,19 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-06T00:51:49.007961+00:00"
+    },
+    {
+      "id": "4496189169",
+      "title": "Cloud Engineer // Azure Cloud Engineer // Azure Infrastructure Engineer",
+      "company": "CirrusLabs-IND",
+      "location": "India",
+      "posted_time": "2026-12-06",
+      "url": "https://in.linkedin.com/jobs/view/cloud-engineer-azure-cloud-engineer-azure-infrastructure-engineer-at-cirruslabs-ind-4496189169",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-06T08:33:49.542979+00:00"
     }
   ]
 }
