@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T23:36:21.069057+00:00",
+  "last_updated": "2026-12-07T05:48:17.528542+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -172,17 +172,17 @@
       "found_at": "2026-12-06T17:30:30.949249+00:00"
     },
     {
-      "id": "4497579093",
-      "title": "SRE-( Python Automation,Linux)",
-      "company": "Oracle",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-04",
-      "url": "https://in.linkedin.com/jobs/view/sre-python-automation-linux-at-oracle-4497579093",
-      "yoe_found": 4,
-      "yoe_max": 8,
+      "id": "4481931946",
+      "title": "AWS Bedrock / Azure OpenAI Developer",
+      "company": "Infosys",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-06",
+      "url": "https://in.linkedin.com/jobs/view/aws-bedrock-azure-openai-developer-at-infosys-4481931946",
+      "yoe_found": 3,
+      "yoe_max": 5,
       "is_priority": true,
       "is_duplicate": false,
-      "found_at": "2026-12-05T01:34:29.549295+00:00"
+      "found_at": "2026-12-07T05:48:17.528471+00:00"
     },
     {
       "id": "4498945679",
@@ -198,17 +198,17 @@
       "found_at": "2026-12-06T08:33:49.542979+00:00"
     },
     {
-      "id": "4497564957",
-      "title": "AWS SRE",
-      "company": "Infosys",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-04",
-      "url": "https://in.linkedin.com/jobs/view/aws-sre-at-infosys-4497564957",
-      "yoe_found": null,
+      "id": "4498027566",
+      "title": "Software Engineer \u2013 Platform Sustainment & Modernization (ICB2)",
+      "company": "Broadcom",
+      "location": "Greater Hyderabad Area",
+      "posted_time": "2026-12-07",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-%E2%80%93-platform-sustainment-modernization-icb2-at-broadcom-4498027566",
+      "yoe_found": 4,
       "yoe_max": null,
       "is_priority": true,
       "is_duplicate": false,
-      "found_at": "2026-12-05T01:34:29.549295+00:00"
+      "found_at": "2026-12-07T05:48:17.528471+00:00"
     },
     {
       "id": "4496125650",
@@ -380,19 +380,6 @@
       "found_at": "2026-12-06T23:36:21.068920+00:00"
     },
     {
-      "id": "4497582604",
-      "title": "Systems Engineering - Sr Professional II",
-      "company": "Fiserv",
-      "location": "Chennai, Tamil Nadu, India",
-      "posted_time": "2026-12-04",
-      "url": "https://in.linkedin.com/jobs/view/systems-engineering-sr-professional-ii-at-fiserv-4497582604",
-      "yoe_found": 2,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-05T01:34:29.549295+00:00"
-    },
-    {
       "id": "4498523882",
       "title": "DevOps Engineer",
       "company": "Harshwal Consulting Services Pvt. Ltd.",
@@ -432,30 +419,17 @@
       "found_at": "2026-12-06T08:33:49.542979+00:00"
     },
     {
-      "id": "4456344383",
-      "title": "Cloud Operations Engineer - Technology R&D",
-      "company": "Signant Health",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-04",
-      "url": "https://in.linkedin.com/jobs/view/cloud-operations-engineer-technology-r-d-at-signant-health-4456344383",
-      "yoe_found": 3,
+      "id": "4499215857",
+      "title": "DevOps Engineer",
+      "company": "H2O.ai",
+      "location": "India",
+      "posted_time": "2026-12-07",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-h2o-ai-4499215857",
+      "yoe_found": 2,
       "yoe_max": null,
       "is_priority": false,
       "is_duplicate": false,
-      "found_at": "2026-12-05T01:34:29.549295+00:00"
-    },
-    {
-      "id": "4497573207",
-      "title": "L2 Server/ Network Administrator",
-      "company": "Makerspace Masters",
-      "location": "Noida, Uttar Pradesh, India",
-      "posted_time": "2026-12-04",
-      "url": "https://in.linkedin.com/jobs/view/l2-server-network-administrator-at-makerspace-masters-4497573207",
-      "yoe_found": 3,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-05T01:34:29.549295+00:00"
+      "found_at": "2026-12-07T05:48:17.528471+00:00"
     },
     {
       "id": "4498869782",
@@ -731,6 +705,19 @@
       "found_at": "2026-12-06T23:36:21.068920+00:00"
     },
     {
+      "id": "4499224326",
+      "title": "NOC Engineer",
+      "company": "Yoti",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-07",
+      "url": "https://in.linkedin.com/jobs/view/noc-engineer-at-yoti-4499224326",
+      "yoe_found": 3,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-07T05:48:17.528471+00:00"
+    },
+    {
       "id": "4497587723",
       "title": "Senior- DevOps Engineer",
       "company": "Abans Finserv",
@@ -820,32 +807,6 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-06T17:30:30.949249+00:00"
-    },
-    {
-      "id": "4497595531",
-      "title": "Site Reliability Engineer",
-      "company": "Simplismart",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-05",
-      "url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-at-simplismart-4497595531",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-05T01:34:29.549295+00:00"
-    },
-    {
-      "id": "4497560854",
-      "title": "DevOps & IT Infrastructure Engineer",
-      "company": "The Adlakha Group",
-      "location": "Pune/Pimpri-Chinchwad Area",
-      "posted_time": "2026-12-04",
-      "url": "https://in.linkedin.com/jobs/view/devops-it-infrastructure-engineer-at-the-adlakha-group-4497560854",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-05T01:34:29.549295+00:00"
     },
     {
       "id": "4497708550",
@@ -1366,6 +1327,45 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-06T17:30:30.949249+00:00"
+    },
+    {
+      "id": "4498042728",
+      "title": "AI operations Engineer (MLops & LLMops)",
+      "company": "Neurealm",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-07",
+      "url": "https://in.linkedin.com/jobs/view/ai-operations-engineer-mlops-llmops-at-neurealm-4498042728",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-07T05:48:17.528471+00:00"
+    },
+    {
+      "id": "4498116609",
+      "title": "Software Engineer, Platform Engineering (Remote)",
+      "company": "Crewlia",
+      "location": "India",
+      "posted_time": "2026-12-07",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-platform-engineering-remote-at-crewlia-4498116609",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-07T05:48:17.528471+00:00"
+    },
+    {
+      "id": "4496436129",
+      "title": "Network Software Engineering Specialist",
+      "company": "Telstra",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-07",
+      "url": "https://in.linkedin.com/jobs/view/network-software-engineering-specialist-at-telstra-4496436129",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-07T05:48:17.528471+00:00"
     }
   ]
 }
