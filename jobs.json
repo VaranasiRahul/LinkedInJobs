@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T19:04:08.849147+00:00",
+  "last_updated": "2026-12-09T04:09:08.744801+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,7 +13,7 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 151,
+  "total_jobs": 160,
   "jobs": [
     {
       "id": "4437562164",
@@ -445,19 +445,6 @@
       "found_at": "2026-12-08T19:04:08.848995+00:00"
     },
     {
-      "id": "4469435863",
-      "title": "SRE Engineer",
-      "company": "Route Mobile Limited",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-06",
-      "url": "https://in.linkedin.com/jobs/view/sre-engineer-at-route-mobile-limited-4469435863",
-      "yoe_found": 1,
-      "yoe_max": 4,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-06T23:36:21.068920+00:00"
-    },
-    {
       "id": "4496461331",
       "title": "Devops Engineer - Specialist",
       "company": "PwC Acceleration Center India",
@@ -627,43 +614,43 @@
       "found_at": "2026-12-08T19:04:08.848995+00:00"
     },
     {
-      "id": "4496418410",
-      "title": "Principal Engineering Manager - Site Reliability Platforms",
-      "company": "UiPath",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-06",
-      "url": "https://in.linkedin.com/jobs/view/principal-engineering-manager-site-reliability-platforms-at-uipath-4496418410",
-      "yoe_found": 3,
+      "id": "4496889669",
+      "title": "Jr Devops Engineer",
+      "company": "Expleo Group",
+      "location": "Pune Division, Maharashtra, India",
+      "posted_time": "2026-12-08",
+      "url": "https://in.linkedin.com/jobs/view/jr-devops-engineer-at-expleo-group-4496889669",
+      "yoe_found": 2,
+      "yoe_max": 3,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-09T04:09:08.744665+00:00"
+    },
+    {
+      "id": "4499072186",
+      "title": "DevOps Engineer",
+      "company": "Klique",
+      "location": "India",
+      "posted_time": "2026-12-08",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-klique-4499072186",
+      "yoe_found": 2,
       "yoe_max": null,
       "is_priority": false,
       "is_duplicate": false,
-      "found_at": "2026-12-06T23:36:21.068920+00:00"
+      "found_at": "2026-12-09T04:09:08.744665+00:00"
     },
     {
-      "id": "4498976996",
-      "title": "Cloud Engineer-NFVi",
-      "company": "Infinite Computer Solutions",
-      "location": "Noida, Uttar Pradesh, India",
-      "posted_time": "2026-12-06",
-      "url": "https://in.linkedin.com/jobs/view/cloud-engineer-nfvi-at-infinite-computer-solutions-4498976996",
-      "yoe_found": 3,
-      "yoe_max": 8,
+      "id": "4497496395",
+      "title": "Site Reliability Engineer II",
+      "company": "JPMorganChase",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-08",
+      "url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-ii-at-jpmorganchase-4497496395",
+      "yoe_found": 2,
+      "yoe_max": null,
       "is_priority": false,
       "is_duplicate": false,
-      "found_at": "2026-12-06T23:36:21.068920+00:00"
-    },
-    {
-      "id": "4496406683",
-      "title": "Tech Lead \u2013 Microsoft Cloud & Infrastructure",
-      "company": "GMG",
-      "location": "Gurugram, Haryana, India",
-      "posted_time": "2026-12-06",
-      "url": "https://in.linkedin.com/jobs/view/tech-lead-%E2%80%93-microsoft-cloud-infrastructure-at-gmg-4496406683",
-      "yoe_found": 3,
-      "yoe_max": 5,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-06T23:36:21.068920+00:00"
+      "found_at": "2026-12-09T04:09:08.744665+00:00"
     },
     {
       "id": "4499224326",
@@ -913,6 +900,45 @@
       "found_at": "2026-12-08T19:04:08.848995+00:00"
     },
     {
+      "id": "4499496638",
+      "title": "Azure DevOps Engineer",
+      "company": "EY",
+      "location": "Trivandrum, Kerala, India",
+      "posted_time": "2026-12-08",
+      "url": "https://in.linkedin.com/jobs/view/azure-devops-engineer-at-ey-4499496638",
+      "yoe_found": 3,
+      "yoe_max": 6,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-09T04:09:08.744665+00:00"
+    },
+    {
+      "id": "4496869857",
+      "title": "Senior Consultant - DevOps",
+      "company": "RateGain",
+      "location": "Noida, Uttar Pradesh, India",
+      "posted_time": "2026-12-08",
+      "url": "https://in.linkedin.com/jobs/view/senior-consultant-devops-at-rategain-4496869857",
+      "yoe_found": 3,
+      "yoe_max": 5,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-09T04:09:08.744665+00:00"
+    },
+    {
+      "id": "4499849329",
+      "title": "Gen AI Azure Devops Engineer",
+      "company": "Creospan Private Limited",
+      "location": "Pune District, Maharashtra, India",
+      "posted_time": "2026-12-08",
+      "url": "https://in.linkedin.com/jobs/view/gen-ai-azure-devops-engineer-at-creospan-private-limited-4499849329",
+      "yoe_found": 3,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-09T04:09:08.744665+00:00"
+    },
+    {
       "id": "4498402349",
       "title": "DevOps Engineer",
       "company": "CLIRNET",
@@ -1093,6 +1119,32 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-08T19:04:08.848995+00:00"
+    },
+    {
+      "id": "4490419800",
+      "title": "Senior DevOps Engineer",
+      "company": "Acceldata",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-08",
+      "url": "https://in.linkedin.com/jobs/view/senior-devops-engineer-at-acceldata-4490419800",
+      "yoe_found": 4,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-09T04:09:08.744665+00:00"
+    },
+    {
+      "id": "4499077551",
+      "title": "Founding Platform Engineer",
+      "company": "Jobgether",
+      "location": "India",
+      "posted_time": "2026-12-09",
+      "url": "https://in.linkedin.com/jobs/view/founding-platform-engineer-at-jobgether-4499077551",
+      "yoe_found": 4,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-09T04:09:08.744665+00:00"
     },
     {
       "id": "4498042728",
@@ -1977,6 +2029,71 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-08T19:04:08.848995+00:00"
+    },
+    {
+      "id": "4490448113",
+      "title": "Devops Engineer",
+      "company": "NCR Atleos",
+      "location": "Gurgaon, Haryana, India",
+      "posted_time": "2026-12-08",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-ncr-atleos-4490448113",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": true,
+      "found_at": "2026-12-09T04:09:08.744665+00:00"
+    },
+    {
+      "id": "4499822816",
+      "title": "DevOps Engineer (Jenkins & CI/CD)",
+      "company": "Accelon Consulting",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-08",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-jenkins-ci-cd-at-accelon-consulting-4499822816",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-09T04:09:08.744665+00:00"
+    },
+    {
+      "id": "4497424929",
+      "title": "DevSecOps Engineer",
+      "company": "DNV",
+      "location": "Pune Division, Maharashtra, India",
+      "posted_time": "2026-12-08",
+      "url": "https://in.linkedin.com/jobs/view/devsecops-engineer-at-dnv-4497424929",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-09T04:09:08.744665+00:00"
+    },
+    {
+      "id": "4499086177",
+      "title": "Cloud & Integration Engineer",
+      "company": "India Health Link",
+      "location": "Chennai, Tamil Nadu, India",
+      "posted_time": "2026-12-09",
+      "url": "https://in.linkedin.com/jobs/view/cloud-integration-engineer-at-india-health-link-4499086177",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-09T04:09:08.744665+00:00"
+    },
+    {
+      "id": "4499082547",
+      "title": "System Engineer",
+      "company": "Jobgether",
+      "location": "India",
+      "posted_time": "2026-12-09",
+      "url": "https://in.linkedin.com/jobs/view/system-engineer-at-jobgether-4499082547",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-09T04:09:08.744665+00:00"
     }
   ]
 }
