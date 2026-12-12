@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T08:08:04.897278+00:00",
+  "last_updated": "2026-12-12T23:54:32.681000+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,8 +13,21 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 96,
+  "total_jobs": 115,
   "jobs": [
+    {
+      "id": "4491917888",
+      "title": "Product Solution Engineer (1 to 3)",
+      "company": "PhonePe",
+      "location": "Pune Division, Maharashtra, India",
+      "posted_time": "2026-12-12",
+      "url": "https://in.linkedin.com/jobs/view/product-solution-engineer-1-to-3-at-phonepe-4491917888",
+      "yoe_found": 1,
+      "yoe_max": 3,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-12T23:54:32.680842+00:00"
+    },
     {
       "id": "4500886614",
       "title": "System Development Engineer II, GREF Tech, Finance Automation",
@@ -263,6 +276,45 @@
       "found_at": "2026-12-12T08:08:04.892111+00:00"
     },
     {
+      "id": "4491949187",
+      "title": "Software Engineer (Go / Kubernetes / Cloud)",
+      "company": "NetApp",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-12",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-go-kubernetes-cloud-at-netapp-4491949187",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-12T23:54:32.680842+00:00"
+    },
+    {
+      "id": "4501742119",
+      "title": "System Development Engineer, Salesforce & AWS Developer, Amazon Shipping",
+      "company": "Amazon",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-12",
+      "url": "https://in.linkedin.com/jobs/view/system-development-engineer-salesforce-aws-developer-amazon-shipping-at-amazon-4501742119",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-12T23:54:32.680842+00:00"
+    },
+    {
+      "id": "4500590133",
+      "title": "Infrastructure Impl. Engineer",
+      "company": "Cognizant",
+      "location": "Greater Kolkata Area",
+      "posted_time": "2026-12-12",
+      "url": "https://in.linkedin.com/jobs/view/infrastructure-impl-engineer-at-cognizant-4500590133",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-12T23:54:32.680842+00:00"
+    },
+    {
       "id": "4498738615",
       "title": "DevOps Engineer",
       "company": "RagaAI Inc",
@@ -339,6 +391,71 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-11T15:45:07.433100+00:00"
+    },
+    {
+      "id": "4485316532",
+      "title": "Manager, Production Engineering",
+      "company": "Zscaler",
+      "location": "Bengaluru East, Karnataka, India",
+      "posted_time": "2026-12-12",
+      "url": "https://in.linkedin.com/jobs/view/manager-production-engineering-at-zscaler-4485316532",
+      "yoe_found": 2,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-12T23:54:32.680842+00:00"
+    },
+    {
+      "id": "4373208827",
+      "title": "Engineering Manager \u2013 SaaS Onboarding and Reliability",
+      "company": "SimCorp",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-12",
+      "url": "https://in.linkedin.com/jobs/view/engineering-manager-%E2%80%93-saas-onboarding-and-reliability-at-simcorp-4373208827",
+      "yoe_found": 2,
+      "yoe_max": 4,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-12T23:54:32.680842+00:00"
+    },
+    {
+      "id": "4484910482",
+      "title": "Software Engineer - VMware & Devops",
+      "company": "Nasuni",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-12",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-vmware-devops-at-nasuni-4484910482",
+      "yoe_found": 2,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-12T23:54:32.680842+00:00"
+    },
+    {
+      "id": "4500551624",
+      "title": "ML Ops Engineer",
+      "company": "Molecular Connections",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-12",
+      "url": "https://in.linkedin.com/jobs/view/ml-ops-engineer-at-molecular-connections-4500551624",
+      "yoe_found": 2,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-12T23:54:32.680842+00:00"
+    },
+    {
+      "id": "4500548852",
+      "title": "Cloud Engineer",
+      "company": "Banyan Cloud",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-12",
+      "url": "https://in.linkedin.com/jobs/view/cloud-engineer-at-banyan-cloud-4500548852",
+      "yoe_found": 2,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-12T23:54:32.680842+00:00"
     },
     {
       "id": "4489790952",
@@ -471,6 +588,45 @@
       "found_at": "2026-12-11T15:45:07.433100+00:00"
     },
     {
+      "id": "4485211569",
+      "title": "Core Tech/Senior Member, TechOps (Python Infra)",
+      "company": "D. E. Shaw India Private Limited",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-12",
+      "url": "https://in.linkedin.com/jobs/view/core-tech-senior-member-techops-python-infra-at-d-e-shaw-india-private-limited-4485211569",
+      "yoe_found": 3,
+      "yoe_max": 10,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-12T23:54:32.680842+00:00"
+    },
+    {
+      "id": "4500549921",
+      "title": "Information Technology Infrastructure Engineer",
+      "company": "The Adlakha Group",
+      "location": "Pune/Pimpri-Chinchwad Area",
+      "posted_time": "2026-12-12",
+      "url": "https://in.linkedin.com/jobs/view/information-technology-infrastructure-engineer-at-the-adlakha-group-4500549921",
+      "yoe_found": 3,
+      "yoe_max": 6,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-12T23:54:32.680842+00:00"
+    },
+    {
+      "id": "4499562106",
+      "title": "Senior Systems and Storage Engineer",
+      "company": "Pegasystems",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-12",
+      "url": "https://in.linkedin.com/jobs/view/senior-systems-and-storage-engineer-at-pegasystems-4499562106",
+      "yoe_found": 3,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-12T23:54:32.680842+00:00"
+    },
+    {
       "id": "4498799022",
       "title": "Specialist DDIT US&I DevOps Engineering",
       "company": "Novartis India",
@@ -521,6 +677,45 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-11T15:45:07.433100+00:00"
+    },
+    {
+      "id": "4499142023",
+      "title": "Lead \u2013 Platform & Cloud: IoT, AWS & DevOps",
+      "company": "Wattgauge DC Pvt Ltd",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-12",
+      "url": "https://in.linkedin.com/jobs/view/lead-%E2%80%93-platform-cloud-iot-aws-devops-at-wattgauge-dc-pvt-ltd-4499142023",
+      "yoe_found": 4,
+      "yoe_max": 7,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-12T23:54:32.680842+00:00"
+    },
+    {
+      "id": "4491963589",
+      "title": "Senior Engineer, IAM Platform Engineering",
+      "company": "Cencora",
+      "location": "Pune Division, Maharashtra, India",
+      "posted_time": "2026-12-12",
+      "url": "https://in.linkedin.com/jobs/view/senior-engineer-iam-platform-engineering-at-cencora-4491963589",
+      "yoe_found": 4,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-12T23:54:32.680842+00:00"
+    },
+    {
+      "id": "4457270338",
+      "title": "MS - IT Infra/Cloud - Senior Associate-EUC- operate",
+      "company": "PwC Acceleration Center India",
+      "location": "Bengaluru East, Karnataka, India",
+      "posted_time": "2026-12-12",
+      "url": "https://in.linkedin.com/jobs/view/ms-it-infra-cloud-senior-associate-euc-operate-at-pwc-acceleration-center-india-4457270338",
+      "yoe_found": 4,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-12T23:54:32.680842+00:00"
     },
     {
       "id": "4498707235",
@@ -1262,6 +1457,58 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-12T08:08:04.892111+00:00"
+    },
+    {
+      "id": "4500573943",
+      "title": "Agentic AI Engineer",
+      "company": "Haleon",
+      "location": "Greater Bengaluru Area",
+      "posted_time": "2026-12-12",
+      "url": "https://in.linkedin.com/jobs/view/agentic-ai-engineer-at-haleon-4500573943",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-12T23:54:32.680842+00:00"
+    },
+    {
+      "id": "4500572664",
+      "title": "DevOps Engineer",
+      "company": "TAAS Partners",
+      "location": "Chennai, Tamil Nadu, India",
+      "posted_time": "2026-12-12",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-taas-partners-4500572664",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-12T23:54:32.680842+00:00"
+    },
+    {
+      "id": "4467549834",
+      "title": "Software Engineer III - Linux & AWS",
+      "company": "Arcesium",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-12",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-iii-linux-aws-at-arcesium-4467549834",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-12T23:54:32.680842+00:00"
+    },
+    {
+      "id": "4477468924",
+      "title": "Network Engineer, Infrastructure Operations",
+      "company": "Keyloop",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-12",
+      "url": "https://in.linkedin.com/jobs/view/network-engineer-infrastructure-operations-at-keyloop-4477468924",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-12T23:54:32.680842+00:00"
     }
   ]
 }
