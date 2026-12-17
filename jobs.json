@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T18:21:02.753372+00:00",
+  "last_updated": "2026-12-17T00:33:05.408027+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,8 +13,34 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 110,
+  "total_jobs": 124,
   "jobs": [
+    {
+      "id": "4503256000",
+      "title": "Application Engineer II",
+      "company": "Amazon",
+      "location": "Chennai, Tamil Nadu, India",
+      "posted_time": "2026-12-16",
+      "url": "https://in.linkedin.com/jobs/view/application-engineer-ii-at-amazon-4503256000",
+      "yoe_found": 2,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-17T00:33:05.407951+00:00"
+    },
+    {
+      "id": "4503070274",
+      "title": "Platform Operations Engineer",
+      "company": "Akamai Technologies",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-16",
+      "url": "https://in.linkedin.com/jobs/view/platform-operations-engineer-at-akamai-technologies-4503070274",
+      "yoe_found": 2,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": true,
+      "found_at": "2026-12-17T00:33:05.407951+00:00"
+    },
     {
       "id": "4501248551",
       "title": "Site Reliability Engineer",
@@ -458,6 +484,45 @@
       "found_at": "2026-12-15T14:24:41.743570+00:00"
     },
     {
+      "id": "4502320132",
+      "title": "Platform Engineer",
+      "company": "Jobgether",
+      "location": "India",
+      "posted_time": "2026-12-17",
+      "url": "https://in.linkedin.com/jobs/view/platform-engineer-at-jobgether-4502320132",
+      "yoe_found": 3,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-17T00:33:05.407951+00:00"
+    },
+    {
+      "id": "4501614901",
+      "title": "Senior Platform Engineer \u2013 Admin & Operations",
+      "company": "Kroll",
+      "location": "New Delhi, Delhi, India",
+      "posted_time": "2026-12-16",
+      "url": "https://in.linkedin.com/jobs/view/senior-platform-engineer-%E2%80%93-admin-operations-at-kroll-4501614901",
+      "yoe_found": 3,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-17T00:33:05.407951+00:00"
+    },
+    {
+      "id": "4503402331",
+      "title": "Infrastructure Engineer",
+      "company": "Uplers",
+      "location": "Gurugram, Haryana, India",
+      "posted_time": "2026-12-17",
+      "url": "https://in.linkedin.com/jobs/view/infrastructure-engineer-at-uplers-4503402331",
+      "yoe_found": 3,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-17T00:33:05.407951+00:00"
+    },
+    {
       "id": "4501481235",
       "title": "DevOps Engineer",
       "company": "JFrog",
@@ -586,6 +651,32 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-15T14:24:41.743570+00:00"
+    },
+    {
+      "id": "4502192018",
+      "title": "Platform Engineer",
+      "company": "Atorus",
+      "location": "Karnataka, India",
+      "posted_time": "2026-12-16",
+      "url": "https://in.linkedin.com/jobs/view/platform-engineer-at-atorus-4502192018",
+      "yoe_found": 4,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-17T00:33:05.407951+00:00"
+    },
+    {
+      "id": "4503400204",
+      "title": "Advisory Consultant - Azure Cloud and AI Platform Engineer",
+      "company": "Optum India",
+      "location": "Noida, Uttar Pradesh, India",
+      "posted_time": "2026-12-16",
+      "url": "https://in.linkedin.com/jobs/view/advisory-consultant-azure-cloud-and-ai-platform-engineer-at-optum-india-4503400204",
+      "yoe_found": 4,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-17T00:33:05.407951+00:00"
     },
     {
       "id": "4501972978",
@@ -1444,6 +1535,97 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-16T18:21:02.753257+00:00"
+    },
+    {
+      "id": "4501196786",
+      "title": "DevOps Engineer",
+      "company": "Swastika Investmart Limited",
+      "location": "Indore, Madhya Pradesh, India",
+      "posted_time": "2026-12-16",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-swastika-investmart-limited-4501196786",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-17T00:33:05.407951+00:00"
+    },
+    {
+      "id": "4501162532",
+      "title": "DevOps Engineer",
+      "company": "Personaas AI",
+      "location": "Bengaluru South, Karnataka, India",
+      "posted_time": "2026-12-16",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-personaas-ai-4501162532",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-17T00:33:05.407951+00:00"
+    },
+    {
+      "id": "4502120708",
+      "title": "DevOps & Platform Engineer",
+      "company": "Zephvion Pvt. Ltd.",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-16",
+      "url": "https://in.linkedin.com/jobs/view/devops-platform-engineer-at-zephvion-pvt-ltd-4502120708",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-17T00:33:05.407951+00:00"
+    },
+    {
+      "id": "4481455833",
+      "title": "Site Reliability Engineer",
+      "company": "Ivanti",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-16",
+      "url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-at-ivanti-4481455833",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-17T00:33:05.407951+00:00"
+    },
+    {
+      "id": "4502306527",
+      "title": "AI Infra Cloud Engineer",
+      "company": "360F",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-17",
+      "url": "https://in.linkedin.com/jobs/view/ai-infra-cloud-engineer-at-360f-4502306527",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-17T00:33:05.407951+00:00"
+    },
+    {
+      "id": "4503297366",
+      "title": "Advisory Consultant - Google Cloud and AI Platform Engineer",
+      "company": "Optum India",
+      "location": "Noida, Uttar Pradesh, India",
+      "posted_time": "2026-12-16",
+      "url": "https://in.linkedin.com/jobs/view/advisory-consultant-google-cloud-and-ai-platform-engineer-at-optum-india-4503297366",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-17T00:33:05.407951+00:00"
+    },
+    {
+      "id": "4503295582",
+      "title": "IT Infrastructure Specialist",
+      "company": "Thales",
+      "location": "Delhi, India",
+      "posted_time": "2026-12-17",
+      "url": "https://in.linkedin.com/jobs/view/it-infrastructure-specialist-at-thales-4503295582",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-17T00:33:05.407951+00:00"
     }
   ]
 }
