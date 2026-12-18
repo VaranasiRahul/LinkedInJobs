@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T19:32:07.183678+00:00",
+  "last_updated": "2026-12-18T23:02:56.297464+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,7 +13,7 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 123,
+  "total_jobs": 124,
   "jobs": [
     {
       "id": "4502540714",
@@ -456,6 +456,19 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-18T07:43:46.163054+00:00"
+    },
+    {
+      "id": "4504176630",
+      "title": "Applied AI SRE Engineer",
+      "company": "Clarus Advisors",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-18",
+      "url": "https://in.linkedin.com/jobs/view/applied-ai-sre-engineer-at-clarus-advisors-4504176630",
+      "yoe_found": 3,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-18T23:02:56.297330+00:00"
     },
     {
       "id": "4502192018",
