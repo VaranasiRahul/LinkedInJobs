@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T17:58:29.767397+00:00",
+  "last_updated": "2026-12-19T20:59:01.850907+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,7 +13,7 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 102,
+  "total_jobs": 87,
   "jobs": [
     {
       "id": "4502540714",
@@ -27,19 +27,6 @@
       "is_priority": true,
       "is_duplicate": false,
       "found_at": "2026-12-18T19:32:07.183503+00:00"
-    },
-    {
-      "id": "4503747512",
-      "title": "SENIOR SOFTWARE ENGINEER - AWS DevOps CI/CD pipeline",
-      "company": "Happiest Minds Technologies",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-aws-devops-ci-cd-pipeline-at-happiest-minds-technologies-4503747512",
-      "yoe_found": 2,
-      "yoe_max": 4,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-17T19:01:06.162796+00:00"
     },
     {
       "id": "4503988531",
@@ -79,45 +66,6 @@
       "is_priority": true,
       "is_duplicate": false,
       "found_at": "2026-12-18T19:32:07.183503+00:00"
-    },
-    {
-      "id": "4502465317",
-      "title": "AI Engineer I",
-      "company": "American Express",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/ai-engineer-i-at-american-express-4502465317",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-17T19:01:06.162796+00:00"
-    },
-    {
-      "id": "4503764286",
-      "title": "SDE2, Builder Foundations GRID",
-      "company": "Amazon",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/sde2-builder-foundations-grid-at-amazon-4503764286",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-17T19:01:06.162796+00:00"
-    },
-    {
-      "id": "4502435922",
-      "title": "Infrastructure Developer",
-      "company": "Cognizant",
-      "location": "Bangalore Rural, Karnataka, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/infrastructure-developer-at-cognizant-4502435922",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-17T19:01:06.162796+00:00"
     },
     {
       "id": "4502360651",
@@ -393,32 +341,6 @@
       "found_at": "2026-12-19T17:58:29.767297+00:00"
     },
     {
-      "id": "4502426794",
-      "title": "Mid-level/Senior DevOps Engineer ID107504",
-      "company": "AgileEngine",
-      "location": "Coimbatore South, Tamil Nadu, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/mid-level-senior-devops-engineer-id107504-at-agileengine-4502426794",
-      "yoe_found": 3,
-      "yoe_max": 8,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-17T19:01:06.162796+00:00"
-    },
-    {
-      "id": "4502442089",
-      "title": "Mid-level/Senior DevOps Engineer ID107504",
-      "company": "AgileEngine",
-      "location": "Kochi, Kerala, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/mid-level-senior-devops-engineer-id107504-at-agileengine-4502442089",
-      "yoe_found": 3,
-      "yoe_max": 8,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-17T19:01:06.162796+00:00"
-    },
-    {
       "id": "4502086317",
       "title": "Principal Software Engineer - Cloud Engineer",
       "company": "FactSet",
@@ -484,19 +406,6 @@
       "found_at": "2026-12-19T07:24:21.523364+00:00"
     },
     {
-      "id": "4502014290",
-      "title": "DE-Cloud Infra DevOps Engineer-GDSN02",
-      "company": "EY",
-      "location": "Chennai, Tamil Nadu, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/de-cloud-infra-devops-engineer-gdsn02-at-ey-4502014290",
-      "yoe_found": 4,
-      "yoe_max": 8,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-17T19:01:06.162796+00:00"
-    },
-    {
       "id": "4502419418",
       "title": "Operations Engineer - Associate ( Snowflake+Python)",
       "company": "Mizuho",
@@ -560,162 +469,6 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-19T01:59:59.847454+00:00"
-    },
-    {
-      "id": "4502132319",
-      "title": "DevOps Engineer",
-      "company": "TechBridge Consultancy Services",
-      "location": "Gurugram, Haryana, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-techbridge-consultancy-services-4502132319",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-17T19:01:06.162796+00:00"
-    },
-    {
-      "id": "4502416826",
-      "title": "Infrastructure Builder (SRE/DevOps)",
-      "company": "Spyne",
-      "location": "Gurugram, Haryana, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/infrastructure-builder-sre-devops-at-spyne-4502416826",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-17T19:01:06.162796+00:00"
-    },
-    {
-      "id": "4502014293",
-      "title": "DE-Cloud Infrastructure and Observability Engineer-GDSN02",
-      "company": "EY",
-      "location": "Chennai, Tamil Nadu, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/de-cloud-infrastructure-and-observability-engineer-gdsn02-at-ey-4502014293",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-17T19:01:06.162796+00:00"
-    },
-    {
-      "id": "4503762248",
-      "title": "Distributed Systems Engineer",
-      "company": "HuntingCube",
-      "location": "Bengaluru East, Karnataka, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/distributed-systems-engineer-at-huntingcube-4503762248",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-17T19:01:06.162796+00:00"
-    },
-    {
-      "id": "4503742920",
-      "title": "Software Engineer - Linux Engineering",
-      "company": "D. E. Shaw India Private Limited",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-linux-engineering-at-d-e-shaw-india-private-limited-4503742920",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-17T19:01:06.162796+00:00"
-    },
-    {
-      "id": "4502428708",
-      "title": "Platform Engineer III",
-      "company": "Levi Strauss & Co.",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/platform-engineer-iii-at-levi-strauss-co-4502428708",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-17T19:01:06.162796+00:00"
-    },
-    {
-      "id": "4502428408",
-      "title": "DevOps Engineer",
-      "company": "Data Eminence",
-      "location": "India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-data-eminence-4502428408",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-17T19:01:06.162796+00:00"
-    },
-    {
-      "id": "4502006573",
-      "title": "DE-Cloud API Integration Engineer-GDSN02",
-      "company": "EY",
-      "location": "Chennai, Tamil Nadu, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/de-cloud-api-integration-engineer-gdsn02-at-ey-4502006573",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-17T19:01:06.162796+00:00"
-    },
-    {
-      "id": "4502001163",
-      "title": "Azure Cloud",
-      "company": "Synechron",
-      "location": "Pune City, Maharashtra, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/azure-cloud-at-synechron-4502001163",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-17T19:01:06.162796+00:00"
-    },
-    {
-      "id": "4503738118",
-      "title": "Cloud Engineer",
-      "company": "Secure Network Solutions India Private Limited",
-      "location": "Chennai, Tamil Nadu, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/cloud-engineer-at-secure-network-solutions-india-private-limited-4503738118",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-17T19:01:06.162796+00:00"
-    },
-    {
-      "id": "4503722626",
-      "title": "Specialist - Technology Services",
-      "company": "MetLife",
-      "location": "Noida, Uttar Pradesh, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/specialist-technology-services-at-metlife-4503722626",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-17T19:01:06.162796+00:00"
-    },
-    {
-      "id": "4502006482",
-      "title": "DM -Cloud Operations Expert - CNIS & Red Hat OpenShift - BangaloreVOIS",
-      "company": "VOIS",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/dm-cloud-operations-expert-cnis-red-hat-openshift-bangalorevois-at-vois-4502006482",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-17T19:01:06.162796+00:00"
     },
     {
       "id": "4503902278",
@@ -1340,6 +1093,58 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-19T17:58:29.767297+00:00"
+    },
+    {
+      "id": "4503394100",
+      "title": "DevOps Engineer",
+      "company": "Aurenith",
+      "location": "Greater Delhi Area",
+      "posted_time": "2026-12-19",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-aurenith-4503394100",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-19T20:59:01.850841+00:00"
+    },
+    {
+      "id": "4503355291",
+      "title": "MLOps Engineer | 3\u20136+ YOE | Delhi | Immediate Joiner | Onsite-Full Time",
+      "company": "Codians.ai",
+      "location": "Delhi, India",
+      "posted_time": "2026-12-19",
+      "url": "https://in.linkedin.com/jobs/view/mlops-engineer-3%E2%80%936%2B-yoe-delhi-immediate-joiner-onsite-full-time-at-codians-ai-4503355291",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-19T20:59:01.850841+00:00"
+    },
+    {
+      "id": "4503386406",
+      "title": "Forward Deployed Engineer \u2013 AI & Full Stack | AWS | NVIDIA GPU | DevSecOps | Remote",
+      "company": "AppXcess Technologies",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-19",
+      "url": "https://in.linkedin.com/jobs/view/forward-deployed-engineer-%E2%80%93-ai-full-stack-aws-nvidia-gpu-devsecops-remote-at-appxcess-technologies-4503386406",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-19T20:59:01.850841+00:00"
+    },
+    {
+      "id": "4504364429",
+      "title": "Software Engineer III - Python, AWS, Amazon Connect",
+      "company": "JPMorganChase",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-19",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-iii-python-aws-amazon-connect-at-jpmorganchase-4504364429",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-19T20:59:01.850841+00:00"
     }
   ]
 }
