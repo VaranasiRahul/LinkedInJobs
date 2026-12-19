@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T01:59:59.847544+00:00",
+  "last_updated": "2026-12-19T07:24:21.523476+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,7 +13,7 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 111,
+  "total_jobs": 106,
   "jobs": [
     {
       "id": "4502540714",
@@ -79,19 +79,6 @@
       "is_priority": true,
       "is_duplicate": false,
       "found_at": "2026-12-18T19:32:07.183503+00:00"
-    },
-    {
-      "id": "4501661106",
-      "title": "AWS Cloud Engineer",
-      "company": "Deloitte",
-      "location": "Mumbai, Maharashtra, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/aws-cloud-engineer-at-deloitte-4501661106",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-17T06:36:00.884557+00:00"
     },
     {
       "id": "4502361624",
@@ -341,6 +328,19 @@
       "found_at": "2026-12-18T19:32:07.183503+00:00"
     },
     {
+      "id": "4495574476",
+      "title": "System Administrator, VMWare+Windowsdows+Azure",
+      "company": "Vontier",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-18",
+      "url": "https://in.linkedin.com/jobs/view/system-administrator-vmware%2Bwindowsdows%2Bazure-at-vontier-4495574476",
+      "yoe_found": 2,
+      "yoe_max": 4,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-19T07:24:21.523364+00:00"
+    },
+    {
       "id": "4501686210",
       "title": "DevOps Engineer",
       "company": "CleverTap",
@@ -404,6 +404,45 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-18T23:02:56.297330+00:00"
+    },
+    {
+      "id": "4459975305",
+      "title": "AWS Migration Specialist - Senior Associate",
+      "company": "PwC Acceleration Center India",
+      "location": "Bengaluru East, Karnataka, India",
+      "posted_time": "2026-12-18",
+      "url": "https://in.linkedin.com/jobs/view/aws-migration-specialist-senior-associate-at-pwc-acceleration-center-india-4459975305",
+      "yoe_found": 3,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-19T07:24:21.523364+00:00"
+    },
+    {
+      "id": "4503342456",
+      "title": "Senior, Infrastructure Services",
+      "company": "Forterro",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-19",
+      "url": "https://in.linkedin.com/jobs/view/senior-infrastructure-services-at-forterro-4503342456",
+      "yoe_found": 3,
+      "yoe_max": 5,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-19T07:24:21.523364+00:00"
+    },
+    {
+      "id": "4503348392",
+      "title": "Infrastructure Consultant",
+      "company": "Forterro",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-19",
+      "url": "https://in.linkedin.com/jobs/view/infrastructure-consultant-at-forterro-4503348392",
+      "yoe_found": 3,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-19T07:24:21.523364+00:00"
     },
     {
       "id": "4502014290",
@@ -482,123 +521,6 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-19T01:59:59.847454+00:00"
-    },
-    {
-      "id": "4501648545",
-      "title": "Platform, Engineer V",
-      "company": "Takeda",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/platform-engineer-v-at-takeda-4501648545",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-17T06:36:00.884557+00:00"
-    },
-    {
-      "id": "4502330547",
-      "title": "DevOps Engineer- Local jaipur candidates Only",
-      "company": "Ubuy India",
-      "location": "Jaipur, Rajasthan, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/devops-engineer-local-jaipur-candidates-only-at-ubuy-india-4502330547",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-17T06:36:00.884557+00:00"
-    },
-    {
-      "id": "4501634840",
-      "title": "Specialist-L3 AWS SRE",
-      "company": "Accelya",
-      "location": "Pune District, Maharashtra, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/specialist-l3-aws-sre-at-accelya-4501634840",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-17T06:36:00.884557+00:00"
-    },
-    {
-      "id": "4502343093",
-      "title": "Infrastructure Operations Engineer / SRE",
-      "company": "Tenstorrent",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/infrastructure-operations-engineer-sre-at-tenstorrent-4502343093",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-17T06:36:00.884557+00:00"
-    },
-    {
-      "id": "4503443104",
-      "title": "SDE IV - Engineering.",
-      "company": "InMobi Advertising",
-      "location": "Lucknow, Uttar Pradesh, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/sde-iv-engineering-at-inmobi-advertising-4503443104",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-17T06:36:00.884557+00:00"
-    },
-    {
-      "id": "4502310548",
-      "title": "Platform Engineer",
-      "company": "Simplismart",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/platform-engineer-at-simplismart-4502310548",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-17T06:36:00.884557+00:00"
-    },
-    {
-      "id": "4503427962",
-      "title": "Systems Engineer - Windows/Azure",
-      "company": "GSPANN Technologies, Inc",
-      "location": "Pune City, Maharashtra, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/systems-engineer-windows-azure-at-gspann-technologies-inc-4503427962",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-17T06:36:00.884557+00:00"
-    },
-    {
-      "id": "4502318551",
-      "title": "L2 & L3 Server & Infrastructure Engineer",
-      "company": "TECEZE",
-      "location": "Chennai, Tamil Nadu, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/l2-l3-server-infrastructure-engineer-at-teceze-4502318551",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-17T06:36:00.884557+00:00"
-    },
-    {
-      "id": "4502314824",
-      "title": "Web Infrastructure Engineer",
-      "company": "VOLTO Consulting",
-      "location": "Noida, Uttar Pradesh, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/web-infrastructure-engineer-at-volto-consulting-4502314824",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-17T06:36:00.884557+00:00"
     },
     {
       "id": "4501647755",
@@ -1457,6 +1379,19 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-18T19:32:07.183503+00:00"
+    },
+    {
+      "id": "4503984147",
+      "title": "Linux Engineer",
+      "company": "Cyfuture",
+      "location": "Noida, Uttar Pradesh, India",
+      "posted_time": "2026-12-18",
+      "url": "https://in.linkedin.com/jobs/view/linux-engineer-at-cyfuture-4503984147",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-19T07:24:21.523364+00:00"
     }
   ]
 }
