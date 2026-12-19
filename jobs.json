@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T07:24:21.523476+00:00",
+  "last_updated": "2026-12-19T13:36:52.968675+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,7 +13,7 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 106,
+  "total_jobs": 123,
   "jobs": [
     {
       "id": "4502540714",
@@ -313,6 +313,71 @@
       "is_priority": true,
       "is_duplicate": false,
       "found_at": "2026-12-18T14:46:36.781867+00:00"
+    },
+    {
+      "id": "4504334981",
+      "title": "DevOps Automation Engr (DAE)II",
+      "company": "Mphasis",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-19",
+      "url": "https://in.linkedin.com/jobs/view/devops-automation-engr-dae-ii-at-mphasis-4504334981",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-19T13:36:52.968579+00:00"
+    },
+    {
+      "id": "4502999496",
+      "title": "JFrog Migration",
+      "company": "Infosys",
+      "location": "Bengaluru East, Karnataka, India",
+      "posted_time": "2026-12-18",
+      "url": "https://in.linkedin.com/jobs/view/jfrog-migration-at-infosys-4502999496",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-19T13:36:52.968579+00:00"
+    },
+    {
+      "id": "4495084835",
+      "title": "Agent SecOps Engineer - Consultant, Data and Insights - Sales and Services - Customer",
+      "company": "Deloitte",
+      "location": "Chennai, Tamil Nadu, India",
+      "posted_time": "2026-12-19",
+      "url": "https://in.linkedin.com/jobs/view/agent-secops-engineer-consultant-data-and-insights-sales-and-services-customer-at-deloitte-4495084835",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-19T13:36:52.968579+00:00"
+    },
+    {
+      "id": "4442560017",
+      "title": "Software Engineer, Delivery Platform",
+      "company": "Cisco",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-18",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-delivery-platform-at-cisco-4442560017",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-19T13:36:52.968579+00:00"
+    },
+    {
+      "id": "4495836348",
+      "title": "Systems Integration Specialist Advisor_Cloud Native",
+      "company": "NTT DATA North America",
+      "location": "Bangalore Urban, Karnataka, India",
+      "posted_time": "2026-12-19",
+      "url": "https://in.linkedin.com/jobs/view/systems-integration-specialist-advisor-cloud-native-at-ntt-data-north-america-4495836348",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-19T13:36:52.968579+00:00"
     },
     {
       "id": "4491165848",
@@ -1392,6 +1457,162 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-19T07:24:21.523364+00:00"
+    },
+    {
+      "id": "4503353396",
+      "title": "DevOps Engineer - Python, Bash, AWS",
+      "company": "Lyros Technologies Pvt Ltd-CMMI Level 3",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-19",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-python-bash-aws-at-lyros-technologies-pvt-ltd-cmmi-level-3-4503353396",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-19T13:36:52.968579+00:00"
+    },
+    {
+      "id": "4503351631",
+      "title": "DevOps Engineer - Python, AWS, IAC",
+      "company": "Lyros Technologies Pvt Ltd-CMMI Level 3",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-19",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-python-aws-iac-at-lyros-technologies-pvt-ltd-cmmi-level-3-4503351631",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-19T13:36:52.968579+00:00"
+    },
+    {
+      "id": "4503356337",
+      "title": "DevOps Engineer",
+      "company": "ACURA SOLUTIONS LTD",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-19",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-acura-solutions-ltd-4503356337",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-19T13:36:52.968579+00:00"
+    },
+    {
+      "id": "4504301650",
+      "title": "\ud83d\udea8URGENT: Azure DevOps Engineer (Full-Time Remote, 12+ Month Contract, USA ET Working Hours)",
+      "company": "Jash IT",
+      "location": "India",
+      "posted_time": "2026-12-19",
+      "url": "https://in.linkedin.com/jobs/view/%F0%9F%9A%A8urgent-azure-devops-engineer-full-time-remote-12%2B-month-contract-usa-et-working-hours-at-jash-it-4504301650",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-19T13:36:52.968579+00:00"
+    },
+    {
+      "id": "4495085194",
+      "title": "SRE II \u2013 (Enterprise Technical Support Linux Virtualizations | Network) 4-9yrs Bangalore",
+      "company": "Nutanix",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-18",
+      "url": "https://in.linkedin.com/jobs/view/sre-ii-%E2%80%93-enterprise-technical-support-linux-virtualizations-network-4-9yrs-bangalore-at-nutanix-4495085194",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-19T13:36:52.968579+00:00"
+    },
+    {
+      "id": "4479501001",
+      "title": "Platform Owner",
+      "company": "Speedcast",
+      "location": "India",
+      "posted_time": "2026-12-18",
+      "url": "https://in.linkedin.com/jobs/view/platform-owner-at-speedcast-4479501001",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-19T13:36:52.968579+00:00"
+    },
+    {
+      "id": "4486598643",
+      "title": "Software Development Engineer - III",
+      "company": "CommerceIQ",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-18",
+      "url": "https://in.linkedin.com/jobs/view/software-development-engineer-iii-at-commerceiq-4486598643",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-19T13:36:52.968579+00:00"
+    },
+    {
+      "id": "4504332435",
+      "title": "Cloud Support Engineer/System Administration",
+      "company": "The Premier Consultants ( Recruitment Company )",
+      "location": "Navi Mumbai, Maharashtra, India",
+      "posted_time": "2026-12-19",
+      "url": "https://in.linkedin.com/jobs/view/cloud-support-engineer-system-administration-at-the-premier-consultants-recruitment-company-4504332435",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-19T13:36:52.968579+00:00"
+    },
+    {
+      "id": "4503364210",
+      "title": "OCI Engineer",
+      "company": "Talentgigs",
+      "location": "Chennai, Tamil Nadu, India",
+      "posted_time": "2026-12-19",
+      "url": "https://in.linkedin.com/jobs/view/oci-engineer-at-talentgigs-4503364210",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-19T13:36:52.968579+00:00"
+    },
+    {
+      "id": "4503361464",
+      "title": "Infrastructure Consultant",
+      "company": "Fortee",
+      "location": "Bengaluru East, Karnataka, India",
+      "posted_time": "2026-12-19",
+      "url": "https://in.linkedin.com/jobs/view/infrastructure-consultant-at-fortee-4503361464",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-19T13:36:52.968579+00:00"
+    },
+    {
+      "id": "4503352062",
+      "title": "System Network Engineer",
+      "company": "BRIX CONSULTANTS",
+      "location": "Kolar, Karnataka, India",
+      "posted_time": "2026-12-19",
+      "url": "https://in.linkedin.com/jobs/view/system-network-engineer-at-brix-consultants-4503352062",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-19T13:36:52.968579+00:00"
+    },
+    {
+      "id": "4503991884",
+      "title": "Cloud & Datacenter Network Operations Engineer [T500-31674]",
+      "company": "ADM",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-18",
+      "url": "https://in.linkedin.com/jobs/view/cloud-datacenter-network-operations-engineer-t500-31674-at-adm-4503991884",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-19T13:36:52.968579+00:00"
     }
   ]
 }
