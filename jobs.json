@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T20:59:01.850907+00:00",
+  "last_updated": "2026-12-19T23:45:32.044626+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -406,19 +406,6 @@
       "found_at": "2026-12-19T07:24:21.523364+00:00"
     },
     {
-      "id": "4502419418",
-      "title": "Operations Engineer - Associate ( Snowflake+Python)",
-      "company": "Mizuho",
-      "location": "Pune City, Maharashtra, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/operations-engineer-associate-snowflake%2Bpython-at-mizuho-4502419418",
-      "yoe_found": 4,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-17T22:43:34.720439+00:00"
-    },
-    {
       "id": "4502076573",
       "title": "AWS Data Engineer - L2",
       "company": "Confidentiel",
@@ -469,6 +456,19 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-19T01:59:59.847454+00:00"
+    },
+    {
+      "id": "4503354230",
+      "title": "Network Operations Engineer",
+      "company": "Avinyaa Technologies, LLC.",
+      "location": "Pune District, Maharashtra, India",
+      "posted_time": "2026-12-19",
+      "url": "https://in.linkedin.com/jobs/view/network-operations-engineer-at-avinyaa-technologies-llc-4503354230",
+      "yoe_found": 4,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-19T23:45:32.044564+00:00"
     },
     {
       "id": "4503902278",
