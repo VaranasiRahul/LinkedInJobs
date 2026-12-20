@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T03:17:54.935848+00:00",
+  "last_updated": "2026-12-20T09:47:09.819440+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -79,19 +79,6 @@
       "is_priority": true,
       "is_duplicate": false,
       "found_at": "2026-12-20T03:17:54.935745+00:00"
-    },
-    {
-      "id": "4502357827",
-      "title": "SRE, Devops",
-      "company": "Cognizant",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/sre-devops-at-cognizant-4502357827",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-18T07:43:46.163054+00:00"
     },
     {
       "id": "4503937574",
@@ -276,6 +263,32 @@
       "found_at": "2026-12-19T17:58:29.767297+00:00"
     },
     {
+      "id": "4469346537",
+      "title": "Solutions Support Engineer",
+      "company": "Wiz (a Google Company)",
+      "location": "India",
+      "posted_time": "2026-12-19",
+      "url": "https://in.linkedin.com/jobs/view/solutions-support-engineer-at-wiz-a-google-company-4469346537",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-20T09:47:09.819370+00:00"
+    },
+    {
+      "id": "4503371749",
+      "title": "Technology Operations Engineer",
+      "company": "Cognizant",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-19",
+      "url": "https://in.linkedin.com/jobs/view/technology-operations-engineer-at-cognizant-4503371749",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-20T09:47:09.819370+00:00"
+    },
+    {
       "id": "4491165848",
       "title": "Azure Cloud Engineer I",
       "company": "Rackspace",
@@ -341,19 +354,6 @@
       "found_at": "2026-12-19T17:58:29.767297+00:00"
     },
     {
-      "id": "4502086317",
-      "title": "Principal Software Engineer - Cloud Engineer",
-      "company": "FactSet",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-18",
-      "url": "https://in.linkedin.com/jobs/view/principal-software-engineer-cloud-engineer-at-factset-4502086317",
-      "yoe_found": 3,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-18T07:43:46.163054+00:00"
-    },
-    {
       "id": "4504176630",
       "title": "Applied AI SRE Engineer",
       "company": "Clarus Advisors",
@@ -406,32 +406,6 @@
       "found_at": "2026-12-19T07:24:21.523364+00:00"
     },
     {
-      "id": "4502076573",
-      "title": "AWS Data Engineer - L2",
-      "company": "Confidentiel",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-18",
-      "url": "https://in.linkedin.com/jobs/view/aws-data-engineer-l2-at-confidentiel-4502076573",
-      "yoe_found": 4,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-18T07:43:46.163054+00:00"
-    },
-    {
-      "id": "4502071104",
-      "title": "DevOps Engineer \u2013 Infrastructure",
-      "company": "Globals Inc.",
-      "location": "Bawana, Delhi, India",
-      "posted_time": "2026-12-18",
-      "url": "https://in.linkedin.com/jobs/view/devops-engineer-%E2%80%93-infrastructure-at-globals-inc-4502071104",
-      "yoe_found": 4,
-      "yoe_max": 6,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-18T07:43:46.163054+00:00"
-    },
-    {
       "id": "4502529919",
       "title": "CloudOps Engineer",
       "company": "Radware",
@@ -469,19 +443,6 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-19T23:45:32.044564+00:00"
-    },
-    {
-      "id": "4502087355",
-      "title": "Software Engineer - AI",
-      "company": "Archer",
-      "location": "Pune Division, Maharashtra, India",
-      "posted_time": "2026-12-18",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-ai-at-archer-4502087355",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-18T07:43:46.163054+00:00"
     },
     {
       "id": "4502503758",
@@ -1119,6 +1080,45 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-20T03:17:54.935745+00:00"
+    },
+    {
+      "id": "4504365385",
+      "title": "Infrastructure Engineer III",
+      "company": "JPMorganChase",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-19",
+      "url": "https://in.linkedin.com/jobs/view/infrastructure-engineer-iii-at-jpmorganchase-4504365385",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-20T09:47:09.819370+00:00"
+    },
+    {
+      "id": "4504345508",
+      "title": "Forward Deployed Engineer",
+      "company": "Uplers",
+      "location": "Delhi, India",
+      "posted_time": "2026-12-19",
+      "url": "https://in.linkedin.com/jobs/view/forward-deployed-engineer-at-uplers-4504345508",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-20T09:47:09.819370+00:00"
+    },
+    {
+      "id": "4503600081",
+      "title": "Linux \u10e1\u10d8\u10e1\u10e2\u10d4\u10db\u10d8\u10e1 \u10d0\u10d3\u10db\u10d8\u10dc\u10d8\u10e1\u10e2\u10e0\u10d0\u10e2\u10dd\u10e0\u10d8",
+      "company": "MagtiCom-\u10db\u10d0\u10d2\u10d7\u10d8\u10d9\u10dd\u10db\u10d8",
+      "location": "Bengaluru East, Karnataka, India",
+      "posted_time": "2026-12-20",
+      "url": "https://in.linkedin.com/jobs/view/linux-%E1%83%A1%E1%83%98%E1%83%A1%E1%83%A2%E1%83%94%E1%83%9B%E1%83%98%E1%83%A1-%E1%83%90%E1%83%93%E1%83%9B%E1%83%98%E1%83%9C%E1%83%98%E1%83%A1%E1%83%A2%E1%83%A0%E1%83%90%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98-at-magticom-%E1%83%9B%E1%83%90%E1%83%92%E1%83%97%E1%83%98%E1%83%99%E1%83%9D%E1%83%9B%E1%83%98-4503600081",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-20T09:47:09.819370+00:00"
     }
   ]
 }
