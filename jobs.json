@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T15:37:09.539360+00:00",
+  "last_updated": "2026-12-20T19:54:43.808938+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,47 +13,8 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 75,
+  "total_jobs": 81,
   "jobs": [
-    {
-      "id": "4502540714",
-      "title": "Software Engineer",
-      "company": "NetApp",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-18",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-at-netapp-4502540714",
-      "yoe_found": 1,
-      "yoe_max": 2,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-18T19:32:07.183503+00:00"
-    },
-    {
-      "id": "4503988531",
-      "title": "Software Development Engineer II, Alexa Excellence",
-      "company": "Amazon",
-      "location": "Chennai, Tamil Nadu, India",
-      "posted_time": "2026-12-18",
-      "url": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-alexa-excellence-at-amazon-4503988531",
-      "yoe_found": 2,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-18T19:32:07.183503+00:00"
-    },
-    {
-      "id": "4502969797",
-      "title": "Operations Specialist",
-      "company": "Expedia Group",
-      "location": "Gurgaon, Haryana, India",
-      "posted_time": "2026-12-18",
-      "url": "https://in.linkedin.com/jobs/view/operations-specialist-at-expedia-group-4502969797",
-      "yoe_found": 3,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-18T19:32:07.183503+00:00"
-    },
     {
       "id": "4503371833",
       "title": "Application Support Intermediate Analyst",
@@ -79,19 +40,6 @@
       "is_priority": true,
       "is_duplicate": false,
       "found_at": "2026-12-20T15:37:09.539218+00:00"
-    },
-    {
-      "id": "4504135189",
-      "title": "Platform Developer",
-      "company": "Capgemini Engineering",
-      "location": "Chennai, Tamil Nadu, India",
-      "posted_time": "2026-12-18",
-      "url": "https://in.linkedin.com/jobs/view/platform-developer-at-capgemini-engineering-4504135189",
-      "yoe_found": 4,
-      "yoe_max": 9,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-18T19:32:07.183503+00:00"
     },
     {
       "id": "4504364267",
@@ -289,17 +237,43 @@
       "found_at": "2026-12-20T15:37:09.539218+00:00"
     },
     {
-      "id": "4491165848",
-      "title": "Azure Cloud Engineer I",
-      "company": "Rackspace",
-      "location": "Gurgaon Rural, Haryana, India",
-      "posted_time": "2026-12-18",
-      "url": "https://in.linkedin.com/jobs/view/azure-cloud-engineer-i-at-rackspace-4491165848",
-      "yoe_found": 2,
+      "id": "4461124908",
+      "title": "Software Engineer (Cloud / Distributed / Java / Python)",
+      "company": "NetApp",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-20",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-cloud-distributed-java-python-at-netapp-4461124908",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-20T19:54:43.808852+00:00"
+    },
+    {
+      "id": "4485844309",
+      "title": "Application Developer-AWS Cloud FullStack",
+      "company": "IBM",
+      "location": "Pune Division, Maharashtra, India",
+      "posted_time": "2026-12-20",
+      "url": "https://in.linkedin.com/jobs/view/application-developer-aws-cloud-fullstack-at-ibm-4485844309",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-20T19:54:43.808852+00:00"
+    },
+    {
+      "id": "4503616382",
+      "title": "DevOps & Cloud Engineer- Full Time",
+      "company": "Gravity Infosolutions, Inc.",
+      "location": "Noida, Uttar Pradesh, India",
+      "posted_time": "2026-12-20",
+      "url": "https://in.linkedin.com/jobs/view/devops-cloud-engineer-full-time-at-gravity-infosolutions-inc-4503616382",
+      "yoe_found": 1,
       "yoe_max": 3,
       "is_priority": false,
       "is_duplicate": false,
-      "found_at": "2026-12-18T19:32:07.183503+00:00"
+      "found_at": "2026-12-20T19:54:43.808852+00:00"
     },
     {
       "id": "4495574476",
@@ -365,6 +339,19 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-20T15:37:09.539218+00:00"
+    },
+    {
+      "id": "4504509972",
+      "title": "MLOps Engineer",
+      "company": "EAZYGURUS IT TRAINING",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-20",
+      "url": "https://in.linkedin.com/jobs/view/mlops-engineer-at-eazygurus-it-training-4504509972",
+      "yoe_found": 2,
+      "yoe_max": 5,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-20T19:54:43.808852+00:00"
     },
     {
       "id": "4504176630",
@@ -510,17 +497,30 @@
       "found_at": "2026-12-20T15:37:09.539218+00:00"
     },
     {
-      "id": "4502529919",
-      "title": "CloudOps Engineer",
-      "company": "Radware",
-      "location": "Chennai, Tamil Nadu, India",
-      "posted_time": "2026-12-18",
-      "url": "https://in.linkedin.com/jobs/view/cloudops-engineer-at-radware-4502529919",
-      "yoe_found": 4,
-      "yoe_max": null,
+      "id": "4504509973",
+      "title": "DevOps Engineer",
+      "company": "EAZYGURUS IT TRAINING",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-20",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-eazygurus-it-training-4504509973",
+      "yoe_found": 3,
+      "yoe_max": 8,
       "is_priority": false,
       "is_duplicate": false,
-      "found_at": "2026-12-18T19:32:07.183503+00:00"
+      "found_at": "2026-12-20T19:54:43.808852+00:00"
+    },
+    {
+      "id": "4502842142",
+      "title": "Senior API Integration & Automation Engineer - VOIS",
+      "company": "Vodafone",
+      "location": "Pune Division, Maharashtra, India",
+      "posted_time": "2026-12-20",
+      "url": "https://in.linkedin.com/jobs/view/senior-api-integration-automation-engineer-vois-at-vodafone-4502842142",
+      "yoe_found": 3,
+      "yoe_max": 6,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-20T19:54:43.808852+00:00"
     },
     {
       "id": "4504178758",
@@ -573,45 +573,6 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-20T15:37:09.539218+00:00"
-    },
-    {
-      "id": "4502500523",
-      "title": "DevSecOps Engineer",
-      "company": "Nuclay",
-      "location": "Gurugram, Haryana, India",
-      "posted_time": "2026-12-18",
-      "url": "https://in.linkedin.com/jobs/view/devsecops-engineer-at-nuclay-4502500523",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-18T19:32:07.183503+00:00"
-    },
-    {
-      "id": "4504140055",
-      "title": "Software Engineer - Kubernetes Platform",
-      "company": "Nasuni",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-18",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-kubernetes-platform-at-nasuni-4504140055",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-18T19:32:07.183503+00:00"
-    },
-    {
-      "id": "4502551016",
-      "title": "Data Centre - Ops Engineer",
-      "company": "Radware",
-      "location": "Chennai, Tamil Nadu, India",
-      "posted_time": "2026-12-18",
-      "url": "https://in.linkedin.com/jobs/view/data-centre-ops-engineer-at-radware-4502551016",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-18T19:32:07.183503+00:00"
     },
     {
       "id": "4503984147",
@@ -989,6 +950,123 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-20T15:37:09.539218+00:00"
+    },
+    {
+      "id": "4480350997",
+      "title": "Vendor Personnel",
+      "company": "eClerx",
+      "location": "Mumbai, Maharashtra, India",
+      "posted_time": "2026-12-20",
+      "url": "https://in.linkedin.com/jobs/view/vendor-personnel-at-eclerx-4480350997",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-20T19:54:43.808852+00:00"
+    },
+    {
+      "id": "4486997223",
+      "title": "Software Engineer - IT Enterprise Applications",
+      "company": "Micron Technology",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-20",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-it-enterprise-applications-at-micron-technology-4486997223",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-20T19:54:43.808852+00:00"
+    },
+    {
+      "id": "4416633958",
+      "title": "Software Development Engineer Fullstack III",
+      "company": "TELUS Digital",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-20",
+      "url": "https://in.linkedin.com/jobs/view/software-development-engineer-fullstack-iii-at-telus-digital-4416633958",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-20T19:54:43.808852+00:00"
+    },
+    {
+      "id": "4480508972",
+      "title": "Software Development Engineer 5",
+      "company": "WEX",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-20",
+      "url": "https://in.linkedin.com/jobs/view/software-development-engineer-5-at-wex-4480508972",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-20T19:54:43.808852+00:00"
+    },
+    {
+      "id": "4486973632",
+      "title": "AI Forward Deployed Engineer",
+      "company": "Visteon Corporation",
+      "location": "Greater Kolkata Area",
+      "posted_time": "2026-12-20",
+      "url": "https://in.linkedin.com/jobs/view/ai-forward-deployed-engineer-at-visteon-corporation-4486973632",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-20T19:54:43.808852+00:00"
+    },
+    {
+      "id": "4494484319",
+      "title": "Software Engineer III - Java, React, Cloud",
+      "company": "JPMorganChase",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-20",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-iii-java-react-cloud-at-jpmorganchase-4494484319",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-20T19:54:43.808852+00:00"
+    },
+    {
+      "id": "4471618427",
+      "title": "AI Engineer",
+      "company": "Ecolab",
+      "location": "Bengaluru East, Karnataka, India",
+      "posted_time": "2026-12-20",
+      "url": "https://in.linkedin.com/jobs/view/ai-engineer-at-ecolab-4471618427",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-20T19:54:43.808852+00:00"
+    },
+    {
+      "id": "4477017329",
+      "title": "MS - IT Infra/Cloud - Associate(Analyst) - ITAM- operate",
+      "company": "PwC Acceleration Center India",
+      "location": "Bengaluru East, Karnataka, India",
+      "posted_time": "2026-12-20",
+      "url": "https://in.linkedin.com/jobs/view/ms-it-infra-cloud-associate-analyst-itam-operate-at-pwc-acceleration-center-india-4477017329",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-20T19:54:43.808852+00:00"
+    },
+    {
+      "id": "4443156340",
+      "title": "Network Engineer - NIA (BLR)",
+      "company": "Burns & McDonnell India",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-20",
+      "url": "https://in.linkedin.com/jobs/view/network-engineer-nia-blr-at-burns-mcdonnell-india-4443156340",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-20T19:54:43.808852+00:00"
     }
   ]
 }
