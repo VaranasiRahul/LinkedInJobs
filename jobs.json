@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T19:54:43.808938+00:00",
+  "last_updated": "2026-12-20T23:04:54.006238+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,7 +13,7 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 81,
+  "total_jobs": 83,
   "jobs": [
     {
       "id": "4503371833",
@@ -263,6 +263,19 @@
       "found_at": "2026-12-20T19:54:43.808852+00:00"
     },
     {
+      "id": "4503621643",
+      "title": "Linux Cloud Admin",
+      "company": "Infosys",
+      "location": "Pune Division, Maharashtra, India",
+      "posted_time": "2026-12-20",
+      "url": "https://in.linkedin.com/jobs/view/linux-cloud-admin-at-infosys-4503621643",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-20T23:04:54.006159+00:00"
+    },
+    {
       "id": "4503616382",
       "title": "DevOps & Cloud Engineer- Full Time",
       "company": "Gravity Infosolutions, Inc.",
@@ -352,19 +365,6 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-20T19:54:43.808852+00:00"
-    },
-    {
-      "id": "4504176630",
-      "title": "Applied AI SRE Engineer",
-      "company": "Clarus Advisors",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-18",
-      "url": "https://in.linkedin.com/jobs/view/applied-ai-sre-engineer-at-clarus-advisors-4504176630",
-      "yoe_found": 3,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-18T23:02:56.297330+00:00"
     },
     {
       "id": "4459975305",
@@ -521,6 +521,19 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-20T19:54:43.808852+00:00"
+    },
+    {
+      "id": "4498249587",
+      "title": "Software Engineer",
+      "company": "PFI Innovation Centre India",
+      "location": "Gurgaon, Haryana, India",
+      "posted_time": "2026-12-20",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-at-pfi-innovation-centre-india-4498249587",
+      "yoe_found": 3,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-20T23:04:54.006159+00:00"
     },
     {
       "id": "4504178758",
@@ -1067,6 +1080,19 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-20T19:54:43.808852+00:00"
+    },
+    {
+      "id": "4504541426",
+      "title": "NOC Engineer - Level 3",
+      "company": "Speedcast",
+      "location": "India",
+      "posted_time": "2026-12-20",
+      "url": "https://in.linkedin.com/jobs/view/noc-engineer-level-3-at-speedcast-4504541426",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-20T23:04:54.006159+00:00"
     }
   ]
 }
