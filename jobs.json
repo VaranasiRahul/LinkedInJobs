@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T23:45:32.044626+00:00",
+  "last_updated": "2026-12-20T03:17:54.935848+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,7 +13,7 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 87,
+  "total_jobs": 85,
   "jobs": [
     {
       "id": "4502540714",
@@ -68,17 +68,17 @@
       "found_at": "2026-12-18T19:32:07.183503+00:00"
     },
     {
-      "id": "4502360651",
-      "title": "Azure cloud engineer specialized with AKS",
-      "company": "Cognizant",
-      "location": "Chennai, Tamil Nadu, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/azure-cloud-engineer-specialized-with-aks-at-cognizant-4502360651",
-      "yoe_found": null,
+      "id": "4504364267",
+      "title": "Software Engineer 2",
+      "company": "Microsoft",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-19",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-2-at-microsoft-4504364267",
+      "yoe_found": 4,
       "yoe_max": null,
       "is_priority": true,
       "is_duplicate": false,
-      "found_at": "2026-12-18T02:04:41.599240+00:00"
+      "found_at": "2026-12-20T03:17:54.935745+00:00"
     },
     {
       "id": "4502357827",
@@ -469,45 +469,6 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-19T23:45:32.044564+00:00"
-    },
-    {
-      "id": "4503902278",
-      "title": "SSE DevOPS Engineer",
-      "company": "Societe Generale Global Solution Centre",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/sse-devops-engineer-at-societe-generale-global-solution-centre-4503902278",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-18T02:04:41.599240+00:00"
-    },
-    {
-      "id": "4502047067",
-      "title": "Engineer I, Platform Engineer",
-      "company": "GSK",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/engineer-i-platform-engineer-at-gsk-4502047067",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-18T02:04:41.599240+00:00"
-    },
-    {
-      "id": "4502041086",
-      "title": "Azure DevSecOps Engineer",
-      "company": "SoTalent",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-17",
-      "url": "https://in.linkedin.com/jobs/view/azure-devsecops-engineer-at-sotalent-4502041086",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-18T02:04:41.599240+00:00"
     },
     {
       "id": "4502087355",
@@ -1145,6 +1106,19 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-19T20:59:01.850841+00:00"
+    },
+    {
+      "id": "4503381781",
+      "title": "DevOps & Cloud Engineer",
+      "company": "https://drone-port.in/",
+      "location": "Chennai, Tamil Nadu, India",
+      "posted_time": "2026-12-20",
+      "url": "https://in.linkedin.com/jobs/view/devops-cloud-engineer-at-https-drone-port-in-4503381781",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-20T03:17:54.935745+00:00"
     }
   ]
 }
