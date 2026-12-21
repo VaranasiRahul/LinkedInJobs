@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T02:01:54.762336+00:00",
+  "last_updated": "2026-12-21T08:27:39.209526+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,7 +13,7 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 83,
+  "total_jobs": 99,
   "jobs": [
     {
       "id": "4503371833",
@@ -42,6 +42,19 @@
       "found_at": "2026-12-20T15:37:09.539218+00:00"
     },
     {
+      "id": "4504558844",
+      "title": "DEVOPS ENGINEER L3",
+      "company": "Wipro",
+      "location": "Pune Division, Maharashtra, India",
+      "posted_time": "2026-12-21",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-l3-at-wipro-4504558844",
+      "yoe_found": 3,
+      "yoe_max": 5,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-21T08:27:39.209404+00:00"
+    },
+    {
       "id": "4504364267",
       "title": "Software Engineer 2",
       "company": "Microsoft",
@@ -53,6 +66,19 @@
       "is_priority": true,
       "is_duplicate": false,
       "found_at": "2026-12-20T03:17:54.935745+00:00"
+    },
+    {
+      "id": "4502854167",
+      "title": "SRE Engineer - Night Shift.",
+      "company": "Coforge",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-21",
+      "url": "https://in.linkedin.com/jobs/view/sre-engineer-night-shift-at-coforge-4502854167",
+      "yoe_found": 4,
+      "yoe_max": 7,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-21T08:27:39.209404+00:00"
     },
     {
       "id": "4504334981",
@@ -289,17 +315,30 @@
       "found_at": "2026-12-20T19:54:43.808852+00:00"
     },
     {
-      "id": "4495574476",
-      "title": "System Administrator, VMWare+Windowsdows+Azure",
-      "company": "Vontier",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-18",
-      "url": "https://in.linkedin.com/jobs/view/system-administrator-vmware%2Bwindowsdows%2Bazure-at-vontier-4495574476",
-      "yoe_found": 2,
-      "yoe_max": 4,
+      "id": "4502857326",
+      "title": "DevOps Engineer",
+      "company": "TechnoNexis",
+      "location": "Pune District, Maharashtra, India",
+      "posted_time": "2026-12-21",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-technonexis-4502857326",
+      "yoe_found": 1,
+      "yoe_max": null,
       "is_priority": false,
       "is_duplicate": false,
-      "found_at": "2026-12-19T07:24:21.523364+00:00"
+      "found_at": "2026-12-21T08:27:39.209404+00:00"
+    },
+    {
+      "id": "4504556176",
+      "title": "L1 Linux System Administrator",
+      "company": "Neysa",
+      "location": "Mumbai Metropolitan Region",
+      "posted_time": "2026-12-21",
+      "url": "https://in.linkedin.com/jobs/view/l1-linux-system-administrator-at-neysa-4504556176",
+      "yoe_found": 1,
+      "yoe_max": 5,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-21T08:27:39.209404+00:00"
     },
     {
       "id": "4504369181",
@@ -367,43 +406,17 @@
       "found_at": "2026-12-20T19:54:43.808852+00:00"
     },
     {
-      "id": "4459975305",
-      "title": "AWS Migration Specialist - Senior Associate",
-      "company": "PwC Acceleration Center India",
-      "location": "Bengaluru East, Karnataka, India",
-      "posted_time": "2026-12-18",
-      "url": "https://in.linkedin.com/jobs/view/aws-migration-specialist-senior-associate-at-pwc-acceleration-center-india-4459975305",
-      "yoe_found": 3,
-      "yoe_max": null,
+      "id": "4503660189",
+      "title": "System Engineer",
+      "company": "Sectona",
+      "location": "Mumbai, Maharashtra, India",
+      "posted_time": "2026-12-21",
+      "url": "https://in.linkedin.com/jobs/view/system-engineer-at-sectona-4503660189",
+      "yoe_found": 2,
+      "yoe_max": 6,
       "is_priority": false,
       "is_duplicate": false,
-      "found_at": "2026-12-19T07:24:21.523364+00:00"
-    },
-    {
-      "id": "4503342456",
-      "title": "Senior, Infrastructure Services",
-      "company": "Forterro",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-19",
-      "url": "https://in.linkedin.com/jobs/view/senior-infrastructure-services-at-forterro-4503342456",
-      "yoe_found": 3,
-      "yoe_max": 5,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-19T07:24:21.523364+00:00"
-    },
-    {
-      "id": "4503348392",
-      "title": "Infrastructure Consultant",
-      "company": "Forterro",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-19",
-      "url": "https://in.linkedin.com/jobs/view/infrastructure-consultant-at-forterro-4503348392",
-      "yoe_found": 3,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-19T07:24:21.523364+00:00"
+      "found_at": "2026-12-21T08:27:39.209404+00:00"
     },
     {
       "id": "4503385966",
@@ -536,6 +549,32 @@
       "found_at": "2026-12-20T23:04:54.006159+00:00"
     },
     {
+      "id": "4503659516",
+      "title": "Platform Engineer II | 3\u20135 years+ YOE",
+      "company": "LogicHive\u00ae",
+      "location": "Karnataka, India",
+      "posted_time": "2026-12-21",
+      "url": "https://in.linkedin.com/jobs/view/platform-engineer-ii-3%E2%80%935-years%2B-yoe-at-logichive%C2%AE-4503659516",
+      "yoe_found": 3,
+      "yoe_max": 5,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-21T08:27:39.209404+00:00"
+    },
+    {
+      "id": "4503658109",
+      "title": "AI Native Software Engineer (Amazon Web Services, 2-4 yrs)",
+      "company": "Archer",
+      "location": "Pune Division, Maharashtra, India",
+      "posted_time": "2026-12-21",
+      "url": "https://in.linkedin.com/jobs/view/ai-native-software-engineer-amazon-web-services-2-4-yrs-at-archer-4503658109",
+      "yoe_found": 3,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-21T08:27:39.209404+00:00"
+    },
+    {
       "id": "4503354230",
       "title": "Network Operations Engineer",
       "company": "Avinyaa Technologies, LLC.",
@@ -575,17 +614,56 @@
       "found_at": "2026-12-20T15:37:09.539218+00:00"
     },
     {
-      "id": "4503984147",
-      "title": "Linux Engineer",
-      "company": "Cyfuture",
-      "location": "Noida, Uttar Pradesh, India",
-      "posted_time": "2026-12-18",
-      "url": "https://in.linkedin.com/jobs/view/linux-engineer-at-cyfuture-4503984147",
-      "yoe_found": null,
+      "id": "4503640572",
+      "title": "Software DevOps Engineer - Gen Software and ML software",
+      "company": "The ePlane Company",
+      "location": "Chennai, Tamil Nadu, India",
+      "posted_time": "2026-12-20",
+      "url": "https://in.linkedin.com/jobs/view/software-devops-engineer-gen-software-and-ml-software-at-the-eplane-company-4503640572",
+      "yoe_found": 4,
       "yoe_max": null,
       "is_priority": false,
       "is_duplicate": false,
-      "found_at": "2026-12-19T07:24:21.523364+00:00"
+      "found_at": "2026-12-21T08:27:39.209404+00:00"
+    },
+    {
+      "id": "4502843996",
+      "title": "Devops/SRE engineer- Hybrid-Bangalore",
+      "company": "IH",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-21",
+      "url": "https://in.linkedin.com/jobs/view/devops-sre-engineer-hybrid-bangalore-4502843996",
+      "yoe_found": 4,
+      "yoe_max": 6,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-21T08:27:39.209404+00:00"
+    },
+    {
+      "id": "4500961194",
+      "title": "DevOps Engineer",
+      "company": "Rapido",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-21",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-rapido-4500961194",
+      "yoe_found": 4,
+      "yoe_max": 8,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-21T08:27:39.209404+00:00"
+    },
+    {
+      "id": "4497292412",
+      "title": "Infrastructure Engineer",
+      "company": "DataLunix",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-21",
+      "url": "https://in.linkedin.com/jobs/view/infrastructure-engineer-at-datalunix-4497292412",
+      "yoe_found": 4,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-21T08:27:39.209404+00:00"
     },
     {
       "id": "4503353396",
@@ -1093,6 +1171,136 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-21T02:01:54.762268+00:00"
+    },
+    {
+      "id": "4502850589",
+      "title": "Devops Engineer_107704",
+      "company": "MyCareernet",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-21",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-107704-at-mycareernet-4502850589",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-21T08:27:39.209404+00:00"
+    },
+    {
+      "id": "4501698039",
+      "title": "DevOps Engineer",
+      "company": "Lumber",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-21",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-lumber-4501698039",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-21T08:27:39.209404+00:00"
+    },
+    {
+      "id": "4483673519",
+      "title": "Technical Consultant Int - Cloud - Python Automation, Shell Scripting, RestAPI, CI/CD",
+      "company": "Blue Yonder",
+      "location": "Coimbatore, Tamil Nadu, India",
+      "posted_time": "2026-12-21",
+      "url": "https://in.linkedin.com/jobs/view/technical-consultant-int-cloud-python-automation-shell-scripting-restapi-ci-cd-at-blue-yonder-4483673519",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-21T08:27:39.209404+00:00"
+    },
+    {
+      "id": "4502868014",
+      "title": "Azure Devops Engineer",
+      "company": "Akkodis",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-21",
+      "url": "https://in.linkedin.com/jobs/view/azure-devops-engineer-at-akkodis-4502868014",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-21T08:27:39.209404+00:00"
+    },
+    {
+      "id": "4502851336",
+      "title": "Associate Engineer II",
+      "company": "7-Eleven Global Solution Center \u2013 India",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-21",
+      "url": "https://in.linkedin.com/jobs/view/associate-engineer-ii-at-7-eleven-global-solution-center-%E2%80%93-india-4502851336",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-21T08:27:39.209404+00:00"
+    },
+    {
+      "id": "4503656194",
+      "title": "Forward Deployed Engineer (Agentic Orchestration, 5-7 yrs)",
+      "company": "Archer",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-21",
+      "url": "https://in.linkedin.com/jobs/view/forward-deployed-engineer-agentic-orchestration-5-7-yrs-at-archer-4503656194",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-21T08:27:39.209404+00:00"
+    },
+    {
+      "id": "4503643773",
+      "title": "Forward Deployed Engineer (Agentic Orchestration, 8-12 yrs)",
+      "company": "Archer",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-21",
+      "url": "https://in.linkedin.com/jobs/view/forward-deployed-engineer-agentic-orchestration-8-12-yrs-at-archer-4503643773",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-21T08:27:39.209404+00:00"
+    },
+    {
+      "id": "4504577247",
+      "title": "Cloud Engineer",
+      "company": "Cyfuture",
+      "location": "Noida, Uttar Pradesh, India",
+      "posted_time": "2026-12-21",
+      "url": "https://in.linkedin.com/jobs/view/cloud-engineer-at-cyfuture-4504577247",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-21T08:27:39.209404+00:00"
+    },
+    {
+      "id": "4502851512",
+      "title": "Cloud & Network Security Engineer",
+      "company": "iFalcon Consultancy Services",
+      "location": "Gujarat, India",
+      "posted_time": "2026-12-21",
+      "url": "https://in.linkedin.com/jobs/view/cloud-network-security-engineer-at-ifalcon-consultancy-services-4502851512",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-21T08:27:39.209404+00:00"
+    },
+    {
+      "id": "4502848768",
+      "title": "Linux / AIX / VMware Engineer (L2/L3)",
+      "company": "Aionos",
+      "location": "Pune District, Maharashtra, India",
+      "posted_time": "2026-12-21",
+      "url": "https://in.linkedin.com/jobs/view/linux-aix-vmware-engineer-l2-l3-at-aionos-4502848768",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-21T08:27:39.209404+00:00"
     }
   ]
 }
