@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T23:04:54.006238+00:00",
+  "last_updated": "2026-12-21T02:01:54.762336+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -534,19 +534,6 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-20T23:04:54.006159+00:00"
-    },
-    {
-      "id": "4504178758",
-      "title": "I O Engineering Consultant",
-      "company": "Optum India",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-18",
-      "url": "https://in.linkedin.com/jobs/view/i-o-engineering-consultant-at-optum-india-4504178758",
-      "yoe_found": 4,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-19T01:59:59.847454+00:00"
     },
     {
       "id": "4503354230",
@@ -1093,6 +1080,19 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-20T23:04:54.006159+00:00"
+    },
+    {
+      "id": "4504549221",
+      "title": "MDM Engineer \u2013 Customer",
+      "company": "Rockwell Automation",
+      "location": "Pune Division, Maharashtra, India",
+      "posted_time": "2026-12-21",
+      "url": "https://in.linkedin.com/jobs/view/mdm-engineer-%E2%80%93-customer-at-rockwell-automation-4504549221",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-21T02:01:54.762268+00:00"
     }
   ]
 }
