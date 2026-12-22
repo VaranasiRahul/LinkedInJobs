@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T07:20:30.048967+00:00",
+  "last_updated": "2026-12-22T15:19:14.793346+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,8 +13,21 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 117,
+  "total_jobs": 131,
   "jobs": [
+    {
+      "id": "4504455306",
+      "title": "Production Support- Director-Software Prod Management & Reliability Engineering",
+      "company": "Morgan Stanley",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-22",
+      "url": "https://in.linkedin.com/jobs/view/production-support-director-software-prod-management-reliability-engineering-at-morgan-stanley-4504455306",
+      "yoe_found": 2,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-22T15:19:14.793238+00:00"
+    },
     {
       "id": "4503371833",
       "title": "Application Support Intermediate Analyst",
@@ -66,32 +79,6 @@
       "is_priority": true,
       "is_duplicate": false,
       "found_at": "2026-12-21T08:27:39.209404+00:00"
-    },
-    {
-      "id": "4469346537",
-      "title": "Solutions Support Engineer",
-      "company": "Wiz (a Google Company)",
-      "location": "India",
-      "posted_time": "2026-12-19",
-      "url": "https://in.linkedin.com/jobs/view/solutions-support-engineer-at-wiz-a-google-company-4469346537",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-20T09:47:09.819370+00:00"
-    },
-    {
-      "id": "4503371749",
-      "title": "Technology Operations Engineer",
-      "company": "Cognizant",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-19",
-      "url": "https://in.linkedin.com/jobs/view/technology-operations-engineer-at-cognizant-4503371749",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-20T09:47:09.819370+00:00"
     },
     {
       "id": "4503398698",
@@ -341,6 +328,58 @@
       "found_at": "2026-12-22T01:00:46.671436+00:00"
     },
     {
+      "id": "4505186669",
+      "title": "System Development Engineer, XB Selection Tech and Services",
+      "company": "Amazon",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-22",
+      "url": "https://in.linkedin.com/jobs/view/system-development-engineer-xb-selection-tech-and-services-at-amazon-4505186669",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-22T15:19:14.793238+00:00"
+    },
+    {
+      "id": "4496701918",
+      "title": "AI Native Software Engineer",
+      "company": "Accenture in India",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-22",
+      "url": "https://in.linkedin.com/jobs/view/ai-native-software-engineer-at-accenture-in-india-4496701918",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-22T15:19:14.793238+00:00"
+    },
+    {
+      "id": "4504462542",
+      "title": "Infrastructure Engineer",
+      "company": "Hexaware Technologies",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-22",
+      "url": "https://in.linkedin.com/jobs/view/infrastructure-engineer-at-hexaware-technologies-4504462542",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-22T15:19:14.793238+00:00"
+    },
+    {
+      "id": "4492073071",
+      "title": "Unix/Linux Systems Engineer",
+      "company": "Sonata Software",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-22",
+      "url": "https://in.linkedin.com/jobs/view/unix-linux-systems-engineer-at-sonata-software-4492073071",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-22T15:19:14.793238+00:00"
+    },
+    {
       "id": "4503616382",
       "title": "DevOps & Cloud Engineer- Full Time",
       "company": "Gravity Infosolutions, Inc.",
@@ -378,6 +417,19 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-21T08:27:39.209404+00:00"
+    },
+    {
+      "id": "4504447452",
+      "title": "Senior Site Reliability Engineer",
+      "company": "Staffington Global",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-22",
+      "url": "https://in.linkedin.com/jobs/view/senior-site-reliability-engineer-at-staffington-global-4504447452",
+      "yoe_found": 1,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-22T15:19:14.793238+00:00"
     },
     {
       "id": "4494904940",
@@ -456,6 +508,45 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-22T01:00:46.671436+00:00"
+    },
+    {
+      "id": "4505161747",
+      "title": "DevOps & Cloud Engineer",
+      "company": "Kaizenith Technologies",
+      "location": "Ahmedabad, Gujarat, India",
+      "posted_time": "2026-12-22",
+      "url": "https://in.linkedin.com/jobs/view/devops-cloud-engineer-at-kaizenith-technologies-4505161747",
+      "yoe_found": 2,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-22T15:19:14.793238+00:00"
+    },
+    {
+      "id": "4504451266",
+      "title": "CAT II - Platform Engineer III",
+      "company": "The Standard India",
+      "location": "Bengaluru East, Karnataka, India",
+      "posted_time": "2026-12-22",
+      "url": "https://in.linkedin.com/jobs/view/cat-ii-platform-engineer-iii-at-the-standard-india-4504451266",
+      "yoe_found": 2,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-22T15:19:14.793238+00:00"
+    },
+    {
+      "id": "4503501288",
+      "title": "System Administrator",
+      "company": "Qualifacts",
+      "location": "Vadodara, Gujarat, India",
+      "posted_time": "2026-12-22",
+      "url": "https://in.linkedin.com/jobs/view/system-administrator-at-qualifacts-4503501288",
+      "yoe_found": 2,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-22T15:19:14.793238+00:00"
     },
     {
       "id": "4503385966",
@@ -679,6 +770,32 @@
       "found_at": "2026-12-22T07:20:30.048877+00:00"
     },
     {
+      "id": "4505175188",
+      "title": "DevOps & Cloud Infrastructure Engineer",
+      "company": "PPFAS Mutual Fund",
+      "location": "Mumbai, Maharashtra, India",
+      "posted_time": "2026-12-22",
+      "url": "https://in.linkedin.com/jobs/view/devops-cloud-infrastructure-engineer-at-ppfas-mutual-fund-4505175188",
+      "yoe_found": 3,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-22T15:19:14.793238+00:00"
+    },
+    {
+      "id": "4496224605",
+      "title": "Software Engineer, Backend",
+      "company": "DoorDash",
+      "location": "Pune/Pimpri-Chinchwad Area",
+      "posted_time": "2026-12-22",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-backend-at-doordash-4496224605",
+      "yoe_found": 3,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-22T15:19:14.793238+00:00"
+    },
+    {
       "id": "4494262337",
       "title": "Software Engineer",
       "company": "Cargill",
@@ -783,43 +900,17 @@
       "found_at": "2026-12-22T07:20:30.048877+00:00"
     },
     {
-      "id": "4504365385",
-      "title": "Infrastructure Engineer III",
-      "company": "JPMorganChase",
+      "id": "4505175038",
+      "title": "Senior Site Reliability Engineer - Azure, AI/ML & Agentic AI",
+      "company": "Innova ESI",
       "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-19",
-      "url": "https://in.linkedin.com/jobs/view/infrastructure-engineer-iii-at-jpmorganchase-4504365385",
-      "yoe_found": null,
+      "posted_time": "2026-12-22",
+      "url": "https://in.linkedin.com/jobs/view/senior-site-reliability-engineer-azure-ai-ml-agentic-ai-at-innova-esi-4505175038",
+      "yoe_found": 4,
       "yoe_max": null,
       "is_priority": false,
       "is_duplicate": false,
-      "found_at": "2026-12-20T09:47:09.819370+00:00"
-    },
-    {
-      "id": "4504345508",
-      "title": "Forward Deployed Engineer",
-      "company": "Uplers",
-      "location": "Delhi, India",
-      "posted_time": "2026-12-19",
-      "url": "https://in.linkedin.com/jobs/view/forward-deployed-engineer-at-uplers-4504345508",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-20T09:47:09.819370+00:00"
-    },
-    {
-      "id": "4503600081",
-      "title": "Linux \u10e1\u10d8\u10e1\u10e2\u10d4\u10db\u10d8\u10e1 \u10d0\u10d3\u10db\u10d8\u10dc\u10d8\u10e1\u10e2\u10e0\u10d0\u10e2\u10dd\u10e0\u10d8",
-      "company": "MagtiCom-\u10db\u10d0\u10d2\u10d7\u10d8\u10d9\u10dd\u10db\u10d8",
-      "location": "Bengaluru East, Karnataka, India",
-      "posted_time": "2026-12-20",
-      "url": "https://in.linkedin.com/jobs/view/linux-%E1%83%A1%E1%83%98%E1%83%A1%E1%83%A2%E1%83%94%E1%83%9B%E1%83%98%E1%83%A1-%E1%83%90%E1%83%93%E1%83%9B%E1%83%98%E1%83%9C%E1%83%98%E1%83%A1%E1%83%A2%E1%83%A0%E1%83%90%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98-at-magticom-%E1%83%9B%E1%83%90%E1%83%92%E1%83%97%E1%83%98%E1%83%99%E1%83%9D%E1%83%9B%E1%83%98-4503600081",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-20T09:47:09.819370+00:00"
+      "found_at": "2026-12-22T15:19:14.793238+00:00"
     },
     {
       "id": "4503393735",
@@ -1535,6 +1626,97 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-22T07:20:30.048877+00:00"
+    },
+    {
+      "id": "4505161598",
+      "title": "DevOps Engineer",
+      "company": "Teamware Solutions",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-22",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-teamware-solutions-4505161598",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-22T15:19:14.793238+00:00"
+    },
+    {
+      "id": "4505189040",
+      "title": "Site Reliability Engineer",
+      "company": "SS&C Technologies",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-22",
+      "url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-at-ss-c-technologies-4505189040",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-22T15:19:14.793238+00:00"
+    },
+    {
+      "id": "4505178739",
+      "title": "Kubernates Platform Engineer",
+      "company": "CoffeeBeans",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-22",
+      "url": "https://in.linkedin.com/jobs/view/kubernates-platform-engineer-at-coffeebeans-4505178739",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-22T15:19:14.793238+00:00"
+    },
+    {
+      "id": "4504461043",
+      "title": "Observability Engineer-Prometheus & Grafana(MUMBAI/CHENNAI/GURUGRAM)",
+      "company": "Datum Technologies Group",
+      "location": "Mumbai, Maharashtra, India",
+      "posted_time": "2026-12-22",
+      "url": "https://in.linkedin.com/jobs/view/observability-engineer-prometheus-grafana-mumbai-chennai-gurugram-at-datum-technologies-group-4504461043",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-22T15:19:14.793238+00:00"
+    },
+    {
+      "id": "4505182785",
+      "title": "Middle Office - Production Support - Officer",
+      "company": "State Street",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-22",
+      "url": "https://in.linkedin.com/jobs/view/middle-office-production-support-officer-at-state-street-4505182785",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-22T15:19:14.793238+00:00"
+    },
+    {
+      "id": "4504456399",
+      "title": "Platform Engineer",
+      "company": "AXA Global Business Services (AXA GBS)",
+      "location": "Greater Bengaluru Area",
+      "posted_time": "2026-12-22",
+      "url": "https://in.linkedin.com/jobs/view/platform-engineer-at-axa-global-business-services-axa-gbs-4504456399",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-22T15:19:14.793238+00:00"
+    },
+    {
+      "id": "4505172529",
+      "title": "System Administrator \u2013 Servers, Virtualisation & Network Infrastructure",
+      "company": "PPFAS Mutual Fund",
+      "location": "Mumbai, Maharashtra, India",
+      "posted_time": "2026-12-22",
+      "url": "https://in.linkedin.com/jobs/view/system-administrator-%E2%80%93-servers-virtualisation-network-infrastructure-at-ppfas-mutual-fund-4505172529",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-22T15:19:14.793238+00:00"
     }
   ]
 }
