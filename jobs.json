@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T18:13:08.304316+00:00",
+  "last_updated": "2026-12-22T01:00:46.671524+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -328,6 +328,32 @@
       "found_at": "2026-12-21T18:13:08.304205+00:00"
     },
     {
+      "id": "4504069832",
+      "title": "AWS Migration Engineer",
+      "company": "Infosys",
+      "location": "Pune Division, Maharashtra, India",
+      "posted_time": "2026-12-21",
+      "url": "https://in.linkedin.com/jobs/view/aws-migration-engineer-at-infosys-4504069832",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-22T01:00:46.671436+00:00"
+    },
+    {
+      "id": "4503129783",
+      "title": "Core Infrastructure Engineer 2",
+      "company": "Oracle",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-21",
+      "url": "https://in.linkedin.com/jobs/view/core-infrastructure-engineer-2-at-oracle-4503129783",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-22T01:00:46.671436+00:00"
+    },
+    {
       "id": "4503616382",
       "title": "DevOps & Cloud Engineer- Full Time",
       "company": "Gravity Infosolutions, Inc.",
@@ -430,6 +456,19 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-21T18:13:08.304205+00:00"
+    },
+    {
+      "id": "4505104537",
+      "title": "Senior Devops Engineer",
+      "company": "Roche",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-21",
+      "url": "https://in.linkedin.com/jobs/view/senior-devops-engineer-at-roche-4505104537",
+      "yoe_found": 2,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-22T01:00:46.671436+00:00"
     },
     {
       "id": "4503385966",
@@ -601,17 +640,17 @@
       "found_at": "2026-12-21T18:13:08.304205+00:00"
     },
     {
-      "id": "4503354230",
-      "title": "Network Operations Engineer",
-      "company": "Avinyaa Technologies, LLC.",
-      "location": "Pune District, Maharashtra, India",
-      "posted_time": "2026-12-19",
-      "url": "https://in.linkedin.com/jobs/view/network-operations-engineer-at-avinyaa-technologies-llc-4503354230",
-      "yoe_found": 4,
-      "yoe_max": null,
+      "id": "4503121274",
+      "title": "Senior DevOps Engineer \u2013 Cloud & Infrastructure",
+      "company": "Asmadiya Technologies",
+      "location": "Pune/Pimpri-Chinchwad Area",
+      "posted_time": "2026-12-21",
+      "url": "https://in.linkedin.com/jobs/view/senior-devops-engineer-%E2%80%93-cloud-infrastructure-at-asmadiya-technologies-4503121274",
+      "yoe_found": 3,
+      "yoe_max": 5,
       "is_priority": false,
       "is_duplicate": false,
-      "found_at": "2026-12-19T23:45:32.044564+00:00"
+      "found_at": "2026-12-22T01:00:46.671436+00:00"
     },
     {
       "id": "4494262337",
@@ -703,58 +742,6 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-21T18:13:08.304205+00:00"
-    },
-    {
-      "id": "4503394100",
-      "title": "DevOps Engineer",
-      "company": "Aurenith",
-      "location": "Greater Delhi Area",
-      "posted_time": "2026-12-19",
-      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-aurenith-4503394100",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-19T20:59:01.850841+00:00"
-    },
-    {
-      "id": "4503355291",
-      "title": "MLOps Engineer | 3\u20136+ YOE | Delhi | Immediate Joiner | Onsite-Full Time",
-      "company": "Codians.ai",
-      "location": "Delhi, India",
-      "posted_time": "2026-12-19",
-      "url": "https://in.linkedin.com/jobs/view/mlops-engineer-3%E2%80%936%2B-yoe-delhi-immediate-joiner-onsite-full-time-at-codians-ai-4503355291",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-19T20:59:01.850841+00:00"
-    },
-    {
-      "id": "4503386406",
-      "title": "Forward Deployed Engineer \u2013 AI & Full Stack | AWS | NVIDIA GPU | DevSecOps | Remote",
-      "company": "AppXcess Technologies",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-19",
-      "url": "https://in.linkedin.com/jobs/view/forward-deployed-engineer-%E2%80%93-ai-full-stack-aws-nvidia-gpu-devsecops-remote-at-appxcess-technologies-4503386406",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-19T20:59:01.850841+00:00"
-    },
-    {
-      "id": "4504364429",
-      "title": "Software Engineer III - Python, AWS, Amazon Connect",
-      "company": "JPMorganChase",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-19",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-iii-python-aws-amazon-connect-at-jpmorganchase-4504364429",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-19T20:59:01.850841+00:00"
     },
     {
       "id": "4503381781",
@@ -1457,6 +1444,19 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-21T18:13:08.304205+00:00"
+    },
+    {
+      "id": "4503661175",
+      "title": "DevOps Engineer",
+      "company": "Scoutit",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-21",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-scoutit-4503661175",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-22T01:00:46.671436+00:00"
     }
   ]
 }
