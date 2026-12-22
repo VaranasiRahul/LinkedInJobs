@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T01:00:46.671524+00:00",
+  "last_updated": "2026-12-22T07:20:30.048967+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,7 +13,7 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 111,
+  "total_jobs": 117,
   "jobs": [
     {
       "id": "4503371833",
@@ -53,19 +53,6 @@
       "is_priority": true,
       "is_duplicate": false,
       "found_at": "2026-12-21T08:27:39.209404+00:00"
-    },
-    {
-      "id": "4504364267",
-      "title": "Software Engineer 2",
-      "company": "Microsoft",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-19",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-2-at-microsoft-4504364267",
-      "yoe_found": 4,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-20T03:17:54.935745+00:00"
     },
     {
       "id": "4502854167",
@@ -653,6 +640,45 @@
       "found_at": "2026-12-22T01:00:46.671436+00:00"
     },
     {
+      "id": "4503147623",
+      "title": "Senior DevOps Engineer \u2013 Cloud Infrastructure & Cybersecurity",
+      "company": "Spericorn Technology Inc",
+      "location": "Trivandrum, Kerala, India",
+      "posted_time": "2026-12-22",
+      "url": "https://in.linkedin.com/jobs/view/senior-devops-engineer-%E2%80%93-cloud-infrastructure-cybersecurity-at-spericorn-technology-inc-4503147623",
+      "yoe_found": 3,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-22T07:20:30.048877+00:00"
+    },
+    {
+      "id": "4503102518",
+      "title": "DevSecOps Engineer",
+      "company": "Gitforce",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-21",
+      "url": "https://in.linkedin.com/jobs/view/devsecops-engineer-at-gitforce-4503102518",
+      "yoe_found": 3,
+      "yoe_max": 5,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-22T07:20:30.048877+00:00"
+    },
+    {
+      "id": "4504429250",
+      "title": "HPC Engineer",
+      "company": "Arohana Tech Solutions Private Limited",
+      "location": "Greater Bengaluru Area",
+      "posted_time": "2026-12-22",
+      "url": "https://in.linkedin.com/jobs/view/hpc-engineer-at-arohana-tech-solutions-private-limited-4504429250",
+      "yoe_found": 3,
+      "yoe_max": 8,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-22T07:20:30.048877+00:00"
+    },
+    {
       "id": "4494262337",
       "title": "Software Engineer",
       "company": "Cargill",
@@ -744,17 +770,17 @@
       "found_at": "2026-12-21T18:13:08.304205+00:00"
     },
     {
-      "id": "4503381781",
-      "title": "DevOps & Cloud Engineer",
-      "company": "https://drone-port.in/",
-      "location": "Chennai, Tamil Nadu, India",
-      "posted_time": "2026-12-20",
-      "url": "https://in.linkedin.com/jobs/view/devops-cloud-engineer-at-https-drone-port-in-4503381781",
-      "yoe_found": null,
+      "id": "4503162438",
+      "title": "Software Engineer, Developer Experience - India",
+      "company": "JumpCloud",
+      "location": "Bengaluru East, Karnataka, India",
+      "posted_time": "2026-12-22",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-developer-experience-india-at-jumpcloud-4503162438",
+      "yoe_found": 4,
       "yoe_max": null,
       "is_priority": false,
       "is_duplicate": false,
-      "found_at": "2026-12-20T03:17:54.935745+00:00"
+      "found_at": "2026-12-22T07:20:30.048877+00:00"
     },
     {
       "id": "4504365385",
@@ -1457,6 +1483,58 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-22T01:00:46.671436+00:00"
+    },
+    {
+      "id": "4504403686",
+      "title": "DevSecOps Engineer",
+      "company": "Orange Health Labs",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-22",
+      "url": "https://in.linkedin.com/jobs/view/devsecops-engineer-at-orange-health-labs-4504403686",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-22T07:20:30.048877+00:00"
+    },
+    {
+      "id": "4501930427",
+      "title": "Site Reliability Engineer - Security (NR-2026-0259)",
+      "company": "Media.net",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-22",
+      "url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-security-nr-2026-0259-at-media-net-4501930427",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-22T07:20:30.048877+00:00"
+    },
+    {
+      "id": "4505159219",
+      "title": "Cloud Infrastructure Engineering Specialist",
+      "company": "Sapiens",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-22",
+      "url": "https://in.linkedin.com/jobs/view/cloud-infrastructure-engineering-specialist-at-sapiens-4505159219",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-22T07:20:30.048877+00:00"
+    },
+    {
+      "id": "4504414906",
+      "title": "Cloud Infrastructure Engineering Specialist",
+      "company": "Sapiens",
+      "location": "Greater Bengaluru Area",
+      "posted_time": "2026-12-22",
+      "url": "https://in.linkedin.com/jobs/view/cloud-infrastructure-engineering-specialist-at-sapiens-4504414906",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-22T07:20:30.048877+00:00"
     }
   ]
 }
