@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T01:05:16.358854+00:00",
+  "last_updated": "2026-12-23T07:08:23.322438+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,7 +13,7 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 107,
+  "total_jobs": 123,
   "jobs": [
     {
       "id": "4504455306",
@@ -326,6 +326,19 @@
       "is_priority": true,
       "is_duplicate": false,
       "found_at": "2026-12-23T01:05:16.358770+00:00"
+    },
+    {
+      "id": "4504626794",
+      "title": "Cloud Platform Engineer",
+      "company": "Hexaware Technologies",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-23",
+      "url": "https://in.linkedin.com/jobs/view/cloud-platform-engineer-at-hexaware-technologies-4504626794",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-23T07:08:23.322294+00:00"
     },
     {
       "id": "4502857326",
@@ -690,19 +703,6 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-23T01:05:16.358770+00:00"
-    },
-    {
-      "id": "4504549221",
-      "title": "MDM Engineer \u2013 Customer",
-      "company": "Rockwell Automation",
-      "location": "Pune Division, Maharashtra, India",
-      "posted_time": "2026-12-21",
-      "url": "https://in.linkedin.com/jobs/view/mdm-engineer-%E2%80%93-customer-at-rockwell-automation-4504549221",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-21T02:01:54.762268+00:00"
     },
     {
       "id": "4502850589",
@@ -1405,6 +1405,214 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-23T01:05:16.358770+00:00"
+    },
+    {
+      "id": "4503581448",
+      "title": "DevOps Engineer",
+      "company": "Lxme",
+      "location": "Mumbai, Maharashtra, India",
+      "posted_time": "2026-12-23",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-lxme-4503581448",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-23T07:08:23.322294+00:00"
+    },
+    {
+      "id": "4495793790",
+      "title": "Engineer III, Software",
+      "company": "Thermo Fisher Scientific",
+      "location": "Bengaluru East, Karnataka, India",
+      "posted_time": "2026-12-23",
+      "url": "https://in.linkedin.com/jobs/view/engineer-iii-software-at-thermo-fisher-scientific-4495793790",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-23T07:08:23.322294+00:00"
+    },
+    {
+      "id": "4504645710",
+      "title": "DevOps Automation Engineer",
+      "company": "Talentmatics",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-23",
+      "url": "https://in.linkedin.com/jobs/view/devops-automation-engineer-at-talentmatics-4504645710",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-23T07:08:23.322294+00:00"
+    },
+    {
+      "id": "4503581447",
+      "title": "Azure DevOps",
+      "company": "Tarento Group",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-23",
+      "url": "https://in.linkedin.com/jobs/view/azure-devops-at-tarento-group-4503581447",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-23T07:08:23.322294+00:00"
+    },
+    {
+      "id": "4505605663",
+      "title": "DevOps Engineer",
+      "company": "Flexiple",
+      "location": "India",
+      "posted_time": "2026-12-23",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-flexiple-4505605663",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-23T07:08:23.322294+00:00"
+    },
+    {
+      "id": "4504636917",
+      "title": "Infrastructure Automation Engineer",
+      "company": "Atari",
+      "location": "Delhi, India",
+      "posted_time": "2026-12-23",
+      "url": "https://in.linkedin.com/jobs/view/infrastructure-automation-engineer-at-atari-4504636917",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-23T07:08:23.322294+00:00"
+    },
+    {
+      "id": "4504624938",
+      "title": "PlatformOps Engineer",
+      "company": "JFrog",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-23",
+      "url": "https://in.linkedin.com/jobs/view/platformops-engineer-at-jfrog-4504624938",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-23T07:08:23.322294+00:00"
+    },
+    {
+      "id": "4504650481",
+      "title": "Site Reliability Engineer with Golang",
+      "company": "Team Geek Solutions",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-23",
+      "url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-with-golang-at-team-geek-solutions-4504650481",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-23T07:08:23.322294+00:00"
+    },
+    {
+      "id": "4503566861",
+      "title": "Software Engineer II -Site Reliability Platforms.",
+      "company": "UiPath",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-23",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-ii-site-reliability-platforms-at-uipath-4503566861",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-23T07:08:23.322294+00:00"
+    },
+    {
+      "id": "4505651181",
+      "title": "Kubernetes Platform Engineer",
+      "company": "CoffeeBeans",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-23",
+      "url": "https://in.linkedin.com/jobs/view/kubernetes-platform-engineer-at-coffeebeans-4505651181",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-23T07:08:23.322294+00:00"
+    },
+    {
+      "id": "4504645616",
+      "title": "E5GC Support and Operations Engineer",
+      "company": "Ericsson",
+      "location": "Greater Kolkata Area",
+      "posted_time": "2026-12-23",
+      "url": "https://in.linkedin.com/jobs/view/e5gc-support-and-operations-engineer-at-ericsson-4504645616",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-23T07:08:23.322294+00:00"
+    },
+    {
+      "id": "4504652199",
+      "title": ".NET & Azure Cloud Engineer (AKS)",
+      "company": "Arohana Tech Solutions Private Limited",
+      "location": "Greater Bengaluru Area",
+      "posted_time": "2026-12-23",
+      "url": "https://in.linkedin.com/jobs/view/net-azure-cloud-engineer-aks-at-arohana-tech-solutions-private-limited-4504652199",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-23T07:08:23.322294+00:00"
+    },
+    {
+      "id": "4505691156",
+      "title": "GCP Infrastructure Automation / Platform Engineer",
+      "company": "Innova ESI",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-23",
+      "url": "https://in.linkedin.com/jobs/view/gcp-infrastructure-automation-platform-engineer-at-innova-esi-4505691156",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-23T07:08:23.322294+00:00"
+    },
+    {
+      "id": "4505683825",
+      "title": "System Engineer",
+      "company": "Tarento Group",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-23",
+      "url": "https://in.linkedin.com/jobs/view/system-engineer-at-tarento-group-4505683825",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-23T07:08:23.322294+00:00"
+    },
+    {
+      "id": "4504658288",
+      "title": "Information Technology Infrastructure Engineer",
+      "company": "CCTS Global",
+      "location": "Thiruvananthapuram, Kerala, India",
+      "posted_time": "2026-12-23",
+      "url": "https://in.linkedin.com/jobs/view/information-technology-infrastructure-engineer-at-ccts-global-4504658288",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-23T07:08:23.322294+00:00"
+    },
+    {
+      "id": "4503584118",
+      "title": "AWS System Administrator",
+      "company": "Positiwise Infotech Pvt Ltd",
+      "location": "Ahmedabad, Gujarat, India",
+      "posted_time": "2026-12-23",
+      "url": "https://in.linkedin.com/jobs/view/aws-system-administrator-at-positiwise-infotech-pvt-ltd-4503584118",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-23T07:08:23.322294+00:00"
     }
   ]
 }
