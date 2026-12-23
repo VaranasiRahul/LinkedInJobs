@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T21:01:51.734152+00:00",
+  "last_updated": "2026-12-23T01:05:16.358854+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,7 +13,7 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 106,
+  "total_jobs": 107,
   "jobs": [
     {
       "id": "4504455306",
@@ -66,19 +66,6 @@
       "is_priority": true,
       "is_duplicate": false,
       "found_at": "2026-12-22T21:01:51.734068+00:00"
-    },
-    {
-      "id": "4503621643",
-      "title": "Linux Cloud Admin",
-      "company": "Infosys",
-      "location": "Pune Division, Maharashtra, India",
-      "posted_time": "2026-12-20",
-      "url": "https://in.linkedin.com/jobs/view/linux-cloud-admin-at-infosys-4503621643",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-20T23:04:54.006159+00:00"
     },
     {
       "id": "4503659971",
@@ -328,6 +315,19 @@
       "found_at": "2026-12-22T21:01:51.734068+00:00"
     },
     {
+      "id": "4505499155",
+      "title": "Devops with AI",
+      "company": "Wipro",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-23",
+      "url": "https://in.linkedin.com/jobs/view/devops-with-ai-at-wipro-4505499155",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-23T01:05:16.358770+00:00"
+    },
+    {
       "id": "4502857326",
       "title": "DevOps Engineer",
       "company": "TechnoNexis",
@@ -458,19 +458,6 @@
       "found_at": "2026-12-22T15:19:14.793238+00:00"
     },
     {
-      "id": "4498249587",
-      "title": "Software Engineer",
-      "company": "PFI Innovation Centre India",
-      "location": "Gurgaon, Haryana, India",
-      "posted_time": "2026-12-20",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-at-pfi-innovation-centre-india-4498249587",
-      "yoe_found": 3,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-20T23:04:54.006159+00:00"
-    },
-    {
       "id": "4503659516",
       "title": "Platform Engineer II | 3\u20135 years+ YOE",
       "company": "LogicHive\u00ae",
@@ -588,6 +575,19 @@
       "found_at": "2026-12-22T15:19:14.793238+00:00"
     },
     {
+      "id": "4504432305",
+      "title": "DevOps Engineer",
+      "company": "Giggso",
+      "location": "Chennai, Tamil Nadu, India",
+      "posted_time": "2026-12-22",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-giggso-4504432305",
+      "yoe_found": 3,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-23T01:05:16.358770+00:00"
+    },
+    {
       "id": "4503640572",
       "title": "Software DevOps Engineer - Gen Software and ML software",
       "company": "The ePlane Company",
@@ -679,17 +679,17 @@
       "found_at": "2026-12-22T15:19:14.793238+00:00"
     },
     {
-      "id": "4504541426",
-      "title": "NOC Engineer - Level 3",
-      "company": "Speedcast",
-      "location": "India",
-      "posted_time": "2026-12-20",
-      "url": "https://in.linkedin.com/jobs/view/noc-engineer-level-3-at-speedcast-4504541426",
-      "yoe_found": null,
+      "id": "4505611181",
+      "title": "Azure Cloud Engineer (Platform & DevOps)New",
+      "company": "Coditude",
+      "location": "Pune/Pimpri-Chinchwad Area",
+      "posted_time": "2026-12-23",
+      "url": "https://in.linkedin.com/jobs/view/azure-cloud-engineer-platform-devops-new-at-coditude-4505611181",
+      "yoe_found": 4,
       "yoe_max": null,
       "is_priority": false,
       "is_duplicate": false,
-      "found_at": "2026-12-20T23:04:54.006159+00:00"
+      "found_at": "2026-12-23T01:05:16.358770+00:00"
     },
     {
       "id": "4504549221",
@@ -1392,6 +1392,19 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-22T21:01:51.734068+00:00"
+    },
+    {
+      "id": "4505497494",
+      "title": "AWS Certified Cloud Practitioner in Mumbai",
+      "company": "Sanver India Private Limited",
+      "location": "Mumbai Metropolitan Region",
+      "posted_time": "2026-12-23",
+      "url": "https://in.linkedin.com/jobs/view/aws-certified-cloud-practitioner-in-mumbai-at-sanver-india-private-limited-4505497494",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-23T01:05:16.358770+00:00"
     }
   ]
 }
