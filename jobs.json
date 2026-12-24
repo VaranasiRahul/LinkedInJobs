@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T00:42:18.001565+00:00",
+  "last_updated": "2026-12-24T07:02:37.545037+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,7 +13,7 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 102,
+  "total_jobs": 103,
   "jobs": [
     {
       "id": "4504455306",
@@ -66,32 +66,6 @@
       "is_priority": true,
       "is_duplicate": false,
       "found_at": "2026-12-22T21:01:51.734068+00:00"
-    },
-    {
-      "id": "4504069832",
-      "title": "AWS Migration Engineer",
-      "company": "Infosys",
-      "location": "Pune Division, Maharashtra, India",
-      "posted_time": "2026-12-21",
-      "url": "https://in.linkedin.com/jobs/view/aws-migration-engineer-at-infosys-4504069832",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-22T01:00:46.671436+00:00"
-    },
-    {
-      "id": "4503129783",
-      "title": "Core Infrastructure Engineer 2",
-      "company": "Oracle",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-21",
-      "url": "https://in.linkedin.com/jobs/view/core-infrastructure-engineer-2-at-oracle-4503129783",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-22T01:00:46.671436+00:00"
     },
     {
       "id": "4505186669",
@@ -289,6 +263,32 @@
       "found_at": "2026-12-23T20:31:15.152269+00:00"
     },
     {
+      "id": "4504964291",
+      "title": "Devops Engineer",
+      "company": "Infosys",
+      "location": "Bengaluru East, Karnataka, India",
+      "posted_time": "2026-12-24",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-infosys-4504964291",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-24T07:02:37.544963+00:00"
+    },
+    {
+      "id": "4480219743",
+      "title": "OCI Admin consultant",
+      "company": "Infosys",
+      "location": "Bengaluru East, Karnataka, India",
+      "posted_time": "2026-12-23",
+      "url": "https://in.linkedin.com/jobs/view/oci-admin-consultant-at-infosys-4480219743",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-24T07:02:37.544963+00:00"
+    },
+    {
       "id": "4504447452",
       "title": "Senior Site Reliability Engineer",
       "company": "Staffington Global",
@@ -300,19 +300,6 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-22T15:19:14.793238+00:00"
-    },
-    {
-      "id": "4505104537",
-      "title": "Senior Devops Engineer",
-      "company": "Roche",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-21",
-      "url": "https://in.linkedin.com/jobs/view/senior-devops-engineer-at-roche-4505104537",
-      "yoe_found": 2,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-22T01:00:46.671436+00:00"
     },
     {
       "id": "4505161747",
@@ -352,19 +339,6 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-22T15:19:14.793238+00:00"
-    },
-    {
-      "id": "4503121274",
-      "title": "Senior DevOps Engineer \u2013 Cloud & Infrastructure",
-      "company": "Asmadiya Technologies",
-      "location": "Pune/Pimpri-Chinchwad Area",
-      "posted_time": "2026-12-21",
-      "url": "https://in.linkedin.com/jobs/view/senior-devops-engineer-%E2%80%93-cloud-infrastructure-at-asmadiya-technologies-4503121274",
-      "yoe_found": 3,
-      "yoe_max": 5,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-22T01:00:46.671436+00:00"
     },
     {
       "id": "4503147623",
@@ -588,6 +562,19 @@
       "found_at": "2026-12-23T20:31:15.152269+00:00"
     },
     {
+      "id": "4504966514",
+      "title": "DevOps Engineer",
+      "company": "Vastika Inc",
+      "location": "Mumbai, Maharashtra, India",
+      "posted_time": "2026-12-24",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-vastika-inc-4504966514",
+      "yoe_found": 3,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-24T07:02:37.544963+00:00"
+    },
+    {
       "id": "4485465082",
       "title": "SRE II Enterprise Tech Support (Virtualization & Networking)",
       "company": "Nutanix",
@@ -690,19 +677,6 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-23T14:50:49.427783+00:00"
-    },
-    {
-      "id": "4503661175",
-      "title": "DevOps Engineer",
-      "company": "Scoutit",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-21",
-      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-scoutit-4503661175",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-22T01:00:46.671436+00:00"
     },
     {
       "id": "4504403686",
@@ -1340,6 +1314,45 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-23T20:31:15.152269+00:00"
+    },
+    {
+      "id": "4506136231",
+      "title": "DevOps/MLOps Engineer",
+      "company": "Teamware Solutions",
+      "location": "Greater Hyderabad Area",
+      "posted_time": "2026-12-24",
+      "url": "https://in.linkedin.com/jobs/view/devops-mlops-engineer-at-teamware-solutions-4506136231",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-24T07:02:37.544963+00:00"
+    },
+    {
+      "id": "4504935143",
+      "title": "DevSecOps Engineer",
+      "company": "DATAECONOMY",
+      "location": "Pune Division, Maharashtra, India",
+      "posted_time": "2026-12-23",
+      "url": "https://in.linkedin.com/jobs/view/devsecops-engineer-at-dataeconomy-4504935143",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-24T07:02:37.544963+00:00"
+    },
+    {
+      "id": "4506155322",
+      "title": "Cloud Administrator- AWS",
+      "company": "CenturyIQ",
+      "location": "Mumbai, Maharashtra, India",
+      "posted_time": "2026-12-24",
+      "url": "https://in.linkedin.com/jobs/view/cloud-administrator-aws-at-centuryiq-4506155322",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-24T07:02:37.544963+00:00"
     }
   ]
 }
