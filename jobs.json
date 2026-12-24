@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T20:31:15.152350+00:00",
+  "last_updated": "2026-12-24T00:42:18.001565+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,7 +13,7 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 101,
+  "total_jobs": 102,
   "jobs": [
     {
       "id": "4504455306",
@@ -586,6 +586,19 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-23T20:31:15.152269+00:00"
+    },
+    {
+      "id": "4485465082",
+      "title": "SRE II Enterprise Tech Support (Virtualization & Networking)",
+      "company": "Nutanix",
+      "location": "Pune Division, Maharashtra, India",
+      "posted_time": "2026-12-23",
+      "url": "https://in.linkedin.com/jobs/view/sre-ii-enterprise-tech-support-virtualization-networking-at-nutanix-4485465082",
+      "yoe_found": 3.5,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-24T00:42:18.001456+00:00"
     },
     {
       "id": "4503162438",
