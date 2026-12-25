@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T15:04:38.761045+00:00",
+  "last_updated": "2026-12-25T20:32:08.558893+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,7 +13,7 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 69,
+  "total_jobs": 64,
   "jobs": [
     {
       "id": "4506300373",
@@ -40,32 +40,6 @@
       "is_priority": true,
       "is_duplicate": false,
       "found_at": "2026-12-24T20:31:32.132779+00:00"
-    },
-    {
-      "id": "4503818945",
-      "title": "Platform Engineering Specialist- (4-6 yrs.)",
-      "company": "SAP",
-      "location": "Pune City, Maharashtra, India",
-      "posted_time": "2026-12-23",
-      "url": "https://in.linkedin.com/jobs/view/platform-engineering-specialist-4-6-yrs-at-sap-4503818945",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-23T20:31:15.152269+00:00"
-    },
-    {
-      "id": "4503824732",
-      "title": "AI Engineer \u2013 Infrastructure & DevOps",
-      "company": "SAP",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-23",
-      "url": "https://in.linkedin.com/jobs/view/ai-engineer-%E2%80%93-infrastructure-devops-at-sap-4503824732",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-23T20:31:15.152269+00:00"
     },
     {
       "id": "4504964291",
@@ -198,6 +172,19 @@
       "found_at": "2026-12-25T15:04:38.760903+00:00"
     },
     {
+      "id": "4498175923",
+      "title": "Operational Support Engineer (f/m/d)",
+      "company": "NTT DATA Business Solutions",
+      "location": "Kalsi, Uttarakhand, India",
+      "posted_time": "2026-12-25",
+      "url": "https://in.linkedin.com/jobs/view/operational-support-engineer-f-m-d-at-ntt-data-business-solutions-4498175923",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-25T20:32:08.558820+00:00"
+    },
+    {
       "id": "4479423895",
       "title": "AI Platforms Engineer",
       "company": "PepsiCo",
@@ -235,19 +222,6 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-25T15:04:38.760903+00:00"
-    },
-    {
-      "id": "4503821778",
-      "title": "DevOps Engineer",
-      "company": "Aspen Technology",
-      "location": "Noida, Uttar Pradesh, India",
-      "posted_time": "2026-12-23",
-      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-aspen-technology-4503821778",
-      "yoe_found": 3,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-23T20:31:15.152269+00:00"
     },
     {
       "id": "4504966514",
@@ -365,110 +339,6 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-25T15:04:38.760903+00:00"
-    },
-    {
-      "id": "4504690734",
-      "title": "DevOps Engineer 1",
-      "company": "Comcast",
-      "location": "Chennai, Tamil Nadu, India",
-      "posted_time": "2026-12-23",
-      "url": "https://in.linkedin.com/jobs/view/devops-engineer-1-at-comcast-4504690734",
-      "yoe_found": 0,
-      "yoe_max": 2,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-23T20:31:15.152269+00:00"
-    },
-    {
-      "id": "4504689890",
-      "title": "Cloud Devops Engineer - ECC Technology",
-      "company": "Southwest Airlines India Global Innovation Center",
-      "location": "Greater Hyderabad Area",
-      "posted_time": "2026-12-23",
-      "url": "https://in.linkedin.com/jobs/view/cloud-devops-engineer-ecc-technology-at-southwest-airlines-india-global-innovation-center-4504689890",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-23T20:31:15.152269+00:00"
-    },
-    {
-      "id": "4503585099",
-      "title": "DevOps Engineer",
-      "company": "Styli",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-23",
-      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-styli-4503585099",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-23T20:31:15.152269+00:00"
-    },
-    {
-      "id": "4505972463",
-      "title": "Site Reliability Engineer, VP",
-      "company": "NatWest Group",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-23",
-      "url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-vp-at-natwest-group-4505972463",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-23T20:31:15.152269+00:00"
-    },
-    {
-      "id": "4505961398",
-      "title": "Kubernetes Engineer",
-      "company": "Weekday AI (YC W21)",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-23",
-      "url": "https://in.linkedin.com/jobs/view/kubernetes-engineer-at-weekday-ai-yc-w21-4505961398",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-23T20:31:15.152269+00:00"
-    },
-    {
-      "id": "4505945992",
-      "title": "Kubernetes Engineer",
-      "company": "Weekday AI (YC W21)",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-23",
-      "url": "https://in.linkedin.com/jobs/view/kubernetes-engineer-at-weekday-ai-yc-w21-4505945992",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-23T20:31:15.152269+00:00"
-    },
-    {
-      "id": "4482081597",
-      "title": "Infrastructure Analyst",
-      "company": "ISA",
-      "location": "Pune Division, Maharashtra, India",
-      "posted_time": "2026-12-23",
-      "url": "https://in.linkedin.com/jobs/view/infrastructure-analyst-at-isa-4482081597",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-23T20:31:15.152269+00:00"
-    },
-    {
-      "id": "4504699911",
-      "title": "Specialist, IT Infrastructure",
-      "company": "Celestica",
-      "location": "Guindy, Tamil Nadu, India",
-      "posted_time": "2026-12-23",
-      "url": "https://in.linkedin.com/jobs/view/specialist-it-infrastructure-at-celestica-4504699911",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-23T20:31:15.152269+00:00"
     },
     {
       "id": "4506136231",
@@ -911,6 +781,71 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-25T15:04:38.760903+00:00"
+    },
+    {
+      "id": "4498195354",
+      "title": "Software Engineer Dev Ops",
+      "company": "Accelleron",
+      "location": "Sahibzada Ajit Singh Nagar, Punjab, India",
+      "posted_time": "2026-12-25",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-dev-ops-at-accelleron-4498195354",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-25T20:32:08.558820+00:00"
+    },
+    {
+      "id": "4504266590",
+      "title": "Azure Cloud Platform Expert - VOIS",
+      "company": "VOIS",
+      "location": "Pune Division, Maharashtra, India",
+      "posted_time": "2026-12-25",
+      "url": "https://in.linkedin.com/jobs/view/azure-cloud-platform-expert-vois-at-vois-4504266590",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-25T20:32:08.558820+00:00"
+    },
+    {
+      "id": "4506359754",
+      "title": "Expert - Process Automation",
+      "company": "DHL Global Forwarding",
+      "location": "Chennai, Tamil Nadu, India",
+      "posted_time": "2026-12-25",
+      "url": "https://in.linkedin.com/jobs/view/expert-process-automation-at-dhl-global-forwarding-4506359754",
+      "yoe_found": 0,
+      "yoe_max": 3,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-25T20:32:08.558820+00:00"
+    },
+    {
+      "id": "4496100303",
+      "title": "DE - Cloud Native Application Engineer - GCP - GDSN02",
+      "company": "EY",
+      "location": "Chennai, Tamil Nadu, India",
+      "posted_time": "2026-12-25",
+      "url": "https://in.linkedin.com/jobs/view/de-cloud-native-application-engineer-gcp-gdsn02-at-ey-4496100303",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-25T20:32:08.558820+00:00"
+    },
+    {
+      "id": "4505254442",
+      "title": "Jr. Data Engineer",
+      "company": "Synechron",
+      "location": "Pune Division, Maharashtra, India",
+      "posted_time": "2026-12-25",
+      "url": "https://in.linkedin.com/jobs/view/jr-data-engineer-at-synechron-4505254442",
+      "yoe_found": 0,
+      "yoe_max": 2,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-25T20:32:08.558820+00:00"
     }
   ]
 }
