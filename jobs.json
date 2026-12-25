@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T20:31:32.132870+00:00",
+  "last_updated": "2026-12-25T00:34:52.700856+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,7 +13,7 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 112,
+  "total_jobs": 103,
   "jobs": [
     {
       "id": "4504672815",
@@ -42,19 +42,6 @@
       "found_at": "2026-12-23T14:50:49.427783+00:00"
     },
     {
-      "id": "4505410598",
-      "title": "Consultant - Azure Infra & AI",
-      "company": "Microsoft",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-22",
-      "url": "https://in.linkedin.com/jobs/view/consultant-azure-infra-ai-at-microsoft-4505410598",
-      "yoe_found": 4,
-      "yoe_max": 8,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-22T21:01:51.734068+00:00"
-    },
-    {
       "id": "4506300373",
       "title": "DevOps Engineer - GBS IND",
       "company": "Bank of America",
@@ -79,45 +66,6 @@
       "is_priority": true,
       "is_duplicate": false,
       "found_at": "2026-12-24T20:31:32.132779+00:00"
-    },
-    {
-      "id": "4503515867",
-      "title": "AWS Cloud Engineer \u2013 Development, Automation & AI",
-      "company": "Barclays",
-      "location": "Pune Division, Maharashtra, India",
-      "posted_time": "2026-12-22",
-      "url": "https://in.linkedin.com/jobs/view/aws-cloud-engineer-%E2%80%93-development-automation-ai-at-barclays-4503515867",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-22T21:01:51.734068+00:00"
-    },
-    {
-      "id": "4494825877",
-      "title": "Infrastructure Specialist-Cloud Platforms",
-      "company": "IBM",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-22",
-      "url": "https://in.linkedin.com/jobs/view/infrastructure-specialist-cloud-platforms-at-ibm-4494825877",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-22T21:01:51.734068+00:00"
-    },
-    {
-      "id": "4504480342",
-      "title": "OCI Admin",
-      "company": "Cognizant",
-      "location": "Chennai, Tamil Nadu, India",
-      "posted_time": "2026-12-22",
-      "url": "https://in.linkedin.com/jobs/view/oci-admin-at-cognizant-4504480342",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-22T21:01:51.734068+00:00"
     },
     {
       "id": "4505499155",
@@ -625,71 +573,6 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-24T20:31:32.132779+00:00"
-    },
-    {
-      "id": "4505404886",
-      "title": "Devops Engineer",
-      "company": "People Impact",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-22",
-      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-people-impact-4505404886",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-22T21:01:51.734068+00:00"
-    },
-    {
-      "id": "4088721163",
-      "title": "Site Reliability Engineer",
-      "company": "LSEG",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-22",
-      "url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-at-lseg-4088721163",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-22T21:01:51.734068+00:00"
-    },
-    {
-      "id": "4504481192",
-      "title": "Engineer I, Software Engineer",
-      "company": "S&P Global",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-22",
-      "url": "https://in.linkedin.com/jobs/view/engineer-i-software-engineer-at-s-p-global-4504481192",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-22T21:01:51.734068+00:00"
-    },
-    {
-      "id": "4472754070",
-      "title": "Cloud Engineer \u2013 AWS & AI/ML Infrastructure",
-      "company": "Aptiv",
-      "location": "Bengaluru East, Karnataka, India",
-      "posted_time": "2026-12-22",
-      "url": "https://in.linkedin.com/jobs/view/cloud-engineer-%E2%80%93-aws-ai-ml-infrastructure-at-aptiv-4472754070",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-22T21:01:51.734068+00:00"
-    },
-    {
-      "id": "4503506671",
-      "title": "Cloud Infra Azure",
-      "company": "Pro Integrate",
-      "location": "Gurugram, Haryana, India",
-      "posted_time": "2026-12-22",
-      "url": "https://in.linkedin.com/jobs/view/cloud-infra-azure-at-pro-integrate-4503506671",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-22T21:01:51.734068+00:00"
     },
     {
       "id": "4505497494",
