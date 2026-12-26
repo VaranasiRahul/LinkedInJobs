@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T00:33:23.901018+00:00",
+  "last_updated": "2026-12-26T06:34:19.996929+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,7 +13,7 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 69,
+  "total_jobs": 70,
   "jobs": [
     {
       "id": "4506369679",
@@ -250,6 +250,19 @@
       "found_at": "2026-12-26T00:33:23.900960+00:00"
     },
     {
+      "id": "4480679351",
+      "title": "Manager, Site Reliability Engineer",
+      "company": "Okta",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-25",
+      "url": "https://in.linkedin.com/jobs/view/manager-site-reliability-engineer-at-okta-4480679351",
+      "yoe_found": 2,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-26T06:34:19.996867+00:00"
+    },
+    {
       "id": "4504966514",
       "title": "DevOps Engineer",
       "company": "Vastika Inc",
@@ -315,19 +328,6 @@
       "found_at": "2026-12-25T15:04:38.760903+00:00"
     },
     {
-      "id": "4485465082",
-      "title": "SRE II Enterprise Tech Support (Virtualization & Networking)",
-      "company": "Nutanix",
-      "location": "Pune Division, Maharashtra, India",
-      "posted_time": "2026-12-23",
-      "url": "https://in.linkedin.com/jobs/view/sre-ii-enterprise-tech-support-virtualization-networking-at-nutanix-4485465082",
-      "yoe_found": 3.5,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-24T00:42:18.001456+00:00"
-    },
-    {
       "id": "4505207587",
       "title": "Senior AI Infrastructure Engineer",
       "company": "Teradata",
@@ -365,6 +365,19 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-25T15:04:38.760903+00:00"
+    },
+    {
+      "id": "4488502995",
+      "title": "Azure AI Engineer - Senior Associate",
+      "company": "PwC Acceleration Center India",
+      "location": "Bengaluru East, Karnataka, India",
+      "posted_time": "2026-12-25",
+      "url": "https://in.linkedin.com/jobs/view/azure-ai-engineer-senior-associate-at-pwc-acceleration-center-india-4488502995",
+      "yoe_found": 4,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-26T06:34:19.996867+00:00"
     },
     {
       "id": "4506136231",
