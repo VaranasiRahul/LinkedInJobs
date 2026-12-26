@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T06:34:19.996929+00:00",
+  "last_updated": "2026-12-26T13:39:38.636141+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,7 +13,7 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 70,
+  "total_jobs": 75,
   "jobs": [
     {
       "id": "4506369679",
@@ -27,6 +27,19 @@
       "is_priority": true,
       "is_duplicate": false,
       "found_at": "2026-12-26T00:33:23.900960+00:00"
+    },
+    {
+      "id": "4498171834",
+      "title": "Senior Silicon FE CAD Infra Engineer",
+      "company": "Microsoft",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-25",
+      "url": "https://in.linkedin.com/jobs/view/senior-silicon-fe-cad-infra-engineer-at-microsoft-4498171834",
+      "yoe_found": 3,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-26T13:39:38.636053+00:00"
     },
     {
       "id": "4506300373",
@@ -53,32 +66,6 @@
       "is_priority": true,
       "is_duplicate": false,
       "found_at": "2026-12-24T20:31:32.132779+00:00"
-    },
-    {
-      "id": "4504964291",
-      "title": "Devops Engineer",
-      "company": "Infosys",
-      "location": "Bengaluru East, Karnataka, India",
-      "posted_time": "2026-12-24",
-      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-infosys-4504964291",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-24T07:02:37.544963+00:00"
-    },
-    {
-      "id": "4480219743",
-      "title": "OCI Admin consultant",
-      "company": "Infosys",
-      "location": "Bengaluru East, Karnataka, India",
-      "posted_time": "2026-12-23",
-      "url": "https://in.linkedin.com/jobs/view/oci-admin-consultant-at-infosys-4480219743",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-24T07:02:37.544963+00:00"
     },
     {
       "id": "4506177282",
@@ -198,6 +185,45 @@
       "found_at": "2026-12-25T20:32:08.558820+00:00"
     },
     {
+      "id": "4489065806",
+      "title": "Platform Engineer - Control Automation",
+      "company": "Infosys",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-25",
+      "url": "https://in.linkedin.com/jobs/view/platform-engineer-control-automation-at-infosys-4489065806",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-26T13:39:38.636053+00:00"
+    },
+    {
+      "id": "4505287301",
+      "title": "Custom Software Engineer",
+      "company": "Accenture services Pvt Ltd",
+      "location": "Gurugram, Haryana, India",
+      "posted_time": "2026-12-26",
+      "url": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-services-pvt-ltd-4505287301",
+      "yoe_found": 0,
+      "yoe_max": 2,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-26T13:39:38.636053+00:00"
+    },
+    {
+      "id": "4505276771",
+      "title": "Custom Software Engineer",
+      "company": "Accenture services Pvt Ltd",
+      "location": "Gurugram, Haryana, India",
+      "posted_time": "2026-12-26",
+      "url": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-services-pvt-ltd-4505276771",
+      "yoe_found": 0,
+      "yoe_max": 2,
+      "is_priority": true,
+      "is_duplicate": true,
+      "found_at": "2026-12-26T13:39:38.636053+00:00"
+    },
+    {
       "id": "4479423895",
       "title": "AI Platforms Engineer",
       "company": "PepsiCo",
@@ -263,17 +289,17 @@
       "found_at": "2026-12-26T06:34:19.996867+00:00"
     },
     {
-      "id": "4504966514",
-      "title": "DevOps Engineer",
-      "company": "Vastika Inc",
-      "location": "Mumbai, Maharashtra, India",
-      "posted_time": "2026-12-24",
-      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-vastika-inc-4504966514",
-      "yoe_found": 3,
+      "id": "4498509911",
+      "title": "Systems Engineer I",
+      "company": "Riskonnect, Inc.",
+      "location": "Noida, Uttar Pradesh, India",
+      "posted_time": "2026-12-26",
+      "url": "https://in.linkedin.com/jobs/view/systems-engineer-i-at-riskonnect-inc-4498509911",
+      "yoe_found": 2,
       "yoe_max": null,
       "is_priority": false,
       "is_duplicate": false,
-      "found_at": "2026-12-24T07:02:37.544963+00:00"
+      "found_at": "2026-12-26T13:39:38.636053+00:00"
     },
     {
       "id": "4504960724",
@@ -380,43 +406,30 @@
       "found_at": "2026-12-26T06:34:19.996867+00:00"
     },
     {
-      "id": "4506136231",
-      "title": "DevOps/MLOps Engineer",
-      "company": "Teamware Solutions",
-      "location": "Greater Hyderabad Area",
-      "posted_time": "2026-12-24",
-      "url": "https://in.linkedin.com/jobs/view/devops-mlops-engineer-at-teamware-solutions-4506136231",
-      "yoe_found": null,
-      "yoe_max": null,
+      "id": "4505276858",
+      "title": "DevOps Engineer (4\u20138 years) \u2013 Noida, on-site, immediate joining",
+      "company": "DiscvrAI",
+      "location": "Noida, Uttar Pradesh, India",
+      "posted_time": "2026-12-26",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-4%E2%80%938-years-%E2%80%93-noida-on-site-immediate-joining-at-discvrai-4505276858",
+      "yoe_found": 4,
+      "yoe_max": 8,
       "is_priority": false,
       "is_duplicate": false,
-      "found_at": "2026-12-24T07:02:37.544963+00:00"
+      "found_at": "2026-12-26T13:39:38.636053+00:00"
     },
     {
-      "id": "4504935143",
-      "title": "DevSecOps Engineer",
-      "company": "DATAECONOMY",
-      "location": "Pune Division, Maharashtra, India",
-      "posted_time": "2026-12-23",
-      "url": "https://in.linkedin.com/jobs/view/devsecops-engineer-at-dataeconomy-4504935143",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-24T07:02:37.544963+00:00"
-    },
-    {
-      "id": "4506155322",
-      "title": "Cloud Administrator- AWS",
-      "company": "CenturyIQ",
+      "id": "4489559924",
+      "title": "Senior AI Implementation Engineer",
+      "company": "Third Bridge Group",
       "location": "Mumbai, Maharashtra, India",
-      "posted_time": "2026-12-24",
-      "url": "https://in.linkedin.com/jobs/view/cloud-administrator-aws-at-centuryiq-4506155322",
-      "yoe_found": null,
+      "posted_time": "2026-12-26",
+      "url": "https://in.linkedin.com/jobs/view/senior-ai-implementation-engineer-at-third-bridge-group-4489559924",
+      "yoe_found": 4,
       "yoe_max": null,
       "is_priority": false,
       "is_duplicate": false,
-      "found_at": "2026-12-24T07:02:37.544963+00:00"
+      "found_at": "2026-12-26T13:39:38.636053+00:00"
     },
     {
       "id": "4506178259",
@@ -924,6 +937,58 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-26T00:33:23.900960+00:00"
+    },
+    {
+      "id": "4505282825",
+      "title": "DevOps Engineer",
+      "company": "Arcana",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-26",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-arcana-4505282825",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-26T13:39:38.636053+00:00"
+    },
+    {
+      "id": "4505272694",
+      "title": "Software Engineer",
+      "company": "Archer",
+      "location": "Pune Division, Maharashtra, India",
+      "posted_time": "2026-12-26",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-at-archer-4505272694",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-26T13:39:38.636053+00:00"
+    },
+    {
+      "id": "4497545481",
+      "title": "L3 Support Engineer",
+      "company": "Logile, Inc.",
+      "location": "Bhubaneswar, Odisha, India",
+      "posted_time": "2026-12-26",
+      "url": "https://in.linkedin.com/jobs/view/l3-support-engineer-at-logile-inc-4497545481",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-26T13:39:38.636053+00:00"
+    },
+    {
+      "id": "4497399844",
+      "title": "Infrastructure Engineer II \u2013 Integration",
+      "company": "General Mills",
+      "location": "Mumbai Metropolitan Region",
+      "posted_time": "2026-12-26",
+      "url": "https://in.linkedin.com/jobs/view/infrastructure-engineer-ii-%E2%80%93-integration-at-general-mills-4497399844",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-26T13:39:38.636053+00:00"
     }
   ]
 }
