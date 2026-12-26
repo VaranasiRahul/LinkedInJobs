@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T20:32:08.558893+00:00",
+  "last_updated": "2026-12-26T00:33:23.901018+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,8 +13,21 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 64,
+  "total_jobs": 69,
   "jobs": [
+    {
+      "id": "4506369679",
+      "title": "RELIABILITY ENGINEER L1",
+      "company": "Wipro",
+      "location": "Pune Division, Maharashtra, India",
+      "posted_time": "2026-12-26",
+      "url": "https://in.linkedin.com/jobs/view/reliability-engineer-l1-at-wipro-4506369679",
+      "yoe_found": 3,
+      "yoe_max": 5,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-26T00:33:23.900960+00:00"
+    },
     {
       "id": "4506300373",
       "title": "DevOps Engineer - GBS IND",
@@ -222,6 +235,19 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-25T15:04:38.760903+00:00"
+    },
+    {
+      "id": "4506345136",
+      "title": "Cloud Engineer",
+      "company": "Ascendeum",
+      "location": "India",
+      "posted_time": "2026-12-25",
+      "url": "https://in.linkedin.com/jobs/view/cloud-engineer-at-ascendeum-4506345136",
+      "yoe_found": 2,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-26T00:33:23.900960+00:00"
     },
     {
       "id": "4504966514",
@@ -846,6 +872,45 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-25T20:32:08.558820+00:00"
+    },
+    {
+      "id": "4504270540",
+      "title": "AI-Native Platform and Product Builder - Mumbai",
+      "company": "Weaver",
+      "location": "Mumbai, Maharashtra, India",
+      "posted_time": "2026-12-25",
+      "url": "https://in.linkedin.com/jobs/view/ai-native-platform-and-product-builder-mumbai-at-weaver-4504270540",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-26T00:33:23.900960+00:00"
+    },
+    {
+      "id": "4505265440",
+      "title": "DC ACI L2 | Network Consulting Engineer / Operations Engineer",
+      "company": "Neev",
+      "location": "Navi Mumbai, Maharashtra, India",
+      "posted_time": "2026-12-25",
+      "url": "https://in.linkedin.com/jobs/view/dc-aci-l2-network-consulting-engineer-operations-engineer-at-neev-4505265440",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-26T00:33:23.900960+00:00"
+    },
+    {
+      "id": "4505261591",
+      "title": "DC ACI L2 | Network Consulting Engineer / Operations Engineer",
+      "company": "Neev",
+      "location": "Mumbai Metropolitan Region",
+      "posted_time": "2026-12-25",
+      "url": "https://in.linkedin.com/jobs/view/dc-aci-l2-network-consulting-engineer-operations-engineer-at-neev-4505261591",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-26T00:33:23.900960+00:00"
     }
   ]
 }
