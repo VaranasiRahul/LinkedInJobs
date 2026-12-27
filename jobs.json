@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T02:15:10.039892+00:00",
+  "last_updated": "2026-12-27T09:21:49.933510+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,7 +13,7 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 49,
+  "total_jobs": 50,
   "jobs": [
     {
       "id": "4506369679",
@@ -40,19 +40,6 @@
       "is_priority": true,
       "is_duplicate": false,
       "found_at": "2026-12-26T13:39:38.636053+00:00"
-    },
-    {
-      "id": "4504246429",
-      "title": "Site Reliability Engineer",
-      "company": "Apple",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-25",
-      "url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-at-apple-4504246429",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-25T07:28:44.607275+00:00"
     },
     {
       "id": "4479407689",
@@ -198,6 +185,19 @@
       "found_at": "2026-12-25T15:04:38.760903+00:00"
     },
     {
+      "id": "4505506743",
+      "title": "DevOps Engineer (18 LPA)",
+      "company": "Jumbo Consulting",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-27",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-18-lpa-at-jumbo-consulting-4505506743",
+      "yoe_found": 1,
+      "yoe_max": 3,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-27T09:21:49.933444+00:00"
+    },
+    {
       "id": "4489970393",
       "title": "AI Engineer \u2013 DTC Platform Engineering",
       "company": "PUMA Group",
@@ -248,19 +248,6 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-26T13:39:38.636053+00:00"
-    },
-    {
-      "id": "4506334646",
-      "title": "Sr. DevOps Engineer",
-      "company": "Positiwise Infotech Pvt Ltd",
-      "location": "Ahmedabad, Gujarat, India",
-      "posted_time": "2026-12-25",
-      "url": "https://in.linkedin.com/jobs/view/sr-devops-engineer-at-positiwise-infotech-pvt-ltd-4506334646",
-      "yoe_found": 3,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-25T07:28:44.607275+00:00"
     },
     {
       "id": "4473289923",
@@ -341,17 +328,17 @@
       "found_at": "2026-12-26T13:39:38.636053+00:00"
     },
     {
-      "id": "4506152437",
-      "title": "DevOps Engineer - SQL+Automation",
-      "company": "Kyndryl",
-      "location": "Noida, Uttar Pradesh, India",
-      "posted_time": "2026-12-24",
-      "url": "https://in.linkedin.com/jobs/view/devops-engineer-sql%2Bautomation-at-kyndryl-4506152437",
-      "yoe_found": null,
-      "yoe_max": null,
+      "id": "4504728216",
+      "title": "DevOps Engineer",
+      "company": "S9",
+      "location": "Kochi, Kerala, India",
+      "posted_time": "2026-12-27",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-s9-4504728216",
+      "yoe_found": 4,
+      "yoe_max": 6,
       "is_priority": false,
       "is_duplicate": false,
-      "found_at": "2026-12-25T07:28:44.607275+00:00"
+      "found_at": "2026-12-27T09:21:49.933444+00:00"
     },
     {
       "id": "4495713120",
@@ -651,6 +638,32 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-26T18:44:49.928594+00:00"
+    },
+    {
+      "id": "4499240028",
+      "title": "Enterprise Infrastructure Consultant",
+      "company": "Westernacher Consulting",
+      "location": "Bengaluru East, Karnataka, India",
+      "posted_time": "2026-12-27",
+      "url": "https://in.linkedin.com/jobs/view/enterprise-infrastructure-consultant-at-westernacher-consulting-4499240028",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-27T09:21:49.933444+00:00"
+    },
+    {
+      "id": "4505510348",
+      "title": "System Engineer \u2013 Networking",
+      "company": "C3iHub, IIT Kanpur",
+      "location": "Kanpur, Uttar Pradesh, India",
+      "posted_time": "2026-12-27",
+      "url": "https://in.linkedin.com/jobs/view/system-engineer-%E2%80%93-networking-at-c3ihub-iit-kanpur-4505510348",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-27T09:21:49.933444+00:00"
     }
   ]
 }
