@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T16:32:20.181139+00:00",
+  "last_updated": "2026-12-27T20:56:37.075779+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,7 +13,7 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 53,
+  "total_jobs": 51,
   "jobs": [
     {
       "id": "4378433060",
@@ -66,19 +66,6 @@
       "is_priority": true,
       "is_duplicate": false,
       "found_at": "2026-12-26T13:39:38.636053+00:00"
-    },
-    {
-      "id": "4498175923",
-      "title": "Operational Support Engineer (f/m/d)",
-      "company": "NTT DATA Business Solutions",
-      "location": "Kalsi, Uttarakhand, India",
-      "posted_time": "2026-12-25",
-      "url": "https://in.linkedin.com/jobs/view/operational-support-engineer-f-m-d-at-ntt-data-business-solutions-4498175923",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-25T20:32:08.558820+00:00"
     },
     {
       "id": "4489065806",
@@ -289,6 +276,19 @@
       "found_at": "2026-12-27T16:32:20.181069+00:00"
     },
     {
+      "id": "4482899629",
+      "title": "Staff Software Engineer- Data",
+      "company": "Itron, Inc.",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-27",
+      "url": "https://in.linkedin.com/jobs/view/staff-software-engineer-data-at-itron-inc-4482899629",
+      "yoe_found": 2,
+      "yoe_max": 4,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-27T20:56:37.075705+00:00"
+    },
+    {
       "id": "4505535059",
       "title": "Senior Pulumi Engineer",
       "company": "Stackzy Technologies Pvt Ltd",
@@ -313,6 +313,19 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-27T16:32:20.181069+00:00"
+    },
+    {
+      "id": "4497774684",
+      "title": "Associate - Full Stack Developer",
+      "company": "TIAA",
+      "location": "Mumbai Metropolitan Region",
+      "posted_time": "2026-12-27",
+      "url": "https://in.linkedin.com/jobs/view/associate-full-stack-developer-at-tiaa-4497774684",
+      "yoe_found": 3,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-27T20:56:37.075705+00:00"
     },
     {
       "id": "4488502995",
@@ -378,71 +391,6 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-27T16:32:20.181069+00:00"
-    },
-    {
-      "id": "4498195354",
-      "title": "Software Engineer Dev Ops",
-      "company": "Accelleron",
-      "location": "Sahibzada Ajit Singh Nagar, Punjab, India",
-      "posted_time": "2026-12-25",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-dev-ops-at-accelleron-4498195354",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-25T20:32:08.558820+00:00"
-    },
-    {
-      "id": "4504266590",
-      "title": "Azure Cloud Platform Expert - VOIS",
-      "company": "VOIS",
-      "location": "Pune Division, Maharashtra, India",
-      "posted_time": "2026-12-25",
-      "url": "https://in.linkedin.com/jobs/view/azure-cloud-platform-expert-vois-at-vois-4504266590",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-25T20:32:08.558820+00:00"
-    },
-    {
-      "id": "4506359754",
-      "title": "Expert - Process Automation",
-      "company": "DHL Global Forwarding",
-      "location": "Chennai, Tamil Nadu, India",
-      "posted_time": "2026-12-25",
-      "url": "https://in.linkedin.com/jobs/view/expert-process-automation-at-dhl-global-forwarding-4506359754",
-      "yoe_found": 0,
-      "yoe_max": 3,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-25T20:32:08.558820+00:00"
-    },
-    {
-      "id": "4496100303",
-      "title": "DE - Cloud Native Application Engineer - GCP - GDSN02",
-      "company": "EY",
-      "location": "Chennai, Tamil Nadu, India",
-      "posted_time": "2026-12-25",
-      "url": "https://in.linkedin.com/jobs/view/de-cloud-native-application-engineer-gcp-gdsn02-at-ey-4496100303",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-25T20:32:08.558820+00:00"
-    },
-    {
-      "id": "4505254442",
-      "title": "Jr. Data Engineer",
-      "company": "Synechron",
-      "location": "Pune Division, Maharashtra, India",
-      "posted_time": "2026-12-25",
-      "url": "https://in.linkedin.com/jobs/view/jr-data-engineer-at-synechron-4505254442",
-      "yoe_found": 0,
-      "yoe_max": 2,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-25T20:32:08.558820+00:00"
     },
     {
       "id": "4504270540",
@@ -703,6 +651,32 @@
       "is_priority": false,
       "is_duplicate": true,
       "found_at": "2026-12-27T16:32:20.181069+00:00"
+    },
+    {
+      "id": "4502890194",
+      "title": "Cloude Gaming Infrastructure Eng",
+      "company": "NexSphere",
+      "location": "Mumbai, Maharashtra, India",
+      "posted_time": "2026-12-27",
+      "url": "https://in.linkedin.com/jobs/view/cloude-gaming-infrastructure-eng-at-nexsphere-4502890194",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-27T20:56:37.075705+00:00"
+    },
+    {
+      "id": "4505530473",
+      "title": "Engineer",
+      "company": "Goip India private limited",
+      "location": "Gautam Buddha Nagar, Uttar Pradesh, India",
+      "posted_time": "2026-12-27",
+      "url": "https://in.linkedin.com/jobs/view/engineer-4505530473",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-27T20:56:37.075705+00:00"
     }
   ]
 }
