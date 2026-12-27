@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T09:21:49.933510+00:00",
+  "last_updated": "2026-12-27T16:32:20.181139+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,8 +13,34 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 50,
+  "total_jobs": 53,
   "jobs": [
+    {
+      "id": "4378433060",
+      "title": "System Stability Lead Engineer & Senior Engineer \u2013 Server Platform",
+      "company": "Qualcomm",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-27",
+      "url": "https://in.linkedin.com/jobs/view/system-stability-lead-engineer-senior-engineer-%E2%80%93-server-platform-at-qualcomm-4378433060",
+      "yoe_found": 1,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-27T16:32:20.181069+00:00"
+    },
+    {
+      "id": "4446894113",
+      "title": "HPC Operations Engineer",
+      "company": "NVIDIA",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-26",
+      "url": "https://in.linkedin.com/jobs/view/hpc-operations-engineer-at-nvidia-4446894113",
+      "yoe_found": 2,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-27T16:32:20.181069+00:00"
+    },
     {
       "id": "4506369679",
       "title": "RELIABILITY ENGINEER L1",
@@ -40,19 +66,6 @@
       "is_priority": true,
       "is_duplicate": false,
       "found_at": "2026-12-26T13:39:38.636053+00:00"
-    },
-    {
-      "id": "4479407689",
-      "title": "MS Engineer L2",
-      "company": "NTT DATA, Inc.",
-      "location": "Mumbai Metropolitan Region",
-      "posted_time": "2026-12-25",
-      "url": "https://in.linkedin.com/jobs/view/ms-engineer-l2-at-ntt-data-inc-4479407689",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-25T15:04:38.760903+00:00"
     },
     {
       "id": "4498175923",
@@ -172,17 +185,30 @@
       "found_at": "2026-12-26T18:44:49.928594+00:00"
     },
     {
-      "id": "4479423895",
-      "title": "AI Platforms Engineer",
-      "company": "PepsiCo",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-25",
-      "url": "https://in.linkedin.com/jobs/view/ai-platforms-engineer-at-pepsico-4479423895",
-      "yoe_found": 1,
+      "id": "4425798104",
+      "title": "Cross Technology Managed Services Engineer (L3)",
+      "company": "NTT DATA, Inc.",
+      "location": "Greater Hyderabad Area",
+      "posted_time": "2026-12-27",
+      "url": "https://in.linkedin.com/jobs/view/cross-technology-managed-services-engineer-l3-at-ntt-data-inc-4425798104",
+      "yoe_found": null,
       "yoe_max": null,
-      "is_priority": false,
+      "is_priority": true,
       "is_duplicate": false,
-      "found_at": "2026-12-25T15:04:38.760903+00:00"
+      "found_at": "2026-12-27T16:32:20.181069+00:00"
+    },
+    {
+      "id": "4425778923",
+      "title": "Cross Technology Managed Services Engineer (L3)",
+      "company": "NTT DATA, Inc.",
+      "location": "Mumbai Metropolitan Region",
+      "posted_time": "2026-12-27",
+      "url": "https://in.linkedin.com/jobs/view/cross-technology-managed-services-engineer-l3-at-ntt-data-inc-4425778923",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-27T16:32:20.181069+00:00"
     },
     {
       "id": "4505506743",
@@ -198,17 +224,17 @@
       "found_at": "2026-12-27T09:21:49.933444+00:00"
     },
     {
-      "id": "4489970393",
-      "title": "AI Engineer \u2013 DTC Platform Engineering",
-      "company": "PUMA Group",
-      "location": "Pune Division, Maharashtra, India",
-      "posted_time": "2026-12-25",
-      "url": "https://in.linkedin.com/jobs/view/ai-engineer-%E2%80%93-dtc-platform-engineering-at-puma-group-4489970393",
-      "yoe_found": 2,
+      "id": "4472316318",
+      "title": "Principal GenAI & Agentic AI Engineer",
+      "company": "Sabre",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-27",
+      "url": "https://in.linkedin.com/jobs/view/principal-genai-agentic-ai-engineer-at-sabre-4472316318",
+      "yoe_found": 1,
       "yoe_max": null,
       "is_priority": false,
       "is_duplicate": false,
-      "found_at": "2026-12-25T15:04:38.760903+00:00"
+      "found_at": "2026-12-27T16:32:20.181069+00:00"
     },
     {
       "id": "4506345136",
@@ -250,43 +276,43 @@
       "found_at": "2026-12-26T13:39:38.636053+00:00"
     },
     {
-      "id": "4473289923",
-      "title": "Cloud Engineer II | Oracle EPM",
-      "company": "Jamf",
+      "id": "4463037224",
+      "title": "Senior Software Engineer - Cloud",
+      "company": "Bridgestone Americas",
       "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-24",
-      "url": "https://in.linkedin.com/jobs/view/cloud-engineer-ii-oracle-epm-at-jamf-4473289923",
+      "posted_time": "2026-12-27",
+      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-cloud-at-bridgestone-americas-4463037224",
+      "yoe_found": 2,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-27T16:32:20.181069+00:00"
+    },
+    {
+      "id": "4505535059",
+      "title": "Senior Pulumi Engineer",
+      "company": "Stackzy Technologies Pvt Ltd",
+      "location": "India",
+      "posted_time": "2026-12-27",
+      "url": "https://in.linkedin.com/jobs/view/senior-pulumi-engineer-at-stackzy-technologies-pvt-ltd-4505535059",
       "yoe_found": 3,
       "yoe_max": null,
       "is_priority": false,
       "is_duplicate": false,
-      "found_at": "2026-12-25T15:04:38.760903+00:00"
+      "found_at": "2026-12-27T16:32:20.181069+00:00"
     },
     {
-      "id": "4498286927",
-      "title": "Senior D365 ERP DevOps Engineer",
-      "company": "Crowe Capabilities Center \u2013 India",
-      "location": "Noida, Uttar Pradesh, India",
-      "posted_time": "2026-12-25",
-      "url": "https://in.linkedin.com/jobs/view/senior-d365-erp-devops-engineer-at-crowe-capabilities-center-%E2%80%93-india-4498286927",
-      "yoe_found": 4,
+      "id": "4485809865",
+      "title": "Tech Lead",
+      "company": "WPP",
+      "location": "Gurgaon, Haryana, India",
+      "posted_time": "2026-12-27",
+      "url": "https://in.linkedin.com/jobs/view/tech-lead-at-wpp-4485809865",
+      "yoe_found": 3,
       "yoe_max": null,
       "is_priority": false,
       "is_duplicate": false,
-      "found_at": "2026-12-25T15:04:38.760903+00:00"
-    },
-    {
-      "id": "4498294726",
-      "title": "Senior D365 ERP DevOps Engineer",
-      "company": "Crowe Capabilities Center \u2013 India",
-      "location": "Greater Hyderabad Area",
-      "posted_time": "2026-12-25",
-      "url": "https://in.linkedin.com/jobs/view/senior-d365-erp-devops-engineer-at-crowe-capabilities-center-%E2%80%93-india-4498294726",
-      "yoe_found": 4,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-25T15:04:38.760903+00:00"
+      "found_at": "2026-12-27T16:32:20.181069+00:00"
     },
     {
       "id": "4488502995",
@@ -341,82 +367,17 @@
       "found_at": "2026-12-27T09:21:49.933444+00:00"
     },
     {
-      "id": "4495713120",
-      "title": "SRE (GCP, Terraform, Jenkins, Bitbucket, SonarQube, Fortify)",
-      "company": "UST",
-      "location": "Kochi, Kerala, India",
-      "posted_time": "2026-12-25",
-      "url": "https://in.linkedin.com/jobs/view/sre-gcp-terraform-jenkins-bitbucket-sonarqube-fortify-at-ust-4495713120",
-      "yoe_found": null,
-      "yoe_max": null,
+      "id": "4505520449",
+      "title": "Devops Engineer",
+      "company": "AagatiServe",
+      "location": "Gurugram, Haryana, India",
+      "posted_time": "2026-12-27",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-aagatiserve-4505520449",
+      "yoe_found": 4,
+      "yoe_max": 7,
       "is_priority": false,
       "is_duplicate": false,
-      "found_at": "2026-12-25T15:04:38.760903+00:00"
-    },
-    {
-      "id": "4490389589",
-      "title": "Oracle Integration DevOps Engineer",
-      "company": "Revantage, A Blackstone Portfolio Company",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-25",
-      "url": "https://in.linkedin.com/jobs/view/oracle-integration-devops-engineer-at-revantage-a-blackstone-portfolio-company-4490389589",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-25T15:04:38.760903+00:00"
-    },
-    {
-      "id": "4476577956",
-      "title": "Software Development Engineer III",
-      "company": "Tesco Bengaluru",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-25",
-      "url": "https://in.linkedin.com/jobs/view/software-development-engineer-iii-at-tesco-bengaluru-4476577956",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-25T15:04:38.760903+00:00"
-    },
-    {
-      "id": "4476586688",
-      "title": "Software Development Engineer III",
-      "company": "Tesco Technology",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-25",
-      "url": "https://in.linkedin.com/jobs/view/software-development-engineer-iii-at-tesco-technology-4476586688",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-25T15:04:38.760903+00:00"
-    },
-    {
-      "id": "4498206126",
-      "title": "Software Engineer",
-      "company": "Cloudbees",
-      "location": "Greater Chennai Area",
-      "posted_time": "2026-12-25",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-at-cloudbees-4498206126",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-25T15:04:38.760903+00:00"
-    },
-    {
-      "id": "4504222430",
-      "title": "Associate III - Cloud Infrastructure Services",
-      "company": "UST",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-24",
-      "url": "https://in.linkedin.com/jobs/view/associate-iii-cloud-infrastructure-services-at-ust-4504222430",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-25T15:04:38.760903+00:00"
+      "found_at": "2026-12-27T16:32:20.181069+00:00"
     },
     {
       "id": "4498195354",
@@ -664,6 +625,84 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-27T09:21:49.933444+00:00"
+    },
+    {
+      "id": "4480049444",
+      "title": "DevOps Engineer",
+      "company": "UST",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-27",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-ust-4480049444",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-27T16:32:20.181069+00:00"
+    },
+    {
+      "id": "4494910167",
+      "title": "CloudOps Engineer II",
+      "company": "Chegg India",
+      "location": "Delhi, Delhi, India",
+      "posted_time": "2026-12-27",
+      "url": "https://in.linkedin.com/jobs/view/cloudops-engineer-ii-at-chegg-india-4494910167",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-27T16:32:20.181069+00:00"
+    },
+    {
+      "id": "4494914038",
+      "title": "CloudOps Engineer II",
+      "company": "Chegg India",
+      "location": "Delhi, India",
+      "posted_time": "2026-12-27",
+      "url": "https://in.linkedin.com/jobs/view/cloudops-engineer-ii-at-chegg-india-4494914038",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-27T16:32:20.181069+00:00"
+    },
+    {
+      "id": "4505532077",
+      "title": "System Engineer",
+      "company": "Scoutit",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-27",
+      "url": "https://in.linkedin.com/jobs/view/system-engineer-at-scoutit-4505532077",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-27T16:32:20.181069+00:00"
+    },
+    {
+      "id": "4490590063",
+      "title": "Full Stack Software Engineer \u2013 Product Security Platforms",
+      "company": "Hitachi Vantara",
+      "location": "Pune Division, Maharashtra, India",
+      "posted_time": "2026-12-27",
+      "url": "https://in.linkedin.com/jobs/view/full-stack-software-engineer-%E2%80%93-product-security-platforms-at-hitachi-vantara-4490590063",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-27T16:32:20.181069+00:00"
+    },
+    {
+      "id": "4470753514",
+      "title": "Cloud DevOps Engineer",
+      "company": "UPS",
+      "location": "Chennai, Tamil Nadu, India",
+      "posted_time": "2026-12-27",
+      "url": "https://in.linkedin.com/jobs/view/cloud-devops-engineer-at-ups-4470753514",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": true,
+      "found_at": "2026-12-27T16:32:20.181069+00:00"
     }
   ]
 }
