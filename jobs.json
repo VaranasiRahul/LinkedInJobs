@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T00:39:13.902146+00:00",
+  "last_updated": "2026-12-28T07:22:12.459851+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,7 +13,7 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 50,
+  "total_jobs": 65,
   "jobs": [
     {
       "id": "4378433060",
@@ -53,6 +53,19 @@
       "is_priority": true,
       "is_duplicate": false,
       "found_at": "2026-12-26T13:39:38.636053+00:00"
+    },
+    {
+      "id": "4505550476",
+      "title": "DevOps Engineer - Director- Cyber Security Engineering",
+      "company": "Morgan Stanley",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-28",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-director-cyber-security-engineering-at-morgan-stanley-4505550476",
+      "yoe_found": 4,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-28T07:22:12.459778+00:00"
     },
     {
       "id": "4489065806",
@@ -237,17 +250,30 @@
       "found_at": "2026-12-27T16:32:20.181069+00:00"
     },
     {
-      "id": "4480679351",
-      "title": "Manager, Site Reliability Engineer",
-      "company": "Okta",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-25",
-      "url": "https://in.linkedin.com/jobs/view/manager-site-reliability-engineer-at-okta-4480679351",
-      "yoe_found": 2,
-      "yoe_max": null,
+      "id": "4506665709",
+      "title": "Principal DevOps Engineer",
+      "company": "WapHire",
+      "location": "Indore, Madhya Pradesh, India",
+      "posted_time": "2026-12-28",
+      "url": "https://in.linkedin.com/jobs/view/principal-devops-engineer-at-waphire-4506665709",
+      "yoe_found": 1,
+      "yoe_max": 3,
       "is_priority": false,
       "is_duplicate": false,
-      "found_at": "2026-12-26T06:34:19.996867+00:00"
+      "found_at": "2026-12-28T07:22:12.459778+00:00"
+    },
+    {
+      "id": "4505537833",
+      "title": "Cloud Engineer",
+      "company": "Arise TechGlobal",
+      "location": "Noida, Uttar Pradesh, India",
+      "posted_time": "2026-12-28",
+      "url": "https://in.linkedin.com/jobs/view/cloud-engineer-at-arise-techglobal-4505537833",
+      "yoe_found": 1,
+      "yoe_max": 4,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-28T07:22:12.459778+00:00"
     },
     {
       "id": "4498509911",
@@ -289,6 +315,45 @@
       "found_at": "2026-12-27T20:56:37.075705+00:00"
     },
     {
+      "id": "4504767685",
+      "title": "DevOps Engineer",
+      "company": "FPL Technologies",
+      "location": "Pune Division, Maharashtra, India",
+      "posted_time": "2026-12-28",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-fpl-technologies-4504767685",
+      "yoe_found": 2,
+      "yoe_max": 6,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-28T07:22:12.459778+00:00"
+    },
+    {
+      "id": "4506666939",
+      "title": "AWS Devops Engineer",
+      "company": "Aventra.AI",
+      "location": "India",
+      "posted_time": "2026-12-28",
+      "url": "https://in.linkedin.com/jobs/view/aws-devops-engineer-at-aventra-ai-4506666939",
+      "yoe_found": 2,
+      "yoe_max": 3,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-28T07:22:12.459778+00:00"
+    },
+    {
+      "id": "4506666701",
+      "title": "Lead Reliability Engineer - Network and Security",
+      "company": "WapHire",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-28",
+      "url": "https://in.linkedin.com/jobs/view/lead-reliability-engineer-network-and-security-at-waphire-4506666701",
+      "yoe_found": 2,
+      "yoe_max": 3,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-28T07:22:12.459778+00:00"
+    },
+    {
       "id": "4505535059",
       "title": "Senior Pulumi Engineer",
       "company": "Stackzy Technologies Pvt Ltd",
@@ -328,17 +393,17 @@
       "found_at": "2026-12-27T20:56:37.075705+00:00"
     },
     {
-      "id": "4488502995",
-      "title": "Azure AI Engineer - Senior Associate",
-      "company": "PwC Acceleration Center India",
-      "location": "Bengaluru East, Karnataka, India",
-      "posted_time": "2026-12-25",
-      "url": "https://in.linkedin.com/jobs/view/azure-ai-engineer-senior-associate-at-pwc-acceleration-center-india-4488502995",
-      "yoe_found": 4,
+      "id": "4506684280",
+      "title": "AI SOLUTIONS ENGINEER| Location: Bangalore / Hyderabad (Hybrid)| Experience: 10+ Years| Immediate Joiner",
+      "company": "Innova ESI",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-28",
+      "url": "https://in.linkedin.com/jobs/view/ai-solutions-engineer-location-bangalore-hyderabad-hybrid-experience-10%2B-years-immediate-joiner-at-innova-esi-4506684280",
+      "yoe_found": 3,
       "yoe_max": null,
       "is_priority": false,
       "is_duplicate": false,
-      "found_at": "2026-12-26T06:34:19.996867+00:00"
+      "found_at": "2026-12-28T07:22:12.459778+00:00"
     },
     {
       "id": "4505276858",
@@ -391,6 +456,45 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-27T16:32:20.181069+00:00"
+    },
+    {
+      "id": "4506686153",
+      "title": "Network Automation Engineer",
+      "company": "eJAmerica",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-28",
+      "url": "https://in.linkedin.com/jobs/view/network-automation-engineer-at-ejamerica-4506686153",
+      "yoe_found": 4,
+      "yoe_max": 7,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-28T07:22:12.459778+00:00"
+    },
+    {
+      "id": "4506672890",
+      "title": "Cloud Administrator- Azure",
+      "company": "Century Financial",
+      "location": "Mumbai Metropolitan Region",
+      "posted_time": "2026-12-28",
+      "url": "https://in.linkedin.com/jobs/view/cloud-administrator-azure-at-century-financial-4506672890",
+      "yoe_found": 4,
+      "yoe_max": 5,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-28T07:22:12.459778+00:00"
+    },
+    {
+      "id": "4504765914",
+      "title": "Project Engineer",
+      "company": "Oak Tree Software",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-28",
+      "url": "https://in.linkedin.com/jobs/view/project-engineer-at-oak-tree-software-4504765914",
+      "yoe_found": 4,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-28T07:22:12.459778+00:00"
     },
     {
       "id": "4505282825",
@@ -664,6 +768,97 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-28T00:39:13.902089+00:00"
+    },
+    {
+      "id": "4506668944",
+      "title": "Engineer II - DevOps",
+      "company": "Accelya",
+      "location": "Pune/Pimpri-Chinchwad Area",
+      "posted_time": "2026-12-28",
+      "url": "https://in.linkedin.com/jobs/view/engineer-ii-devops-at-accelya-4506668944",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-28T07:22:12.459778+00:00"
+    },
+    {
+      "id": "4505547527",
+      "title": "DevOps Engineer",
+      "company": "Gainserv",
+      "location": "Surat, Gujarat, India",
+      "posted_time": "2026-12-28",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-gainserv-4505547527",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-28T07:22:12.459778+00:00"
+    },
+    {
+      "id": "4504754278",
+      "title": "DevOps Engineer",
+      "company": "Omygon",
+      "location": "India",
+      "posted_time": "2026-12-28",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-omygon-4504754278",
+      "yoe_found": 0,
+      "yoe_max": 2,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-28T07:22:12.459778+00:00"
+    },
+    {
+      "id": "4505550136",
+      "title": "Software Engineer (Java/Go)",
+      "company": "JFrog",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-28",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-java-go-at-jfrog-4505550136",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-28T07:22:12.459778+00:00"
+    },
+    {
+      "id": "4506682531",
+      "title": "AWS Networking Engineer (Bangalore/Hyderabad)",
+      "company": "JRD Systems",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-28",
+      "url": "https://in.linkedin.com/jobs/view/aws-networking-engineer-bangalore-hyderabad-at-jrd-systems-4506682531",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-28T07:22:12.459778+00:00"
+    },
+    {
+      "id": "4506671980",
+      "title": "Gen AI Solutions Engineer (10+ Yrs, Gen AI solutions, Python, RAG, AI/ML model lifecycle, Docker and Kubernetes ) Bangalore / Hyderabad",
+      "company": "Innova ESI",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-28",
+      "url": "https://in.linkedin.com/jobs/view/gen-ai-solutions-engineer-10%2B-yrs-gen-ai-solutions-python-rag-ai-ml-model-lifecycle-docker-and-kubernetes-bangalore-hyderabad-at-innova-esi-4506671980",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-28T07:22:12.459778+00:00"
+    },
+    {
+      "id": "4505548684",
+      "title": "Linux Server Admin",
+      "company": "Helo.ai by VivaConnect",
+      "location": "Mumbai Metropolitan Region",
+      "posted_time": "2026-12-28",
+      "url": "https://in.linkedin.com/jobs/view/linux-server-admin-at-helo-ai-by-vivaconnect-4505548684",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-28T07:22:12.459778+00:00"
     }
   ]
 }
