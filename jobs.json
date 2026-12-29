@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T18:08:35.101880+00:00",
+  "last_updated": "2026-12-29T01:46:29.400342+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -42,6 +42,19 @@
       "found_at": "2026-12-27T16:32:20.181069+00:00"
     },
     {
+      "id": "4505815265",
+      "title": "Senior Systems Engineer, Site Reliability Engineering",
+      "company": "Google",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-28",
+      "url": "https://in.linkedin.com/jobs/view/senior-systems-engineer-site-reliability-engineering-at-google-4505815265",
+      "yoe_found": 2,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-29T01:46:29.400251+00:00"
+    },
+    {
       "id": "4505550476",
       "title": "DevOps Engineer - Director- Cyber Security Engineering",
       "company": "Morgan Stanley",
@@ -55,69 +68,17 @@
       "found_at": "2026-12-28T07:22:12.459778+00:00"
     },
     {
-      "id": "4505276361",
-      "title": "Azure Monitoring Engineer",
-      "company": "Infosys",
-      "location": "Bengaluru East, Karnataka, India",
-      "posted_time": "2026-12-26",
-      "url": "https://in.linkedin.com/jobs/view/azure-monitoring-engineer-at-infosys-4505276361",
-      "yoe_found": null,
+      "id": "4506844541",
+      "title": "Software Engineer 3, Enterprise Advanced",
+      "company": "MongoDB",
+      "location": "Gurugram, Haryana, India",
+      "posted_time": "2026-12-28",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-3-enterprise-advanced-at-mongodb-4506844541",
+      "yoe_found": 4,
       "yoe_max": null,
       "is_priority": true,
       "is_duplicate": false,
-      "found_at": "2026-12-26T18:44:49.928594+00:00"
-    },
-    {
-      "id": "4472864010",
-      "title": "Azure DevOps Consultant _ QLTY",
-      "company": "Infosys",
-      "location": "Bengaluru East, Karnataka, India",
-      "posted_time": "2026-12-26",
-      "url": "https://in.linkedin.com/jobs/view/azure-devops-consultant-qlty-at-infosys-4472864010",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-26T18:44:49.928594+00:00"
-    },
-    {
-      "id": "4505256938",
-      "title": "Azure Migration SME",
-      "company": "Infosys",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-25",
-      "url": "https://in.linkedin.com/jobs/view/azure-migration-sme-at-infosys-4505256938",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-26T18:44:49.928594+00:00"
-    },
-    {
-      "id": "4480622849",
-      "title": "Application Consultant-AWS Cloud",
-      "company": "IBM",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-26",
-      "url": "https://in.linkedin.com/jobs/view/application-consultant-aws-cloud-at-ibm-4480622849",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-26T18:44:49.928594+00:00"
-    },
-    {
-      "id": "4505274097",
-      "title": "Windows Server Admin",
-      "company": "Infosys",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-25",
-      "url": "https://in.linkedin.com/jobs/view/windows-server-admin-at-infosys-4505274097",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-26T18:44:49.928594+00:00"
+      "found_at": "2026-12-29T01:46:29.400251+00:00"
     },
     {
       "id": "4425798104",
@@ -287,6 +248,45 @@
       "is_priority": true,
       "is_duplicate": false,
       "found_at": "2026-12-28T18:08:35.101787+00:00"
+    },
+    {
+      "id": "4505819299",
+      "title": "Devops",
+      "company": "Infosys",
+      "location": "Bengaluru East, Karnataka, India",
+      "posted_time": "2026-12-28",
+      "url": "https://in.linkedin.com/jobs/view/devops-at-infosys-4505819299",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-29T01:46:29.400251+00:00"
+    },
+    {
+      "id": "4505806915",
+      "title": "Ansible SME + Linux/Open Shift Support",
+      "company": "Infosys",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-28",
+      "url": "https://in.linkedin.com/jobs/view/ansible-sme-%2B-linux-open-shift-support-at-infosys-4505806915",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-29T01:46:29.400251+00:00"
+    },
+    {
+      "id": "4505817454",
+      "title": "GCP",
+      "company": "Infosys",
+      "location": "Bengaluru East, Karnataka, India",
+      "posted_time": "2026-12-28",
+      "url": "https://in.linkedin.com/jobs/view/gcp-at-infosys-4505817454",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-29T01:46:29.400251+00:00"
     },
     {
       "id": "4505506743",
@@ -471,6 +471,19 @@
       "found_at": "2026-12-28T18:08:35.101787+00:00"
     },
     {
+      "id": "4505039334",
+      "title": "Cloud Engineer",
+      "company": "Inviso",
+      "location": "India",
+      "posted_time": "2026-12-28",
+      "url": "https://in.linkedin.com/jobs/view/cloud-engineer-at-inviso-4505039334",
+      "yoe_found": 3,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-29T01:46:29.400251+00:00"
+    },
+    {
       "id": "4504728216",
       "title": "DevOps Engineer",
       "company": "S9",
@@ -549,69 +562,30 @@
       "found_at": "2026-12-28T18:08:35.101787+00:00"
     },
     {
-      "id": "4504709072",
-      "title": "Software Engineer \u2013 Data Platform",
-      "company": "Thermo Fisher Scientific",
-      "location": "Bengaluru East, Karnataka, India",
-      "posted_time": "2026-12-26",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-%E2%80%93-data-platform-at-thermo-fisher-scientific-4504709072",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-26T18:44:49.928594+00:00"
-    },
-    {
-      "id": "4505290189",
-      "title": "AIML Cloud Developer",
-      "company": "Scoutit",
+      "id": "4506873493",
+      "title": "DevSecOps Engineer",
+      "company": "Thales",
       "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-26",
-      "url": "https://in.linkedin.com/jobs/view/aiml-cloud-developer-at-scoutit-4505290189",
-      "yoe_found": null,
+      "posted_time": "2026-12-28",
+      "url": "https://in.linkedin.com/jobs/view/devsecops-engineer-at-thales-4506873493",
+      "yoe_found": 4,
       "yoe_max": null,
       "is_priority": false,
       "is_duplicate": false,
-      "found_at": "2026-12-26T18:44:49.928594+00:00"
+      "found_at": "2026-12-29T01:46:29.400251+00:00"
     },
     {
-      "id": "4463012634",
-      "title": "Infrastructure and Email Security Engineer",
-      "company": "Marvell Technology",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-26",
-      "url": "https://in.linkedin.com/jobs/view/infrastructure-and-email-security-engineer-at-marvell-technology-4463012634",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-26T18:44:49.928594+00:00"
-    },
-    {
-      "id": "4463004716",
-      "title": "Infrastructure and Email Security Engineer",
-      "company": "Marvell Technology",
+      "id": "4505588021",
+      "title": "Senior MLOps Engineer | 3-8 years",
+      "company": "NextMantra AI",
       "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-26",
-      "url": "https://in.linkedin.com/jobs/view/infrastructure-and-email-security-engineer-at-marvell-technology-4463004716",
-      "yoe_found": null,
-      "yoe_max": null,
+      "posted_time": "2026-12-28",
+      "url": "https://in.linkedin.com/jobs/view/senior-mlops-engineer-3-8-years-at-nextmantra-ai-4505588021",
+      "yoe_found": 4,
+      "yoe_max": 6,
       "is_priority": false,
       "is_duplicate": false,
-      "found_at": "2026-12-26T18:44:49.928594+00:00"
-    },
-    {
-      "id": "4489804316",
-      "title": "Engineer - Plant Civil and Structural Eng",
-      "company": "GE Vernova",
-      "location": "Greater Vadodara Area",
-      "posted_time": "2026-12-26",
-      "url": "https://in.linkedin.com/jobs/view/engineer-plant-civil-and-structural-eng-at-ge-vernova-4489804316",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-26T18:44:49.928594+00:00"
+      "found_at": "2026-12-29T01:46:29.400251+00:00"
     },
     {
       "id": "4499240028",
@@ -1119,6 +1093,32 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-28T18:08:35.101787+00:00"
+    },
+    {
+      "id": "4505811479",
+      "title": "Azure DevOps (ADO) Developer",
+      "company": "The UrbanIndia",
+      "location": "Gurugram, Haryana, India",
+      "posted_time": "2026-12-28",
+      "url": "https://in.linkedin.com/jobs/view/azure-devops-ado-developer-at-the-urbanindia-4505811479",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-29T01:46:29.400251+00:00"
+    },
+    {
+      "id": "4505046208",
+      "title": "Engineer, Software & Systems",
+      "company": "KLA",
+      "location": "Chennai, Tamil Nadu, India",
+      "posted_time": "2026-12-28",
+      "url": "https://in.linkedin.com/jobs/view/engineer-software-systems-at-kla-4505046208",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-29T01:46:29.400251+00:00"
     }
   ]
 }
