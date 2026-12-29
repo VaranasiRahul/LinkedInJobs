@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T01:46:29.400342+00:00",
+  "last_updated": "2026-12-29T09:04:57.618772+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,7 +13,7 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 85,
+  "total_jobs": 93,
   "jobs": [
     {
       "id": "4378433060",
@@ -289,6 +289,19 @@
       "found_at": "2026-12-29T01:46:29.400251+00:00"
     },
     {
+      "id": "4498406806",
+      "title": "AI Platform Adoption Engineer - Run",
+      "company": "Cognizant",
+      "location": "Mumbai Metropolitan Region",
+      "posted_time": "2026-12-28",
+      "url": "https://in.linkedin.com/jobs/view/ai-platform-adoption-engineer-run-at-cognizant-4498406806",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-29T09:04:57.618677+00:00"
+    },
+    {
       "id": "4505506743",
       "title": "DevOps Engineer (18 LPA)",
       "company": "Jumbo Consulting",
@@ -404,6 +417,19 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-28T07:22:12.459778+00:00"
+    },
+    {
+      "id": "4505836849",
+      "title": "Team Lead SRE",
+      "company": "Priority Commerce",
+      "location": "Chandigarh, India",
+      "posted_time": "2026-12-29",
+      "url": "https://in.linkedin.com/jobs/view/team-lead-sre-at-priority-commerce-4505836849",
+      "yoe_found": 2,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-29T09:04:57.618677+00:00"
     },
     {
       "id": "4505535059",
@@ -1119,6 +1145,84 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-29T01:46:29.400251+00:00"
+    },
+    {
+      "id": "4505841285",
+      "title": "DevOps Engineer",
+      "company": "OwnThriveProner",
+      "location": "Chennai, Tamil Nadu, India",
+      "posted_time": "2026-12-29",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-ownthriveproner-4505841285",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-29T09:04:57.618677+00:00"
+    },
+    {
+      "id": "4505842214",
+      "title": "AI-Native Platform Engineer (DevOps & SRE)",
+      "company": "Human Managed",
+      "location": "Chennai, Tamil Nadu, India",
+      "posted_time": "2026-12-29",
+      "url": "https://in.linkedin.com/jobs/view/ai-native-platform-engineer-devops-sre-at-human-managed-4505842214",
+      "yoe_found": 0,
+      "yoe_max": 3,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-29T09:04:57.618677+00:00"
+    },
+    {
+      "id": "4507005923",
+      "title": "Openshift Administrator",
+      "company": "Xebia",
+      "location": "Mumbai, Maharashtra, India",
+      "posted_time": "2026-12-29",
+      "url": "https://in.linkedin.com/jobs/view/openshift-administrator-at-xebia-4507005923",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-29T09:04:57.618677+00:00"
+    },
+    {
+      "id": "4507016424",
+      "title": "Site Reliability Engineer",
+      "company": "NexionPro Services",
+      "location": "Gurugram, Haryana, India",
+      "posted_time": "2026-12-29",
+      "url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-at-nexionpro-services-4507016424",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-29T09:04:57.618677+00:00"
+    },
+    {
+      "id": "4505822859",
+      "title": "MLOps Engineer",
+      "company": "Data Eminence",
+      "location": "India",
+      "posted_time": "2026-12-29",
+      "url": "https://in.linkedin.com/jobs/view/mlops-engineer-at-data-eminence-4505822859",
+      "yoe_found": 0,
+      "yoe_max": 2,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-29T09:04:57.618677+00:00"
+    },
+    {
+      "id": "4497196691",
+      "title": "Systems Engineer III",
+      "company": "Tesco Bengaluru",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-28",
+      "url": "https://in.linkedin.com/jobs/view/systems-engineer-iii-at-tesco-bengaluru-4497196691",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-29T09:04:57.618677+00:00"
     }
   ]
 }
