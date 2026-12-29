@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T17:09:11.789416+00:00",
+  "last_updated": "2026-12-29T22:51:12.109845+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,7 +13,7 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 92,
+  "total_jobs": 91,
   "jobs": [
     {
       "id": "4507028640",
@@ -341,19 +341,6 @@
       "found_at": "2026-12-28T07:22:12.459778+00:00"
     },
     {
-      "id": "4482899629",
-      "title": "Staff Software Engineer- Data",
-      "company": "Itron, Inc.",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-27",
-      "url": "https://in.linkedin.com/jobs/view/staff-software-engineer-data-at-itron-inc-4482899629",
-      "yoe_found": 2,
-      "yoe_max": 4,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-27T20:56:37.075705+00:00"
-    },
-    {
       "id": "4504767685",
       "title": "DevOps Engineer",
       "company": "FPL Technologies",
@@ -404,19 +391,6 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-29T09:04:57.618677+00:00"
-    },
-    {
-      "id": "4497774684",
-      "title": "Associate - Full Stack Developer",
-      "company": "TIAA",
-      "location": "Mumbai Metropolitan Region",
-      "posted_time": "2026-12-27",
-      "url": "https://in.linkedin.com/jobs/view/associate-full-stack-developer-at-tiaa-4497774684",
-      "yoe_found": 3,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-27T20:56:37.075705+00:00"
     },
     {
       "id": "4506684280",
@@ -627,30 +601,43 @@
       "found_at": "2026-12-29T17:09:11.789325+00:00"
     },
     {
-      "id": "4502890194",
-      "title": "Cloude Gaming Infrastructure Eng",
-      "company": "NexSphere",
-      "location": "Mumbai, Maharashtra, India",
-      "posted_time": "2026-12-27",
-      "url": "https://in.linkedin.com/jobs/view/cloude-gaming-infrastructure-eng-at-nexsphere-4502890194",
-      "yoe_found": null,
-      "yoe_max": null,
+      "id": "4506252256",
+      "title": "DevOps Engineer",
+      "company": "Jaypee Brothers Medical Publishers Pvt. Ltd.",
+      "location": "New Delhi, Delhi, India",
+      "posted_time": "2026-12-29",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-jaypee-brothers-medical-publishers-pvt-ltd-4506252256",
+      "yoe_found": 4,
+      "yoe_max": 6,
       "is_priority": false,
       "is_duplicate": false,
-      "found_at": "2026-12-27T20:56:37.075705+00:00"
+      "found_at": "2026-12-29T22:51:12.109770+00:00"
     },
     {
-      "id": "4505530473",
-      "title": "Engineer",
-      "company": "Goip India private limited",
-      "location": "Gautam Buddha Nagar, Uttar Pradesh, India",
-      "posted_time": "2026-12-27",
-      "url": "https://in.linkedin.com/jobs/view/engineer-4505530473",
-      "yoe_found": null,
-      "yoe_max": null,
+      "id": "4507090459",
+      "title": "SDE (Platform Engineer)",
+      "company": "LoadShare Networks",
+      "location": "Chennai, Tamil Nadu, India",
+      "posted_time": "2026-12-29",
+      "url": "https://in.linkedin.com/jobs/view/sde-platform-engineer-at-loadshare-networks-4507090459",
+      "yoe_found": 4,
+      "yoe_max": 8,
       "is_priority": false,
       "is_duplicate": false,
-      "found_at": "2026-12-27T20:56:37.075705+00:00"
+      "found_at": "2026-12-29T22:51:12.109770+00:00"
+    },
+    {
+      "id": "4507086691",
+      "title": "SDE (Platform Engineer)",
+      "company": "LoadShare Networks",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-29",
+      "url": "https://in.linkedin.com/jobs/view/sde-platform-engineer-at-loadshare-networks-4507086691",
+      "yoe_found": 4,
+      "yoe_max": 8,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-29T22:51:12.109770+00:00"
     },
     {
       "id": "4474535884",
