@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T22:51:12.109845+00:00",
+  "last_updated": "2026-12-30T03:16:40.327829+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,7 +13,7 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 91,
+  "total_jobs": 89,
   "jobs": [
     {
       "id": "4507028640",
@@ -79,32 +79,6 @@
       "is_priority": true,
       "is_duplicate": false,
       "found_at": "2026-12-29T01:46:29.400251+00:00"
-    },
-    {
-      "id": "4473872026",
-      "title": ".Net Fullstack developer",
-      "company": "Infosys",
-      "location": "Chandigarh, Chandigarh, India",
-      "posted_time": "2026-12-27",
-      "url": "https://in.linkedin.com/jobs/view/net-fullstack-developer-at-infosys-4473872026",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-28T00:39:13.902089+00:00"
-    },
-    {
-      "id": "4506658750",
-      "title": "DEVOPS ENGINEER L4",
-      "company": "Wipro",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-28",
-      "url": "https://in.linkedin.com/jobs/view/devops-engineer-l4-at-wipro-4506658750",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-28T00:39:13.902089+00:00"
     },
     {
       "id": "4506814982",
@@ -497,6 +471,19 @@
       "found_at": "2026-12-29T17:09:11.789325+00:00"
     },
     {
+      "id": "4507330152",
+      "title": "CoffeeBeans - Kubernetes Platform Engineer",
+      "company": "CoffeeBeans",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-30",
+      "url": "https://in.linkedin.com/jobs/view/coffeebeans-kubernetes-platform-engineer-at-coffeebeans-4507330152",
+      "yoe_found": 3,
+      "yoe_max": 8,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-30T03:16:40.327755+00:00"
+    },
+    {
       "id": "4506686153",
       "title": "Network Automation Engineer",
       "company": "eJAmerica",
@@ -638,32 +625,6 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-29T22:51:12.109770+00:00"
-    },
-    {
-      "id": "4474535884",
-      "title": "AMS Cloud OIC Technical Consultant",
-      "company": "Peloton Consulting Group",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-27",
-      "url": "https://in.linkedin.com/jobs/view/ams-cloud-oic-technical-consultant-at-peloton-consulting-group-4474535884",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-28T00:39:13.902089+00:00"
-    },
-    {
-      "id": "4463029254",
-      "title": "Workload Automation Engineer",
-      "company": "Bridgestone Americas",
-      "location": "Bangalore Urban, Karnataka, India",
-      "posted_time": "2026-12-27",
-      "url": "https://in.linkedin.com/jobs/view/workload-automation-engineer-at-bridgestone-americas-4463029254",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-28T00:39:13.902089+00:00"
     },
     {
       "id": "4506668944",
@@ -1197,6 +1158,19 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-29T17:09:11.789325+00:00"
+    },
+    {
+      "id": "4507317630",
+      "title": "CloudOps Engineer (Remote)",
+      "company": "RainFocus",
+      "location": "Mawal, Maharashtra, India",
+      "posted_time": "2026-12-30",
+      "url": "https://in.linkedin.com/jobs/view/cloudops-engineer-remote-at-rainfocus-4507317630",
+      "yoe_found": 0,
+      "yoe_max": 3,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-30T03:16:40.327755+00:00"
     }
   ]
 }
