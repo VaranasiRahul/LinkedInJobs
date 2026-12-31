@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T15:25:46.205922+00:00",
+  "last_updated": "2026-12-31T21:39:07.643732+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,34 +13,8 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 95,
+  "total_jobs": 83,
   "jobs": [
-    {
-      "id": "4507028640",
-      "title": "Lead Software Engineer (DevOps, GenAI, Python Automation)",
-      "company": "Wells Fargo",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-29",
-      "url": "https://in.linkedin.com/jobs/view/lead-software-engineer-devops-genai-python-automation-at-wells-fargo-4507028640",
-      "yoe_found": 1,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-29T17:09:11.789325+00:00"
-    },
-    {
-      "id": "4499461311",
-      "title": "Systems Operations Manager - CI/CD Platform",
-      "company": "Wells Fargo",
-      "location": "Greater Hyderabad Area",
-      "posted_time": "2026-12-29",
-      "url": "https://in.linkedin.com/jobs/view/systems-operations-manager-ci-cd-platform-at-wells-fargo-4499461311",
-      "yoe_found": 2,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-29T17:09:11.789325+00:00"
-    },
     {
       "id": "4506536611",
       "title": "GCP DevOps Support Engineer",
@@ -66,45 +40,6 @@
       "is_priority": true,
       "is_duplicate": false,
       "found_at": "2026-12-31T15:25:46.205794+00:00"
-    },
-    {
-      "id": "4507056785",
-      "title": "30391-Ad-Hoc Skill L3 (5.1-7 years)-BLR",
-      "company": "CGI",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-29",
-      "url": "https://in.linkedin.com/jobs/view/30391-ad-hoc-skill-l3-5-1-7-years-blr-at-cgi-4507056785",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-29T17:09:11.789325+00:00"
-    },
-    {
-      "id": "4507061532",
-      "title": "Software Engineering, MTS (Backend)",
-      "company": "Salesforce",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-29",
-      "url": "https://in.linkedin.com/jobs/view/software-engineering-mts-backend-at-salesforce-4507061532",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-29T17:09:11.789325+00:00"
-    },
-    {
-      "id": "4409273861",
-      "title": "Technical Specialist MS - Systems",
-      "company": "NTT DATA, Inc.",
-      "location": "Delhi, Delhi, India",
-      "posted_time": "2026-12-29",
-      "url": "https://in.linkedin.com/jobs/view/technical-specialist-ms-systems-at-ntt-data-inc-4409273861",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-29T17:09:11.789325+00:00"
     },
     {
       "id": "4506529009",
@@ -263,6 +198,19 @@
       "found_at": "2026-12-31T15:25:46.205794+00:00"
     },
     {
+      "id": "4482257375",
+      "title": "Oracle Autonomous Database Site Reliability Engineer",
+      "company": "Oracle",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-31",
+      "url": "https://in.linkedin.com/jobs/view/oracle-autonomous-database-site-reliability-engineer-at-oracle-4482257375",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-31T21:39:07.643663+00:00"
+    },
+    {
       "id": "4506520522",
       "title": "DeveOps Engineer",
       "company": "Kintech GreenUrja Private Limited",
@@ -380,71 +328,6 @@
       "found_at": "2026-12-31T15:25:46.205794+00:00"
     },
     {
-      "id": "4507016898",
-      "title": "Sr. Site Reliability Engineer (Linux/Network Troubleshooting/Automation)",
-      "company": "Zscaler",
-      "location": "Bengaluru East, Karnataka, India",
-      "posted_time": "2026-12-29",
-      "url": "https://in.linkedin.com/jobs/view/sr-site-reliability-engineer-linux-network-troubleshooting-automation-at-zscaler-4507016898",
-      "yoe_found": 3,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-29T17:09:11.789325+00:00"
-    },
-    {
-      "id": "4505868550",
-      "title": "Site Reliability Engineer",
-      "company": "Ascendion",
-      "location": "Chennai, Tamil Nadu, India",
-      "posted_time": "2026-12-29",
-      "url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-at-ascendion-4505868550",
-      "yoe_found": 3,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-29T17:09:11.789325+00:00"
-    },
-    {
-      "id": "4505888022",
-      "title": "Senior Technical Support Executive",
-      "company": "Vymo",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-29",
-      "url": "https://in.linkedin.com/jobs/view/senior-technical-support-executive-at-vymo-4505888022",
-      "yoe_found": 3,
-      "yoe_max": 5,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-29T17:09:11.789325+00:00"
-    },
-    {
-      "id": "4507056100",
-      "title": "Linux Engineer- Linux Fleet Management",
-      "company": "HGS",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-29",
-      "url": "https://in.linkedin.com/jobs/view/linux-engineer-linux-fleet-management-at-hgs-4507056100",
-      "yoe_found": 3,
-      "yoe_max": 6,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-29T17:09:11.789325+00:00"
-    },
-    {
-      "id": "4426387230",
-      "title": "Software Engineer (Network) - Senior Member",
-      "company": "D. E. Shaw India Private Limited",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-29",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-network-senior-member-at-d-e-shaw-india-private-limited-4426387230",
-      "yoe_found": 3,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-29T17:09:11.789325+00:00"
-    },
-    {
       "id": "4507330152",
       "title": "CoffeeBeans - Kubernetes Platform Engineer",
       "company": "CoffeeBeans",
@@ -495,32 +378,6 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-31T00:23:19.133724+00:00"
-    },
-    {
-      "id": "4502949165",
-      "title": "DevOps Engineer",
-      "company": "BundleBox",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-29",
-      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-bundlebox-4502949165",
-      "yoe_found": 4,
-      "yoe_max": 7,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-29T17:09:11.789325+00:00"
-    },
-    {
-      "id": "4490128348",
-      "title": "Senior Engineer, Agentic AI Engineering",
-      "company": "Trinity Life Sciences",
-      "location": "Haryana, India",
-      "posted_time": "2026-12-29",
-      "url": "https://in.linkedin.com/jobs/view/senior-engineer-agentic-ai-engineering-at-trinity-life-sciences-4490128348",
-      "yoe_found": 4,
-      "yoe_max": 8,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-29T17:09:11.789325+00:00"
     },
     {
       "id": "4506252256",
@@ -601,82 +458,17 @@
       "found_at": "2026-12-31T15:25:46.205794+00:00"
     },
     {
-      "id": "4489745484",
+      "id": "4505759336",
       "title": "Site Reliability Engineer",
-      "company": "Qualys",
-      "location": "Pune Division, Maharashtra, India",
-      "posted_time": "2026-12-29",
-      "url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-at-qualys-4489745484",
-      "yoe_found": null,
+      "company": "Redis",
+      "location": "India",
+      "posted_time": "2026-12-31",
+      "url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-at-redis-4505759336",
+      "yoe_found": 4,
       "yoe_max": null,
       "is_priority": false,
       "is_duplicate": false,
-      "found_at": "2026-12-29T17:09:11.789325+00:00"
-    },
-    {
-      "id": "4506223197",
-      "title": "Site Reliability Engineer - AI",
-      "company": "EverestDX Inc",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-29",
-      "url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-ai-at-everestdx-inc-4506223197",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-29T17:09:11.789325+00:00"
-    },
-    {
-      "id": "4507039203",
-      "title": "DevOps Engineer (Linux) | Mumbai Or Gurgaon",
-      "company": "WebEngage",
-      "location": "Mumbai Metropolitan Region",
-      "posted_time": "2026-12-29",
-      "url": "https://in.linkedin.com/jobs/view/devops-engineer-linux-mumbai-or-gurgaon-at-webengage-4507039203",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-29T17:09:11.789325+00:00"
-    },
-    {
-      "id": "4507022474",
-      "title": "System Reliability Engineer",
-      "company": "U.S. Bank",
-      "location": "Chennai, Tamil Nadu, India",
-      "posted_time": "2026-12-29",
-      "url": "https://in.linkedin.com/jobs/view/system-reliability-engineer-at-u-s-bank-4507022474",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-29T17:09:11.789325+00:00"
-    },
-    {
-      "id": "4505072078",
-      "title": "DevSecOps Engineer \u2013 Cloud Infrastructure & Automation",
-      "company": "Global PayEX",
-      "location": "Mumbai, Maharashtra, India",
-      "posted_time": "2026-12-29",
-      "url": "https://in.linkedin.com/jobs/view/devsecops-engineer-%E2%80%93-cloud-infrastructure-automation-at-global-payex-4505072078",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-29T17:09:11.789325+00:00"
-    },
-    {
-      "id": "4505311069",
-      "title": "Cloud Administrator",
-      "company": "Dev Information Technology Limited",
-      "location": "Ahmedabad, Gujarat, India",
-      "posted_time": "2026-12-29",
-      "url": "https://in.linkedin.com/jobs/view/cloud-administrator-at-dev-information-technology-limited-4505311069",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-29T17:09:11.789325+00:00"
+      "found_at": "2026-12-31T21:39:07.643663+00:00"
     },
     {
       "id": "4507317630",
@@ -1249,6 +1041,58 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-31T15:25:46.205794+00:00"
+    },
+    {
+      "id": "4505750711",
+      "title": "DevOps \u2013 Azure Integration Services Engineer",
+      "company": "UST",
+      "location": "Pune Division, Maharashtra, India",
+      "posted_time": "2026-12-31",
+      "url": "https://in.linkedin.com/jobs/view/devops-%E2%80%93-azure-integration-services-engineer-at-ust-4505750711",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-31T21:39:07.643663+00:00"
+    },
+    {
+      "id": "4506738418",
+      "title": "AWS Cloud Administrator",
+      "company": "Zigsaw",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-31",
+      "url": "https://in.linkedin.com/jobs/view/aws-cloud-administrator-at-zigsaw-4506738418",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-31T21:39:07.643663+00:00"
+    },
+    {
+      "id": "4483002374",
+      "title": "Engineer II - Network Engineer (3+ years)",
+      "company": "Anaplan",
+      "location": "Gurugram, Haryana, India",
+      "posted_time": "2026-12-31",
+      "url": "https://in.linkedin.com/jobs/view/engineer-ii-network-engineer-3%2B-years-at-anaplan-4483002374",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-31T21:39:07.643663+00:00"
+    },
+    {
+      "id": "4491170981",
+      "title": "Associate OpenShift Application Migration Engineer (Red Hat OpenShift / Kubernetes)",
+      "company": "intive",
+      "location": "Ahmedabad, Gujarat, India",
+      "posted_time": "2026-12-31",
+      "url": "https://in.linkedin.com/jobs/view/associate-openshift-application-migration-engineer-red-hat-openshift-kubernetes-at-intive-4491170981",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-31T21:39:07.643663+00:00"
     }
   ]
 }
