@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T18:44:25.394283+00:00",
+  "last_updated": "2026-12-31T00:23:19.133816+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,7 +13,7 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 76,
+  "total_jobs": 79,
   "jobs": [
     {
       "id": "4507028640",
@@ -482,6 +482,19 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-30T18:44:25.394205+00:00"
+    },
+    {
+      "id": "4507364929",
+      "title": "Senior Cloudflare CDN / DNS Engineer (Chennai / Hyderabad)",
+      "company": "HTC Global Services",
+      "location": "Chennai, Tamil Nadu, India",
+      "posted_time": "2026-12-30",
+      "url": "https://in.linkedin.com/jobs/view/senior-cloudflare-cdn-dns-engineer-chennai-hyderabad-at-htc-global-services-4507364929",
+      "yoe_found": 3,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-31T00:23:19.133724+00:00"
     },
     {
       "id": "4506873493",
@@ -1002,6 +1015,32 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-30T18:44:25.394205+00:00"
+    },
+    {
+      "id": "4439075921",
+      "title": "MLOps Engineer",
+      "company": "Aptiv",
+      "location": "Chennai, Tamil Nadu, India",
+      "posted_time": "2026-12-30",
+      "url": "https://in.linkedin.com/jobs/view/mlops-engineer-at-aptiv-4439075921",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-31T00:23:19.133724+00:00"
+    },
+    {
+      "id": "4501648387",
+      "title": "Cloude Gaming Infrastructure Engineer",
+      "company": "NexSphere",
+      "location": "Mumbai, Maharashtra, India",
+      "posted_time": "2026-12-30",
+      "url": "https://in.linkedin.com/jobs/view/cloude-gaming-infrastructure-engineer-at-nexsphere-4501648387",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-31T00:23:19.133724+00:00"
     }
   ]
 }
