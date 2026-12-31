@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T00:23:19.133816+00:00",
+  "last_updated": "2026-12-31T07:10:03.254712+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,7 +13,7 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 79,
+  "total_jobs": 73,
   "jobs": [
     {
       "id": "4507028640",
@@ -27,19 +27,6 @@
       "is_priority": true,
       "is_duplicate": false,
       "found_at": "2026-12-29T17:09:11.789325+00:00"
-    },
-    {
-      "id": "4505815265",
-      "title": "Senior Systems Engineer, Site Reliability Engineering",
-      "company": "Google",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-28",
-      "url": "https://in.linkedin.com/jobs/view/senior-systems-engineer-site-reliability-engineering-at-google-4505815265",
-      "yoe_found": 2,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-29T01:46:29.400251+00:00"
     },
     {
       "id": "4499461311",
@@ -66,58 +53,6 @@
       "is_priority": true,
       "is_duplicate": false,
       "found_at": "2026-12-30T18:44:25.394205+00:00"
-    },
-    {
-      "id": "4506844541",
-      "title": "Software Engineer 3, Enterprise Advanced",
-      "company": "MongoDB",
-      "location": "Gurugram, Haryana, India",
-      "posted_time": "2026-12-28",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-3-enterprise-advanced-at-mongodb-4506844541",
-      "yoe_found": 4,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-29T01:46:29.400251+00:00"
-    },
-    {
-      "id": "4505819299",
-      "title": "Devops",
-      "company": "Infosys",
-      "location": "Bengaluru East, Karnataka, India",
-      "posted_time": "2026-12-28",
-      "url": "https://in.linkedin.com/jobs/view/devops-at-infosys-4505819299",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-29T01:46:29.400251+00:00"
-    },
-    {
-      "id": "4505806915",
-      "title": "Ansible SME + Linux/Open Shift Support",
-      "company": "Infosys",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-28",
-      "url": "https://in.linkedin.com/jobs/view/ansible-sme-%2B-linux-open-shift-support-at-infosys-4505806915",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-29T01:46:29.400251+00:00"
-    },
-    {
-      "id": "4505817454",
-      "title": "GCP",
-      "company": "Infosys",
-      "location": "Bengaluru East, Karnataka, India",
-      "posted_time": "2026-12-28",
-      "url": "https://in.linkedin.com/jobs/view/gcp-at-infosys-4505817454",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-29T01:46:29.400251+00:00"
     },
     {
       "id": "4498406806",
@@ -276,6 +211,19 @@
       "found_at": "2026-12-30T18:44:25.394205+00:00"
     },
     {
+      "id": "4505729415",
+      "title": "Software Dev Engineer III",
+      "company": "Swiggy",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-31",
+      "url": "https://in.linkedin.com/jobs/view/software-dev-engineer-iii-at-swiggy-4505729415",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2026-12-31T07:10:03.254643+00:00"
+    },
+    {
       "id": "4506520522",
       "title": "DeveOps Engineer",
       "company": "Kintech GreenUrja Private Limited",
@@ -365,19 +313,6 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-30T18:44:25.394205+00:00"
-    },
-    {
-      "id": "4505039334",
-      "title": "Cloud Engineer",
-      "company": "Inviso",
-      "location": "India",
-      "posted_time": "2026-12-28",
-      "url": "https://in.linkedin.com/jobs/view/cloud-engineer-at-inviso-4505039334",
-      "yoe_found": 3,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-29T01:46:29.400251+00:00"
     },
     {
       "id": "4507016898",
@@ -497,32 +432,6 @@
       "found_at": "2026-12-31T00:23:19.133724+00:00"
     },
     {
-      "id": "4506873493",
-      "title": "DevSecOps Engineer",
-      "company": "Thales",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-28",
-      "url": "https://in.linkedin.com/jobs/view/devsecops-engineer-at-thales-4506873493",
-      "yoe_found": 4,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-29T01:46:29.400251+00:00"
-    },
-    {
-      "id": "4505588021",
-      "title": "Senior MLOps Engineer | 3-8 years",
-      "company": "NextMantra AI",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-28",
-      "url": "https://in.linkedin.com/jobs/view/senior-mlops-engineer-3-8-years-at-nextmantra-ai-4505588021",
-      "yoe_found": 4,
-      "yoe_max": 6,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-29T01:46:29.400251+00:00"
-    },
-    {
       "id": "4502949165",
       "title": "DevOps Engineer",
       "company": "BundleBox",
@@ -612,32 +521,6 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-30T18:44:25.394205+00:00"
-    },
-    {
-      "id": "4505811479",
-      "title": "Azure DevOps (ADO) Developer",
-      "company": "The UrbanIndia",
-      "location": "Gurugram, Haryana, India",
-      "posted_time": "2026-12-28",
-      "url": "https://in.linkedin.com/jobs/view/azure-devops-ado-developer-at-the-urbanindia-4505811479",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-29T01:46:29.400251+00:00"
-    },
-    {
-      "id": "4505046208",
-      "title": "Engineer, Software & Systems",
-      "company": "KLA",
-      "location": "Chennai, Tamil Nadu, India",
-      "posted_time": "2026-12-28",
-      "url": "https://in.linkedin.com/jobs/view/engineer-software-systems-at-kla-4505046208",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-29T01:46:29.400251+00:00"
     },
     {
       "id": "4505841285",
@@ -1041,6 +924,45 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-31T00:23:19.133724+00:00"
+    },
+    {
+      "id": "4506541522",
+      "title": "DevOps Engineer",
+      "company": "XenonStack",
+      "location": "Chandigarh, Chandigarh, India",
+      "posted_time": "2026-12-31",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-xenonstack-4506541522",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-31T07:10:03.254643+00:00"
+    },
+    {
+      "id": "4506581594",
+      "title": "Level 2/level 3 IT engineer",
+      "company": "Tymor Technologies",
+      "location": "Mumbai, Maharashtra, India",
+      "posted_time": "2026-12-31",
+      "url": "https://in.linkedin.com/jobs/view/level-2-level-3-it-engineer-at-tymor-technologies-4506581594",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-31T07:10:03.254643+00:00"
+    },
+    {
+      "id": "4507570397",
+      "title": "System administrator & Network Support",
+      "company": "Latinem Private Limited",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-31",
+      "url": "https://in.linkedin.com/jobs/view/system-administrator-network-support-at-latinem-private-limited-4507570397",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2026-12-31T07:10:03.254643+00:00"
     }
   ]
 }
