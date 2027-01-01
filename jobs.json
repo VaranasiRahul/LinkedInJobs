@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T02:12:18.470734+00:00",
+  "last_updated": "2027-01-01T09:41:06.035836+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,7 +13,7 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 84,
+  "total_jobs": 89,
   "jobs": [
     {
       "id": "4506536611",
@@ -237,6 +237,19 @@
       "found_at": "2027-01-01T02:12:18.470646+00:00"
     },
     {
+      "id": "4499365840",
+      "title": "Infra Ops Engineer",
+      "company": "Cognizant",
+      "location": "Bangalore Rural, Karnataka, India",
+      "posted_time": "2026-12-31",
+      "url": "https://in.linkedin.com/jobs/view/infra-ops-engineer-at-cognizant-4499365840",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2027-01-01T09:41:06.035771+00:00"
+    },
+    {
       "id": "4506520522",
       "title": "DeveOps Engineer",
       "company": "Kintech GreenUrja Private Limited",
@@ -354,19 +367,6 @@
       "found_at": "2026-12-31T15:25:46.205794+00:00"
     },
     {
-      "id": "4507330152",
-      "title": "CoffeeBeans - Kubernetes Platform Engineer",
-      "company": "CoffeeBeans",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-30",
-      "url": "https://in.linkedin.com/jobs/view/coffeebeans-kubernetes-platform-engineer-at-coffeebeans-4507330152",
-      "yoe_found": 3,
-      "yoe_max": 8,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-30T03:16:40.327755+00:00"
-    },
-    {
       "id": "4506503359",
       "title": "Senior DevOps Engineer",
       "company": "Complyance",
@@ -471,17 +471,17 @@
       "found_at": "2026-12-31T21:39:07.643663+00:00"
     },
     {
-      "id": "4507317630",
-      "title": "CloudOps Engineer (Remote)",
-      "company": "RainFocus",
-      "location": "Mawal, Maharashtra, India",
-      "posted_time": "2026-12-30",
-      "url": "https://in.linkedin.com/jobs/view/cloudops-engineer-remote-at-rainfocus-4507317630",
-      "yoe_found": 0,
-      "yoe_max": 3,
+      "id": "4483008925",
+      "title": "MLops Engineer - Simulation (Universal Robots, Bangalore - India)",
+      "company": "Universal Robots",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-31",
+      "url": "https://in.linkedin.com/jobs/view/mlops-engineer-simulation-universal-robots-bangalore-india-at-universal-robots-4483008925",
+      "yoe_found": 4,
+      "yoe_max": null,
       "is_priority": false,
       "is_duplicate": false,
-      "found_at": "2026-12-30T03:16:40.327755+00:00"
+      "found_at": "2027-01-01T09:41:06.035771+00:00"
     },
     {
       "id": "4505353943",
@@ -1106,6 +1106,71 @@
       "is_priority": false,
       "is_duplicate": true,
       "found_at": "2027-01-01T02:12:18.470646+00:00"
+    },
+    {
+      "id": "4492062768",
+      "title": "Azure Cloud Platform Engineer",
+      "company": "Toro Technology Center - India",
+      "location": "Pune Division, Maharashtra, India",
+      "posted_time": "2027-01-01",
+      "url": "https://in.linkedin.com/jobs/view/azure-cloud-platform-engineer-at-toro-technology-center-india-4492062768",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2027-01-01T09:41:06.035771+00:00"
+    },
+    {
+      "id": "4506778405",
+      "title": "Custom Software Engineer (Microsoft Azure DevOps, Microsoft Azure Data Services, 2-4 yrs)",
+      "company": "Archer",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2027-01-01",
+      "url": "https://in.linkedin.com/jobs/view/custom-software-engineer-microsoft-azure-devops-microsoft-azure-data-services-2-4-yrs-at-archer-4506778405",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2027-01-01T09:41:06.035771+00:00"
+    },
+    {
+      "id": "4506759735",
+      "title": "Site Developer",
+      "company": "India's Future Investors - Money Entertainment Reality Show",
+      "location": "India",
+      "posted_time": "2027-01-01",
+      "url": "https://in.linkedin.com/jobs/view/site-developer-at-india-s-future-investors-money-entertainment-reality-show-4506759735",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2027-01-01T09:41:06.035771+00:00"
+    },
+    {
+      "id": "4484766381",
+      "title": "Cloud Engineering Specialist",
+      "company": "Crowe Capabilities Center \u2013 India",
+      "location": "Noida, Uttar Pradesh, India",
+      "posted_time": "2027-01-01",
+      "url": "https://in.linkedin.com/jobs/view/cloud-engineering-specialist-at-crowe-capabilities-center-%E2%80%93-india-4484766381",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2027-01-01T09:41:06.035771+00:00"
+    },
+    {
+      "id": "4499655298",
+      "title": "Azure Cloud Engineer IV (EMEA shift)",
+      "company": "Rackspace",
+      "location": "Gurgaon Rural, Haryana, India",
+      "posted_time": "2026-12-31",
+      "url": "https://in.linkedin.com/jobs/view/azure-cloud-engineer-iv-emea-shift-at-rackspace-4499655298",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2027-01-01T09:41:06.035771+00:00"
     }
   ]
 }
