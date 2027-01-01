@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T18:03:19.513557+00:00",
+  "last_updated": "2027-01-01T23:19:03.617733+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,21 +13,8 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 97,
+  "total_jobs": 82,
   "jobs": [
-    {
-      "id": "4506536611",
-      "title": "GCP DevOps Support Engineer",
-      "company": "Persistent Systems",
-      "location": "Pune Division, Maharashtra, India",
-      "posted_time": "2026-12-30",
-      "url": "https://in.linkedin.com/jobs/view/gcp-devops-support-engineer-at-persistent-systems-4506536611",
-      "yoe_found": 2,
-      "yoe_max": 5,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-30T18:44:25.394205+00:00"
-    },
     {
       "id": "4478713562",
       "title": "Systems Development Engineer II, FO Support",
@@ -40,71 +27,6 @@
       "is_priority": true,
       "is_duplicate": false,
       "found_at": "2026-12-31T15:25:46.205794+00:00"
-    },
-    {
-      "id": "4507371279",
-      "title": "IAC Support DevOps Engineer",
-      "company": "Capgemini",
-      "location": "Chennai, Tamil Nadu, India",
-      "posted_time": "2026-12-30",
-      "url": "https://in.linkedin.com/jobs/view/iac-support-devops-engineer-at-capgemini-4507371279",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-30T18:44:25.394205+00:00"
-    },
-    {
-      "id": "4490448078",
-      "title": "Infrastructure Specialist-Cloud Application Operations",
-      "company": "IBM",
-      "location": "Chennai, Tamil Nadu, India",
-      "posted_time": "2026-12-30",
-      "url": "https://in.linkedin.com/jobs/view/infrastructure-specialist-cloud-application-operations-at-ibm-4490448078",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-30T18:44:25.394205+00:00"
-    },
-    {
-      "id": "4507376935",
-      "title": "Software Engineer",
-      "company": "Microsoft",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-30",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-at-microsoft-4507376935",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-30T18:44:25.394205+00:00"
-    },
-    {
-      "id": "4490475354",
-      "title": "Infrastructure Specialist-Azure Platform",
-      "company": "IBM",
-      "location": "Gurgaon, Haryana, India",
-      "posted_time": "2026-12-30",
-      "url": "https://in.linkedin.com/jobs/view/infrastructure-specialist-azure-platform-at-ibm-4490475354",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-30T18:44:25.394205+00:00"
-    },
-    {
-      "id": "4409294015",
-      "title": "Open Shift Admin - PaaS Platform / Red Hat",
-      "company": "NTT DATA, Inc.",
-      "location": "Mumbai Metropolitan Region",
-      "posted_time": "2026-12-30",
-      "url": "https://in.linkedin.com/jobs/view/open-shift-admin-paas-platform-red-hat-at-ntt-data-inc-4409294015",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-30T18:44:25.394205+00:00"
     },
     {
       "id": "4505729415",
@@ -289,32 +211,6 @@
       "found_at": "2027-01-01T18:03:19.513478+00:00"
     },
     {
-      "id": "4506520522",
-      "title": "DeveOps Engineer",
-      "company": "Kintech GreenUrja Private Limited",
-      "location": "Chennai, Tamil Nadu, India",
-      "posted_time": "2026-12-30",
-      "url": "https://in.linkedin.com/jobs/view/deveops-engineer-at-kintech-greenurja-private-limited-4506520522",
-      "yoe_found": 1,
-      "yoe_max": 3,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-30T18:44:25.394205+00:00"
-    },
-    {
-      "id": "4507378423",
-      "title": "Sr. Site Reliability Engineer (Linux/Network Troubleshooting/Automation)",
-      "company": "WapHire",
-      "location": "Indore, Madhya Pradesh, India",
-      "posted_time": "2026-12-30",
-      "url": "https://in.linkedin.com/jobs/view/sr-site-reliability-engineer-linux-network-troubleshooting-automation-at-waphire-4507378423",
-      "yoe_found": 1,
-      "yoe_max": 3,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-30T18:44:25.394205+00:00"
-    },
-    {
       "id": "4505738637",
       "title": "DevOps Engineer",
       "company": "Unifydd",
@@ -326,58 +222,6 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-31T15:25:46.205794+00:00"
-    },
-    {
-      "id": "4506527908",
-      "title": "DevOps Engineer 2",
-      "company": "Comcast",
-      "location": "Chennai, Tamil Nadu, India",
-      "posted_time": "2026-12-30",
-      "url": "https://in.linkedin.com/jobs/view/devops-engineer-2-at-comcast-4506527908",
-      "yoe_found": 2,
-      "yoe_max": 5,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-30T18:44:25.394205+00:00"
-    },
-    {
-      "id": "4506550002",
-      "title": "DevOps Engineer 2",
-      "company": "Comcast",
-      "location": "Chennai, Tamil Nadu, India",
-      "posted_time": "2026-12-30",
-      "url": "https://in.linkedin.com/jobs/view/devops-engineer-2-at-comcast-4506550002",
-      "yoe_found": 2,
-      "yoe_max": 5,
-      "is_priority": false,
-      "is_duplicate": true,
-      "found_at": "2026-12-30T18:44:25.394205+00:00"
-    },
-    {
-      "id": "4506532782",
-      "title": "MLOps Engineer",
-      "company": "RecruitBots AI",
-      "location": "India",
-      "posted_time": "2026-12-30",
-      "url": "https://in.linkedin.com/jobs/view/mlops-engineer-at-recruitbots-ai-4506532782",
-      "yoe_found": 2,
-      "yoe_max": 4,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-30T18:44:25.394205+00:00"
-    },
-    {
-      "id": "4499880376",
-      "title": "System Engineer",
-      "company": "Speedcast",
-      "location": "India",
-      "posted_time": "2026-12-30",
-      "url": "https://in.linkedin.com/jobs/view/system-engineer-at-speedcast-4499880376",
-      "yoe_found": 2,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-30T18:44:25.394205+00:00"
     },
     {
       "id": "4507801058",
@@ -406,32 +250,6 @@
       "found_at": "2026-12-31T15:25:46.205794+00:00"
     },
     {
-      "id": "4506503359",
-      "title": "Senior DevOps Engineer",
-      "company": "Complyance",
-      "location": "Chennai, Tamil Nadu, India",
-      "posted_time": "2026-12-30",
-      "url": "https://in.linkedin.com/jobs/view/senior-devops-engineer-at-complyance-4506503359",
-      "yoe_found": 3,
-      "yoe_max": 5,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-30T18:44:25.394205+00:00"
-    },
-    {
-      "id": "4500282884",
-      "title": "Technical Support & SRE Manager - IND",
-      "company": "DAZN",
-      "location": "Greater Hyderabad Area",
-      "posted_time": "2026-12-30",
-      "url": "https://in.linkedin.com/jobs/view/technical-support-sre-manager-ind-at-dazn-4500282884",
-      "yoe_found": 3,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-30T18:44:25.394205+00:00"
-    },
-    {
       "id": "4507364929",
       "title": "Senior Cloudflare CDN / DNS Engineer (Chennai / Hyderabad)",
       "company": "HTC Global Services",
@@ -456,32 +274,6 @@
       "is_priority": false,
       "is_duplicate": true,
       "found_at": "2027-01-01T02:12:18.470646+00:00"
-    },
-    {
-      "id": "4506527723",
-      "title": "DevOps Engineer - AWS and Site Reliability",
-      "company": "HYrEzy Tech Solutions",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-30",
-      "url": "https://in.linkedin.com/jobs/view/devops-engineer-aws-and-site-reliability-at-hyrezy-tech-solutions-4506527723",
-      "yoe_found": 4,
-      "yoe_max": 8,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-30T18:44:25.394205+00:00"
-    },
-    {
-      "id": "4506555048",
-      "title": "AWS Cloud Engineer - GO/JC/5289/2026",
-      "company": "Golden Opportunities",
-      "location": "Pune Division, Maharashtra, India",
-      "posted_time": "2026-12-30",
-      "url": "https://in.linkedin.com/jobs/view/aws-cloud-engineer-go-jc-5289-2026-at-golden-opportunities-4506555048",
-      "yoe_found": 4,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-30T18:44:25.394205+00:00"
     },
     {
       "id": "4507585567",
@@ -521,45 +313,6 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2027-01-01T09:41:06.035771+00:00"
-    },
-    {
-      "id": "4506523383",
-      "title": "Site Reliability Engineer",
-      "company": "Tecsys Inc.",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-30",
-      "url": "https://in.linkedin.com/jobs/view/site-reliability-engineer-at-tecsys-inc-4506523383",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-30T18:44:25.394205+00:00"
-    },
-    {
-      "id": "4505373327",
-      "title": "\ud83d\udea8 IMMEDIATE HIRING \u2013 SITE RELIABILITY ENGINEERS (GCP)",
-      "company": "Fidespath Consulting Services Private Limited",
-      "location": "Noida, Uttar Pradesh, India",
-      "posted_time": "2026-12-30",
-      "url": "https://in.linkedin.com/jobs/view/%F0%9F%9A%A8-immediate-hiring-%E2%80%93-site-reliability-engineers-gcp-4505373327",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-30T18:44:25.394205+00:00"
-    },
-    {
-      "id": "4490449402",
-      "title": "Golang Software Engineer II",
-      "company": "Astreya",
-      "location": "India",
-      "posted_time": "2026-12-30",
-      "url": "https://in.linkedin.com/jobs/view/golang-software-engineer-ii-at-astreya-4490449402",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-30T18:44:25.394205+00:00"
     },
     {
       "id": "4439075921",
@@ -1275,6 +1028,58 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2027-01-01T18:03:19.513478+00:00"
+    },
+    {
+      "id": "4501379527",
+      "title": "Linux & Kubernetes Administrator",
+      "company": "Larsen & Toubro",
+      "location": "Chennai, Tamil Nadu, India",
+      "posted_time": "2027-01-01",
+      "url": "https://in.linkedin.com/jobs/view/linux-kubernetes-administrator-at-larsen-toubro-4501379527",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2027-01-01T23:19:03.617629+00:00"
+    },
+    {
+      "id": "4507877656",
+      "title": "Founding Platform Engineer",
+      "company": "CodeRound AI",
+      "location": "India",
+      "posted_time": "2027-01-01",
+      "url": "https://in.linkedin.com/jobs/view/founding-platform-engineer-at-coderound-ai-4507877656",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2027-01-01T23:19:03.617629+00:00"
+    },
+    {
+      "id": "4499659115",
+      "title": "Platform Engineer, Specialist - Archer GRC Modernization",
+      "company": "Vanguard India",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2027-01-01",
+      "url": "https://in.linkedin.com/jobs/view/platform-engineer-specialist-archer-grc-modernization-at-vanguard-india-4499659115",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2027-01-01T23:19:03.617629+00:00"
+    },
+    {
+      "id": "4507918499",
+      "title": "Subject Matter Expert - Azure",
+      "company": "SHI Solutions India Pvt. Ltd.",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2027-01-01",
+      "url": "https://in.linkedin.com/jobs/view/subject-matter-expert-azure-at-shi-solutions-india-pvt-ltd-4507918499",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2027-01-01T23:19:03.617629+00:00"
     }
   ]
 }
