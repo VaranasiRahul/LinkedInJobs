@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T21:39:07.643732+00:00",
+  "last_updated": "2027-01-01T02:12:18.470734+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,7 +13,7 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 83,
+  "total_jobs": 84,
   "jobs": [
     {
       "id": "4506536611",
@@ -211,6 +211,32 @@
       "found_at": "2026-12-31T21:39:07.643663+00:00"
     },
     {
+      "id": "4506743809",
+      "title": "Production Support (Python SRE)",
+      "company": "Infosys",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-31",
+      "url": "https://in.linkedin.com/jobs/view/production-support-python-sre-at-infosys-4506743809",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2027-01-01T02:12:18.470646+00:00"
+    },
+    {
+      "id": "4506755536",
+      "title": "AWS Infra SME",
+      "company": "Infosys",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2026-12-31",
+      "url": "https://in.linkedin.com/jobs/view/aws-infra-sme-at-infosys-4506755536",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2027-01-01T02:12:18.470646+00:00"
+    },
+    {
       "id": "4506520522",
       "title": "DeveOps Engineer",
       "company": "Kintech GreenUrja Private Limited",
@@ -380,43 +406,17 @@
       "found_at": "2026-12-31T00:23:19.133724+00:00"
     },
     {
-      "id": "4506252256",
-      "title": "DevOps Engineer",
-      "company": "Jaypee Brothers Medical Publishers Pvt. Ltd.",
-      "location": "New Delhi, Delhi, India",
-      "posted_time": "2026-12-29",
-      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-jaypee-brothers-medical-publishers-pvt-ltd-4506252256",
-      "yoe_found": 4,
-      "yoe_max": 6,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-29T22:51:12.109770+00:00"
-    },
-    {
-      "id": "4507090459",
-      "title": "SDE (Platform Engineer)",
-      "company": "LoadShare Networks",
-      "location": "Chennai, Tamil Nadu, India",
-      "posted_time": "2026-12-29",
-      "url": "https://in.linkedin.com/jobs/view/sde-platform-engineer-at-loadshare-networks-4507090459",
-      "yoe_found": 4,
-      "yoe_max": 8,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-29T22:51:12.109770+00:00"
-    },
-    {
-      "id": "4507086691",
-      "title": "SDE (Platform Engineer)",
-      "company": "LoadShare Networks",
+      "id": "4506750597",
+      "title": "Engineer I, Systems Reliability Engineering",
+      "company": "Levi Strauss & Co.",
       "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-29",
-      "url": "https://in.linkedin.com/jobs/view/sde-platform-engineer-at-loadshare-networks-4507086691",
-      "yoe_found": 4,
-      "yoe_max": 8,
+      "posted_time": "2026-12-31",
+      "url": "https://in.linkedin.com/jobs/view/engineer-i-systems-reliability-engineering-at-levi-strauss-co-4506750597",
+      "yoe_found": 3,
+      "yoe_max": 5,
       "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-29T22:51:12.109770+00:00"
+      "is_duplicate": true,
+      "found_at": "2027-01-01T02:12:18.470646+00:00"
     },
     {
       "id": "4506527723",
@@ -1093,6 +1093,19 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-31T21:39:07.643663+00:00"
+    },
+    {
+      "id": "4506744768",
+      "title": "Engineer II, Systems Reliability Engineering",
+      "company": "Levi Strauss & Co.",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2026-12-31",
+      "url": "https://in.linkedin.com/jobs/view/engineer-ii-systems-reliability-engineering-at-levi-strauss-co-4506744768",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": true,
+      "found_at": "2027-01-01T02:12:18.470646+00:00"
     }
   ]
 }
