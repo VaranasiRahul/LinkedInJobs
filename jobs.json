@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T23:19:03.617733+00:00",
+  "last_updated": "2027-01-02T03:41:31.597218+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,7 +13,7 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 82,
+  "total_jobs": 81,
   "jobs": [
     {
       "id": "4478713562",
@@ -224,6 +224,19 @@
       "found_at": "2026-12-31T15:25:46.205794+00:00"
     },
     {
+      "id": "4498780925",
+      "title": "Senior Analyst, API Platform",
+      "company": "Cardinal Health",
+      "location": "Bengaluru East, Karnataka, India",
+      "posted_time": "2027-01-01",
+      "url": "https://in.linkedin.com/jobs/view/senior-analyst-api-platform-at-cardinal-health-4498780925",
+      "yoe_found": 1,
+      "yoe_max": 3,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2027-01-02T03:41:31.597165+00:00"
+    },
+    {
       "id": "4507801058",
       "title": "Software Engineer",
       "company": "Optum India",
@@ -248,19 +261,6 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2026-12-31T15:25:46.205794+00:00"
-    },
-    {
-      "id": "4507364929",
-      "title": "Senior Cloudflare CDN / DNS Engineer (Chennai / Hyderabad)",
-      "company": "HTC Global Services",
-      "location": "Chennai, Tamil Nadu, India",
-      "posted_time": "2026-12-30",
-      "url": "https://in.linkedin.com/jobs/view/senior-cloudflare-cdn-dns-engineer-chennai-hyderabad-at-htc-global-services-4507364929",
-      "yoe_found": 3,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-31T00:23:19.133724+00:00"
     },
     {
       "id": "4506750597",
@@ -313,32 +313,6 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2027-01-01T09:41:06.035771+00:00"
-    },
-    {
-      "id": "4439075921",
-      "title": "MLOps Engineer",
-      "company": "Aptiv",
-      "location": "Chennai, Tamil Nadu, India",
-      "posted_time": "2026-12-30",
-      "url": "https://in.linkedin.com/jobs/view/mlops-engineer-at-aptiv-4439075921",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-31T00:23:19.133724+00:00"
-    },
-    {
-      "id": "4501648387",
-      "title": "Cloude Gaming Infrastructure Engineer",
-      "company": "NexSphere",
-      "location": "Mumbai, Maharashtra, India",
-      "posted_time": "2026-12-30",
-      "url": "https://in.linkedin.com/jobs/view/cloude-gaming-infrastructure-engineer-at-nexsphere-4501648387",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-31T00:23:19.133724+00:00"
     },
     {
       "id": "4506541522",
@@ -1080,6 +1054,19 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2027-01-01T23:19:03.617629+00:00"
+    },
+    {
+      "id": "4507954493",
+      "title": "Azure Cloud Engineer (Platform & DevOps)",
+      "company": "Coditude",
+      "location": "Pune/Pimpri-Chinchwad Area",
+      "posted_time": "2027-01-02",
+      "url": "https://in.linkedin.com/jobs/view/azure-cloud-engineer-platform-devops-at-coditude-4507954493",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2027-01-02T03:41:31.597165+00:00"
     }
   ]
 }
