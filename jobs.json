@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T03:41:31.597218+00:00",
+  "last_updated": "2027-01-02T11:16:52.075010+00:00",
   "config": {
     "search_keywords": [
       "DevOps Engineer",
@@ -13,7 +13,7 @@
     "search_location": "India",
     "enable_discord": false
   },
-  "total_jobs": 81,
+  "total_jobs": 93,
   "jobs": [
     {
       "id": "4478713562",
@@ -27,19 +27,6 @@
       "is_priority": true,
       "is_duplicate": false,
       "found_at": "2026-12-31T15:25:46.205794+00:00"
-    },
-    {
-      "id": "4505729415",
-      "title": "Software Dev Engineer III",
-      "company": "Swiggy",
-      "location": "Bengaluru, Karnataka, India",
-      "posted_time": "2026-12-31",
-      "url": "https://in.linkedin.com/jobs/view/software-dev-engineer-iii-at-swiggy-4505729415",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": true,
-      "is_duplicate": false,
-      "found_at": "2026-12-31T07:10:03.254643+00:00"
     },
     {
       "id": "4500275410",
@@ -211,6 +198,19 @@
       "found_at": "2027-01-01T18:03:19.513478+00:00"
     },
     {
+      "id": "4507144190",
+      "title": "Azure Data Platform Engineer",
+      "company": "Hexaware Technologies",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2027-01-02",
+      "url": "https://in.linkedin.com/jobs/view/azure-data-platform-engineer-at-hexaware-technologies-4507144190",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": true,
+      "is_duplicate": false,
+      "found_at": "2027-01-02T11:16:52.071167+00:00"
+    },
+    {
       "id": "4505738637",
       "title": "DevOps Engineer",
       "company": "Unifydd",
@@ -276,6 +276,19 @@
       "found_at": "2027-01-01T02:12:18.470646+00:00"
     },
     {
+      "id": "4507964904",
+      "title": "Cloud Engineer",
+      "company": "Novac Technology Solutions",
+      "location": "Chennai, Tamil Nadu, India",
+      "posted_time": "2027-01-02",
+      "url": "https://in.linkedin.com/jobs/view/cloud-engineer-at-novac-technology-solutions-4507964904",
+      "yoe_found": 3,
+      "yoe_max": 6,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2027-01-02T11:16:52.071167+00:00"
+    },
+    {
       "id": "4507585567",
       "title": "Specialist Software Engineer - DevOps",
       "company": "Societe Generale Global Solution Centre",
@@ -315,43 +328,17 @@
       "found_at": "2027-01-01T09:41:06.035771+00:00"
     },
     {
-      "id": "4506541522",
-      "title": "DevOps Engineer",
-      "company": "XenonStack",
-      "location": "Chandigarh, Chandigarh, India",
-      "posted_time": "2026-12-31",
-      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-xenonstack-4506541522",
-      "yoe_found": null,
-      "yoe_max": null,
+      "id": "4468377856",
+      "title": "Developer III - DevOps Engineering",
+      "company": "UST",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2027-01-02",
+      "url": "https://in.linkedin.com/jobs/view/developer-iii-devops-engineering-at-ust-4468377856",
+      "yoe_found": 4,
+      "yoe_max": 6,
       "is_priority": false,
       "is_duplicate": false,
-      "found_at": "2026-12-31T07:10:03.254643+00:00"
-    },
-    {
-      "id": "4506581594",
-      "title": "Level 2/level 3 IT engineer",
-      "company": "Tymor Technologies",
-      "location": "Mumbai, Maharashtra, India",
-      "posted_time": "2026-12-31",
-      "url": "https://in.linkedin.com/jobs/view/level-2-level-3-it-engineer-at-tymor-technologies-4506581594",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-31T07:10:03.254643+00:00"
-    },
-    {
-      "id": "4507570397",
-      "title": "System administrator & Network Support",
-      "company": "Latinem Private Limited",
-      "location": "Hyderabad, Telangana, India",
-      "posted_time": "2026-12-31",
-      "url": "https://in.linkedin.com/jobs/view/system-administrator-network-support-at-latinem-private-limited-4507570397",
-      "yoe_found": null,
-      "yoe_max": null,
-      "is_priority": false,
-      "is_duplicate": false,
-      "found_at": "2026-12-31T07:10:03.254643+00:00"
+      "found_at": "2027-01-02T11:16:52.071167+00:00"
     },
     {
       "id": "4507569514",
@@ -1067,6 +1054,175 @@
       "is_priority": false,
       "is_duplicate": false,
       "found_at": "2027-01-02T03:41:31.597165+00:00"
+    },
+    {
+      "id": "4507134170",
+      "title": "Software Engineer (Cloud & Infrastructure)",
+      "company": "The PRID",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2027-01-02",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-cloud-infrastructure-at-the-prid-4507134170",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2027-01-02T11:16:52.071167+00:00"
+    },
+    {
+      "id": "4500175137",
+      "title": "Associate Engineer - PAS X (Manufacturing Execution System)",
+      "company": "AstraZeneca",
+      "location": "Chennai, Tamil Nadu, India",
+      "posted_time": "2027-01-02",
+      "url": "https://in.linkedin.com/jobs/view/associate-engineer-pas-x-manufacturing-execution-system-at-astrazeneca-4500175137",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2027-01-02T11:16:52.071167+00:00"
+    },
+    {
+      "id": "4492420968",
+      "title": "Software Engineer III",
+      "company": "NCR Voyix",
+      "location": "Chennai, Tamil Nadu, India",
+      "posted_time": "2027-01-02",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-iii-at-ncr-voyix-4492420968",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2027-01-02T11:16:52.071167+00:00"
+    },
+    {
+      "id": "4466857531",
+      "title": "Cloud Engineer",
+      "company": "Nextpower",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2027-01-02",
+      "url": "https://in.linkedin.com/jobs/view/cloud-engineer-at-nextpower-4466857531",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2027-01-02T11:16:52.071167+00:00"
+    },
+    {
+      "id": "4507119954",
+      "title": "GOOGLE CLOUD ENGINEER",
+      "company": "ADSB LIMITED",
+      "location": "India",
+      "posted_time": "2027-01-02",
+      "url": "https://in.linkedin.com/jobs/view/google-cloud-engineer-at-adsb-limited-4507119954",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2027-01-02T11:16:52.071167+00:00"
+    },
+    {
+      "id": "4492152192",
+      "title": "Cloud Infrastructure Engineer (CDK) - GO/JC/5040/2026",
+      "company": "Golden Opportunities",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2027-01-02",
+      "url": "https://in.linkedin.com/jobs/view/cloud-infrastructure-engineer-cdk-go-jc-5040-2026-at-golden-opportunities-4492152192",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2027-01-02T11:16:52.071167+00:00"
+    },
+    {
+      "id": "4507140458",
+      "title": "DevOps Engineer",
+      "company": "Retail Insights",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2027-01-02",
+      "url": "https://in.linkedin.com/jobs/view/devops-engineer-at-retail-insights-4507140458",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2027-01-02T11:16:52.071167+00:00"
+    },
+    {
+      "id": "4506027458",
+      "title": "Hiring for Cloud DevSecOps Engineer - Pune",
+      "company": "JTALENTIFY RECRUITMENT SERVICES",
+      "location": "Pune/Pimpri-Chinchwad Area",
+      "posted_time": "2027-01-02",
+      "url": "https://in.linkedin.com/jobs/view/hiring-for-cloud-devsecops-engineer-pune-at-jtalentify-recruitment-services-4506027458",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2027-01-02T11:16:52.071167+00:00"
+    },
+    {
+      "id": "4485335400",
+      "title": "AI Platform Developer Specialist",
+      "company": "FNZ",
+      "location": "Gurugram, Haryana, India",
+      "posted_time": "2027-01-02",
+      "url": "https://in.linkedin.com/jobs/view/ai-platform-developer-specialist-at-fnz-4485335400",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2027-01-02T11:16:52.071167+00:00"
+    },
+    {
+      "id": "4506034315",
+      "title": "Hiring for Azure Administration - Pune",
+      "company": "JTALENTIFY RECRUITMENT SERVICES",
+      "location": "Pune/Pimpri-Chinchwad Area",
+      "posted_time": "2027-01-02",
+      "url": "https://in.linkedin.com/jobs/view/hiring-for-azure-administration-pune-at-jtalentify-recruitment-services-4506034315",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2027-01-02T11:16:52.071167+00:00"
+    },
+    {
+      "id": "4466878822",
+      "title": "Application Engineer - III",
+      "company": "Vanguard India",
+      "location": "Hyderabad, Telangana, India",
+      "posted_time": "2027-01-02",
+      "url": "https://in.linkedin.com/jobs/view/application-engineer-iii-at-vanguard-india-4466878822",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2027-01-02T11:16:52.071167+00:00"
+    },
+    {
+      "id": "4507979327",
+      "title": "Information Technology Infrastructure Engineer",
+      "company": "Novac Technology Solutions",
+      "location": "Chennai, Tamil Nadu, India",
+      "posted_time": "2027-01-02",
+      "url": "https://in.linkedin.com/jobs/view/information-technology-infrastructure-engineer-at-novac-technology-solutions-4507979327",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2027-01-02T11:16:52.071167+00:00"
+    },
+    {
+      "id": "4439452616",
+      "title": "AI Infrastructure System Engineer",
+      "company": "Together AI",
+      "location": "Bengaluru, Karnataka, India",
+      "posted_time": "2027-01-02",
+      "url": "https://in.linkedin.com/jobs/view/ai-infrastructure-system-engineer-at-together-ai-4439452616",
+      "yoe_found": null,
+      "yoe_max": null,
+      "is_priority": false,
+      "is_duplicate": false,
+      "found_at": "2027-01-02T11:16:52.071167+00:00"
     }
   ]
 }
